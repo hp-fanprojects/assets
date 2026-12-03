@@ -19,12 +19,12 @@ def identify_post(s):
 def pick_file(folder,filename):
     a.check(folder.is_dir() and not folder.is_symlink() and folder.resolve().is_relative_to((ROOT/"patches").resolve()),"Pasta da versão não localizada.")
     if filename:
-        fmt=Path(filename).suffix.lower()[1:]
-        a.check(fmt in ("ups","bps","ips"),"Formato não suportado.")
+        fmt=a.patch_format(filename)
+        a.check(fmt in ("ups","bps","ips","xdelta"),"Formato não suportado.")
         return a.original_path(folder,filename,fmt)
-    options=[p for p in folder.iterdir() if p.is_file() and not p.is_symlink() and p.suffix.lower() in (".ups",".bps",".ips")]
+    options=[p for p in folder.iterdir() if p.is_file() and not p.is_symlink() and p.suffix.lower() in a.PATCH_SUFFIXES]
     a.check(len(options)==1,"Não há um único patch na pasta. Informe seu nome original.")
-    return a.original_path(folder,options[0].name,options[0].suffix.lower()[1:])
+    return a.original_path(folder,options[0].name,a.patch_format(options[0].name))
 
 def build(inputs, commit):
     post=identify_post(inputs["post"].strip())
@@ -34,7 +34,7 @@ def build(inputs, commit):
     folder=ROOT/"patches"/slug/a.ident(version.lower().replace(".","-"))
     edition=a.ident(inputs.get("edition","standard").strip() or "standard")
     file=pick_file(folder,inputs.get("filename","").strip())
-    fmt=file.suffix.lower()[1:]
+    fmt=a.patch_format(file.name)
     a.check(0<file.stat().st_size<=a.LIMIT,"Patch acima de 64 MiB ou vazio.")
     raw=file.read_bytes()
     base_crc=inputs.get("base_crc32","").strip().lower()
@@ -45,7 +45,7 @@ def build(inputs, commit):
         a.check(not base_crc or base_crc==crc,"CRC informado difere do patch.")
         base_crc=crc
         srcsize,_=a.read_var(raw,4,len(raw)-12)
-    a.check(re.fullmatch(r"[0-9a-f]{8}",base_crc),"IPS exige CRC32 do jogo-base indicado pelo autor.")
+    a.check(re.fullmatch(r"[0-9a-f]{8}",base_crc),"IPS/XDelta exigem CRC32 do jogo-base indicado pelo autor.")
     catalog=json.loads(CATALOG.read_text())["entries"]
     matches=[r for r in catalog if r["crc32"].lower()==base_crc and (srcsize is None or r["size"]==srcsize)]
     a.check(len(matches)==1,"Jogo-base não encontrado de forma única no catálogo H!P; revisão manual necessária.")
@@ -57,7 +57,7 @@ def build(inputs, commit):
     a.check(re.fullmatch(r"[0-9a-f]{64}",base or ""),"Jogo-base identificado, mas SHA-256 confiável não cadastrado. Informe-o a partir de uma referência verificada.")
     expected=inputs.get("patch_sha256","").strip().lower()
     a.check(not expected or re.fullmatch(r"[0-9a-f]{64}",expected),"SHA-256 do patch inválido.")
-    if fmt=="ips": a.check(bool(expected),"IPS exige SHA-256 do patch confirmado pelo desenvolvedor.")
+    if fmt in ("ips","xdelta"): a.check(bool(expected),"IPS/XDelta exigem SHA-256 do patch confirmado pelo desenvolvedor.")
     digest=a.verify_patch(raw,{"format":fmt,"base_crc32":base_crc,"expected_sha256":expected,"source_size":b["size"]})
     a.check(re.fullmatch(r"[a-f0-9]{40}",commit),"Commit inválido.")
     rel=file.relative_to(ROOT).as_posix()
