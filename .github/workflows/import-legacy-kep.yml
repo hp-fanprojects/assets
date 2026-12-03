@@ -1,0 +1,71 @@
+name: Import Kanto Expansion Pak legacy editions
+on:
+  push:
+    paths:
+      - '.github/workflows/import-legacy-kep.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hp-asset-ingestion
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0
+      - name: Validate creator release assets and preserve original filenames
+        run: |
+          python - <<'PY'
+          import sys, json, hashlib
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          sys.path.insert(0,"scripts")
+          import ingest_assets as a
+          slug="pokemon-kanto-expansion-pak"
+          entries=[("v1.2",145246882,"KEP.v1-2.ips",882369,False),("v1.3",190192300,"kep.ips",890920,False),("v1.3.1",218687933,"KEP.v1-3-1.ips",899076,True)]
+          for ver,asset,name,size,current in entries:
+              tag=ver
+              release="https://github.com/MementoMartha/kep-hack/releases/tag/"+tag
+              url="https://github.com/MementoMartha/kep-hack/releases/download/"+tag+"/"+name
+              meta_url="https://api.github.com/repos/MementoMartha/kep-hack/releases/assets/"+str(asset)
+              def metadata():
+                  with urlopen(Request(meta_url,headers={"Accept":"application/vnd.github+json","User-Agent":"HP-FanProjects/1.0"}),timeout=30) as f:
+                      return json.load(f)
+              before=metadata()
+              a.check(before["id"]==asset and before["name"]==name and before["size"]==size and before["browser_download_url"]==url and before["uploader"]["login"]=="MementoMartha","Creator asset metadata mismatch")
+              data=a.read_file({"url":url},a.LIMIT)
+              after=metadata()
+              a.check(len(data)==size and before["updated_at"]==after["updated_at"] and before["id"]==after["id"],"Source asset changed during retrieval")
+              digest=hashlib.sha256(data).hexdigest()
+              # Older official releases have no published digest. Compare a separate
+              # retrieval from the same creator release and pin the computed digest.
+              a.check(hashlib.sha256(a.read_file({"url":url},a.LIMIT)).hexdigest()==digest,"Creator asset changed on recheck")
+              if before.get("digest"):a.check(before["digest"]=="sha256:"+digest,"Published digest mismatch")
+              opts={"edition_id":"english","format":"ips","current":current,"filename":name,"url":url,"release_page":release,"source_verified":True,"redistribution_approved":True,"permission_reference":"https://github.com/MementoMartha/kep-hack#credits","base_crc32":"9f7fdd53","base_sha256":"5ca7ba01642a3b27b0cc0b5349b52792795b62d3ed977e98a09390659af96b7b","source_size":1048576,"expected_bytes":size,"expected_sha256":digest,"base_name":"Pokémon Red (USA, Europe)","language":"Inglês","edition_name":"Edição em inglês","hash_reference":meta_url,"hash_basis":"SHA-256 computed from two matching downloads of the creator-uploaded release asset; not a creator-published digest"}
+              a.verify_patch(data,opts)
+              dest=a.ROOT/"patches"/slug/ver.replace(".","-")/name
+              if dest.exists():a.check(dest.read_bytes()==data,"Existing historical patch differs")
+              else:a.write(dest,data)
+              req=a.ROOT/"requests"/(slug+"-"+ver.replace(".","-")+".json")
+              a.write_json(req,{"slug":slug,"version":ver,"post_id":"7500354761213076921","platform":"GB","screenshots":[],"patches":[opts]})
+              print(ver,name,digest,flush=True)
+          PY
+      - name: Stage and register with the existing importer
+        run: |
+          python scripts/test_patch_ingestion.py
+          python scripts/ingest_assets.py stage
+          git config user.name "H!P FanProjects Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add patches/pokemon-kanto-expansion-pak requests/pokemon-kanto-expansion-pak-*.json manifests/import-results.json
+          if ! git diff --cached --quiet; then git commit -m "Import official Kanto Expansion Pak IPS versions"; fi
+          python scripts/ingest_assets.py register "$(git rev-parse HEAD)"
+          git add manifests/post-patches.json
+          if ! git diff --cached --quiet; then git commit -m "Register Kanto Expansion Pak version history"; fi
+          git push origin HEAD:main
