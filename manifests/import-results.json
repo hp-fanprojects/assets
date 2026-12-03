@@ -2,6 +2,232 @@
   "schema": 1,
   "projects": [
     {
+      "slug": "pokemon-firered-reignited-leafgreen-regrown",
+      "version": "v2.19.5",
+      "post_id": "pending",
+      "screenshots": [
+        {
+          "path": "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/01.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon FireRed Reignited — tela de título",
+          "source_url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokerefirered-0.png"
+        },
+        {
+          "path": "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/02.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon LeafGreen Regrown — tela de título",
+          "source_url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-7.png"
+        },
+        {
+          "path": "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/03.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Seleção de dificuldade",
+          "source_url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-0.png"
+        },
+        {
+          "path": "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/04.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Regras do modo desafiador",
+          "source_url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-2.png"
+        },
+        {
+          "path": "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/05.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Exploração",
+          "source_url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-3.png"
+        },
+        {
+          "path": "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/06.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Ordenação da mochila",
+          "source_url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-4.png"
+        },
+        {
+          "path": "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/07.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Área de exploração",
+          "source_url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-5.png"
+        },
+        {
+          "path": "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/08.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Equipe Pokémon",
+          "source_url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-6.png"
+        },
+        {
+          "path": "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/09.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Victory Road",
+          "source_url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-8.png"
+        }
+      ],
+      "patches": [
+        {
+          "path": "patches/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/firered.bps",
+          "edition_id": "firered",
+          "version": "v2.19.5",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "4cabdefd9a6f8bc397164311e87ab03a39a1703eb840e3c519c71ff243117459",
+          "source_url": "https://github.com/Bruhcation/pokefireredlegacy/releases/tag/V2.19.5",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "FireRed USA v1.0",
+          "language": "Inglês",
+          "edition": "FireRed Reignited — inglês"
+        },
+        {
+          "path": "patches/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/leafgreen.bps",
+          "edition_id": "leafgreen",
+          "version": "v2.19.5",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "78d310d557ceebc593bd393acc52d1b19a8f023fec40bc200e6063880d8531fc",
+          "patch_sha256": "fbd694a928a0c40fbb9af6a420d2c8ab66b6cecee7564c98dd435f4673cc3c1e",
+          "source_url": "https://github.com/Bruhcation/pokefireredlegacy/releases/tag/V2.19.5",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "LeafGreen USA v1.0",
+          "language": "Inglês",
+          "edition": "LeafGreen Regrown — inglês"
+        }
+      ],
+      "pending": []
+    },
+    {
+      "slug": "pokemon-generation-3-evolved",
+      "version": "v1.0.26",
+      "post_id": "pending",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/pokemon-generation-3-evolved/v1-0-26/english.bps",
+          "edition_id": "english",
+          "version": "v1.0.26",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "68a1f044a3a34f294aeacd2a80048842daeddcae25818f54ad5da8e0ab5cb02a",
+          "source_url": "https://github.com/specimendelta/Pokemon-Gen-3-Evolved/releases/tag/v1.0.26",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "FireRed USA v1.0",
+          "language": "Inglês",
+          "edition": "Edição em inglês"
+        }
+      ],
+      "pending": []
+    },
+    {
+      "slug": "pokemon-repurpled",
+      "version": "v1.0.2",
+      "post_id": "pending",
+      "screenshots": [
+        {
+          "path": "screenshots/pokemon-repurpled/v1-0-2/01.webp",
+          "width": 160,
+          "height": 144,
+          "alt": "Pokémon Repurpled Edition — imagem 1",
+          "source_url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/title-screen.png"
+        },
+        {
+          "path": "screenshots/pokemon-repurpled/v1-0-2/02.webp",
+          "width": 160,
+          "height": 144,
+          "alt": "Pokémon Repurpled Edition — imagem 2",
+          "source_url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/move-infobox.png"
+        },
+        {
+          "path": "screenshots/pokemon-repurpled/v1-0-2/03.webp",
+          "width": 160,
+          "height": 144,
+          "alt": "Pokémon Repurpled Edition — imagem 3",
+          "source_url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/town-map.png"
+        },
+        {
+          "path": "screenshots/pokemon-repurpled/v1-0-2/04.webp",
+          "width": 160,
+          "height": 144,
+          "alt": "Pokémon Repurpled Edition — imagem 4",
+          "source_url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/learn-moves.png"
+        },
+        {
+          "path": "screenshots/pokemon-repurpled/v1-0-2/05.webp",
+          "width": 160,
+          "height": 144,
+          "alt": "Pokémon Repurpled Edition — imagem 5",
+          "source_url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/item-sorting.png"
+        },
+        {
+          "path": "screenshots/pokemon-repurpled/v1-0-2/06.webp",
+          "width": 160,
+          "height": 144,
+          "alt": "Pokémon Repurpled Edition — imagem 6",
+          "source_url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/base-stats.png"
+        },
+        {
+          "path": "screenshots/pokemon-repurpled/v1-0-2/07.webp",
+          "width": 160,
+          "height": 144,
+          "alt": "Pokémon Repurpled Edition — imagem 7",
+          "source_url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/evolution-methods.png"
+        },
+        {
+          "path": "screenshots/pokemon-repurpled/v1-0-2/08.webp",
+          "width": 160,
+          "height": 144,
+          "alt": "Pokémon Repurpled Edition — imagem 8",
+          "source_url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/learnsets.png"
+        },
+        {
+          "path": "screenshots/pokemon-repurpled/v1-0-2/09.webp",
+          "width": 160,
+          "height": 144,
+          "alt": "Pokémon Repurpled Edition — imagem 9",
+          "source_url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/sweetheart.png"
+        },
+        {
+          "path": "screenshots/pokemon-repurpled/v1-0-2/10.webp",
+          "width": 160,
+          "height": 144,
+          "alt": "Pokémon Repurpled Edition — imagem 10",
+          "source_url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/auto-repel.png"
+        }
+      ],
+      "patches": [
+        {
+          "path": "patches/pokemon-repurpled/v1-0-2/english.bps",
+          "edition_id": "english",
+          "version": "v1.0.2",
+          "platform": "GB",
+          "format": "bps",
+          "base_sha256": "5ca7ba01642a3b27b0cc0b5349b52792795b62d3ed977e98a09390659af96b7b",
+          "patch_sha256": "f1d302afe7ee9883beeec1b68f776b8b3d1a7f3b47c5cc4250d0d8d9e0a33b59",
+          "source_url": "https://github.com/melthelesbian/poke-repurpled/releases/tag/v1.0.2",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Red (USA/Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês"
+        }
+      ],
+      "pending": []
+    },
+    {
       "slug": "pokemon-team-rocket-jessie-james",
       "version": "v1.1",
       "post_id": "2166628982915376781",
