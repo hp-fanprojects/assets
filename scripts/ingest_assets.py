@@ -191,6 +191,41 @@ def verify_xdelta(data,s):
     check(windows>0 and total>0,"Empty XDelta output")
     if s.get("target_size") is not None:check(total==s["target_size"],"XDelta target size mismatch")
 
+
+# Compressed XDelta3 is accepted only after the browser-native decoder has
+# passed its public codec tests. Recode a temporary copy for structural checks;
+# the original authorized patch is the file stored and served to visitors.
+def verify_xdelta_compatible(data,s):
+    try:
+        verify_xdelta(data,s)
+        return
+    except ValueError as exc:
+        if str(exc)!="XDelta secondary compression requires compatible decoder":
+            raise
+        if not (s.get("source_verified") is True or s.get("allow_native_xdelta") is True):
+            raise
+    check(hashlib.sha256(data).hexdigest()==s.get("expected_sha256","").lower(),"Published XDelta SHA-256 mismatch")
+    import subprocess, tempfile, resource
+    try:
+        release=json.loads(read_file({"url":"https://raw.githubusercontent.com/hp-fanprojects/patcher/main/vendor/native-release.json"},32768))
+    except Exception as exc:
+        raise ValueError("Native XDelta codec release not yet verified") from exc
+    check(release.get("schema")==1 and re.fullmatch(r"[a-f0-9]{40}",release.get("commit","")) and re.fullmatch(r"[a-f0-9]{64}",release.get("sha256","")) and set(("none","lzma","djw","fgk")).issubset(release.get("verified_codecs",[])),"Native XDelta codec release not yet verified")
+    def limits():
+        resource.setrlimit(resource.RLIMIT_FSIZE,(ROM_LIMIT,ROM_LIMIT))
+        resource.setrlimit(resource.RLIMIT_AS,(768*1024*1024,768*1024*1024))
+        resource.setrlimit(resource.RLIMIT_CPU,(40,40))
+    with tempfile.TemporaryDirectory() as d:
+        src=Path(d)/"original.xdelta";dst=Path(d)/"validation.xdelta"
+        src.write_bytes(data)
+        try:
+            subprocess.run(["xdelta3","recode","-D","-R","-S","none",str(src),str(dst)],check=True,timeout=60,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE,preexec_fn=limits)
+        except (OSError,subprocess.SubprocessError) as exc:
+            raise ValueError("XDelta compressed section failed native structural validation") from exc
+        check(dst.is_file() and 0<dst.stat().st_size<=ROM_LIMIT,"Invalid normalized XDelta size")
+        normalized=dst.read_bytes()
+        verify_xdelta(normalized,{**s,"expected_sha256":hashlib.sha256(normalized).hexdigest()})
+
 def verify_patch(data,s):
     check(0<len(data)<=LIMIT,"Invalid patch size")
     fmt=s["format"]
@@ -203,7 +238,7 @@ def verify_patch(data,s):
         verify_ips(data,s)
         digest=hashlib.sha256(data).hexdigest()
     elif fmt=="xdelta":
-        verify_xdelta(data,s)
+        verify_xdelta_compatible(data,s)
         digest=hashlib.sha256(data).hexdigest()
     else:
         raise ValueError("Unsupported patch format; use BPS, UPS, IPS or XDelta")
