@@ -110,6 +110,87 @@ def verify_ips(data,s):
             check(count>0,"Invalid IPS RLE")
         check(offset+count<=ROM_LIMIT,"IPS output limit exceeded")
 
+
+# XDelta3 / VCDIFF (RFC 3284): structure validation without a commercial ROM.
+# The runtime validates the reconstructed window Adler-32 with the actual base.
+XDELTA_SUFFIXES=(".xdelta",".xdelta3",".vcdiff",".delta")
+PATCH_SUFFIXES=(".ips",".bps",".ups")+XDELTA_SUFFIXES
+def patch_format(filename):
+    ext=Path(filename).suffix.lower()
+    return "xdelta" if ext in XDELTA_SUFFIXES else ext[1:]
+def verify_xdelta(data,s):
+    check(re.fullmatch(r"[a-fA-F0-9]{64}",s.get("expected_sha256","")),"Trusted XDelta patch SHA-256 required")
+    base_size=s.get("source_size")
+    check(isinstance(base_size,int) and 0<base_size<=ROM_LIMIT,"Trusted XDelta base size required")
+    def reader(buf):
+        p=0
+        def take(n):
+            nonlocal p
+            check(0<=n<=len(buf)-p,"Truncated XDelta section")
+            out=buf[p:p+n];p+=n;return out
+        def byte(): return take(1)[0]
+        def num():
+            v=0
+            for _ in range(5):
+                b=byte();v=v*128+(b&127)
+                check(v<=ROM_LIMIT*4,"XDelta integer exceeds limit")
+                if not b&128:return v
+            raise ValueError("Invalid XDelta integer")
+        def left():return len(buf)-p
+        return take,byte,num,left
+    take,byte,num,left=reader(memoryview(data))
+    check(bytes(take(4))==bytes([214,195,196,0]),"Not an XDelta3/VCDIFF patch")
+    header=byte()
+    check(not header&~7,"Invalid XDelta header")
+    if header&1:byte()
+    check(not header&2,"Custom XDelta code table not supported by current browser engine")
+    if header&4:take(num())
+    table=[[(0,0,0)],[(1,0,0)]]+[[(1,n,0)] for n in range(1,18)]
+    for mode in range(9):
+        table.extend([[(2,0,mode)]]+[[(2,n,mode)] for n in range(4,19)])
+    for mode in range(6):
+        for add in range(1,5):
+            for copy in range(4,7):table.append([(1,add,0),(2,copy,mode)])
+    for mode in range(6,9):
+        for add in range(1,5):table.append([(1,add,0),(2,4,mode)])
+    for mode in range(9):table.append([(2,4,mode),(1,1,0)])
+    total=0;windows=0
+    while left():
+        windows+=1;check(windows<=65536,"Too many XDelta windows")
+        w=byte();check(not w&~7 and w&3!=3,"Invalid XDelta window indicator")
+        sl=0
+        if w&3:
+            sl,off=num(),num();available=base_size if w&1 else total
+            check(off<=available and sl<=available-off,"XDelta source segment out of bounds")
+        dt,db,dn,remaining=reader(take(num()))
+        size=dn();check(size<=ROM_LIMIT-total,"XDelta output exceeds limit")
+        check(db()==0,"XDelta secondary compression requires compatible decoder")
+        dl,il,al=dn(),dn(),dn()
+        if w&4:dt(4)
+        data_take,data_byte,_,data_left=reader(dt(dl))
+        _,ib,in_,inst_left=reader(dt(il))
+        _,ab,an,addr_left=reader(dt(al))
+        check(not remaining(),"Unexpected XDelta window data")
+        written=0;near=[0]*4;same=[0]*768;nearidx=0
+        while inst_left():
+            for kind,fixed,mode in table[ib()]:
+                n=fixed or in_()
+                check(0<n<=size-written,"Invalid XDelta instruction size")
+                if kind==0:data_byte()
+                elif kind==1:data_take(n)
+                else:
+                    if mode==0:address=an()
+                    elif mode==1:address=sl+written-an()
+                    elif mode<=5:address=near[mode-2]+an()
+                    else:address=same[(mode-6)*256+ab()]
+                    check(0<=address<sl+written,"Invalid XDelta COPY address")
+                    near[nearidx]=address;nearidx=(nearidx+1)%4;same[address%768]=address
+                written+=n
+        check(written==size and not data_left() and not addr_left(),"Incomplete XDelta window")
+        total+=size
+    check(windows>0 and total>0,"Empty XDelta output")
+    if s.get("target_size") is not None:check(total==s["target_size"],"XDelta target size mismatch")
+
 def verify_patch(data,s):
     check(0<len(data)<=LIMIT,"Invalid patch size")
     fmt=s["format"]
@@ -121,8 +202,11 @@ def verify_patch(data,s):
     elif fmt=="ips":
         verify_ips(data,s)
         digest=hashlib.sha256(data).hexdigest()
+    elif fmt=="xdelta":
+        verify_xdelta(data,s)
+        digest=hashlib.sha256(data).hexdigest()
     else:
-        raise ValueError("Unsupported patch format; use BPS, UPS or IPS")
+        raise ValueError("Unsupported patch format; use BPS, UPS, IPS or XDelta")
     if s.get("expected_bytes") is not None: check(len(data)==s["expected_bytes"],"Unexpected patch size")
     if s.get("expected_sha256"): check(digest==s["expected_sha256"].lower(),"Patch SHA-256 mismatch")
     return digest
@@ -130,7 +214,7 @@ def verify_patch(data,s):
 def original_path(folder, filename, fmt):
     check(isinstance(filename,str) and 0<len(filename)<=255 and filename not in (".","..") and "/" not in filename and "\\" not in filename and all(ord(ch)>=32 and ord(ch)!=127 for ch in filename),"Invalid original filename")
     p=folder/filename
-    check(p.suffix.lower()=="."+fmt and p.is_file() and not p.is_symlink(),"Original patch missing or wrong format")
+    check(patch_format(p.name)==fmt and p.is_file() and not p.is_symlink(),"Original patch missing or wrong format")
     check(p.resolve().parent==folder.resolve(),"Invalid patch path")
     return p
 
@@ -141,7 +225,7 @@ def resolve_patch(folder,edition,s,one=False):
     dst=folder/f"{edition}.{fmt}"
     if dst.exists() or s.get("url"): return dst
     if one and folder.is_dir():
-        candidates=[p for p in folder.iterdir() if p.is_file() and not p.is_symlink() and p.suffix.lower()=="."+fmt]
+        candidates=[p for p in folder.iterdir() if p.is_file() and not p.is_symlink() and patch_format(p.name)==fmt]
         if len(candidates)==1: return original_path(folder,candidates[0].name,fmt)
         check(len(candidates)==0,"Multiple patches: select original filename")
     return dst
@@ -184,7 +268,7 @@ def stage():
             if not approved(s):
                 r["pending"].append(f"{edition}: approval/source pending"); continue
             try:
-                check(s["format"] in ("bps","ups","ips"),"Unsupported patch format")
+                check(s["format"] in ("bps","ups","ips","xdelta"),"Unsupported patch format")
                 check(re.fullmatch(r"[a-fA-F0-9]{64}",s.get("base_sha256","")),"Trusted base SHA-256 required")
                 check(j["platform"] in ("GB","GBC","GBA","NDS"),"Unknown base platform")
                 dst=resolve_patch(ROOT/"patches"/slug/version,edition,s,len(j.get("patches",[]))==1)
