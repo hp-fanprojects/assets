@@ -1,0 +1,112 @@
+name: H!P - Cadastrar patch manualmente
+on:
+  workflow_dispatch:
+    inputs:
+      post:
+        description: 'URL do editor Blogger ou ID da postagem'
+        required: true
+        default: '6319133054751666367'
+        type: string
+      slug:
+        description: 'Pasta da hack (slug)'
+        required: true
+        default: 'pokemon-crystal-advance-redux'
+        type: string
+      version:
+        description: 'Versao como aparece no post'
+        required: true
+        default: 'v2-12-26'
+        type: string
+      edition:
+        description: 'Edicao: standard, english, pt-br, spanish, ex, vanilla...'
+        required: true
+        default: 'english'
+        type: string
+      filename:
+        description: 'Nome original do patch (vazio se ha apenas um na pasta)'
+        required: false
+        type: string
+      base_crc32:
+        description: 'CRC32 da base (automatico para BPS/UPS; necessario para IPS)'
+        required: false
+        type: string
+      base_sha256:
+        description: 'SHA-256 da base verificada (vazio se ja cadastrada)'
+        required: false
+        type: string
+      patch_sha256:
+        description: 'SHA-256 do patch confirmado pelo autor (obrigatorio IPS)'
+        required: false
+        type: string
+      source_url:
+        description: 'Referencia publica HTTPS do autor, sem dados privados'
+        required: true
+        type: string
+      authorized:
+        description: 'Confirmo que a redistribuicao deste patch independente esta autorizada'
+        required: true
+        default: false
+        type: boolean
+  push:
+    paths:
+      - 'scripts/manual_register.py'
+      - '.github/workflows/manual-patch.yml'
+permissions:
+  contents: read
+concurrency:
+  group: hp-asset-ingestion
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0
+      - run: python scripts/test_patch_ingestion.py
+      - name: Validate existing UPS with its original filename (no registration)
+        if: github.event_name == 'push'
+        env:
+          HP_POST: '6319133054751666367'
+          HP_SLUG: 'pokemon-crystal-advance-redux'
+          HP_VERSION: 'v2-12-26'
+          HP_EDITION: 'english'
+          HP_PATCH_SHA256: '147a97221a81a179f99648064e920817b4e9da3669e9f7c4696e62c3defc5a28'
+          HP_DRY_RUN: 'true'
+        run: python scripts/manual_register.py
+  register:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    needs: verify
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0
+      - name: Validate and register selected patch
+        env:
+          HP_POST: ${{ inputs.post }}
+          HP_SLUG: ${{ inputs.slug }}
+          HP_VERSION: ${{ inputs.version }}
+          HP_EDITION: ${{ inputs.edition }}
+          HP_FILENAME: ${{ inputs.filename }}
+          HP_BASE_CRC32: ${{ inputs.base_crc32 }}
+          HP_BASE_SHA256: ${{ inputs.base_sha256 }}
+          HP_PATCH_SHA256: ${{ inputs.patch_sha256 }}
+          HP_SOURCE_URL: ${{ inputs.source_url }}
+          HP_AUTHORIZED: ${{ inputs.authorized }}
+        run: python scripts/manual_register.py
+      - name: Save verified registry only
+        run: |
+          set -euo pipefail
+          git config user.name "H!P FanProjects Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add manifests/post-patches.json
+          if ! git diff --cached --quiet; then git commit -m "Register authorized manual patch"; git push; fi
