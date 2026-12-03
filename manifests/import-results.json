@@ -70,10 +70,22 @@
           "source_url": "https://images.hackdex.app/pokemon-team-rocket-jessie-james/1795882739963-4.png"
         }
       ],
-      "patches": [],
-      "pending": [
-        "english: approval/source pending"
-      ]
+      "patches": [
+        {
+          "path": "patches/pokemon-team-rocket-jessie-james/v1-1/english.bps",
+          "edition_id": "english",
+          "version": "v1.1",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "985dbffd0e583ef4ab95cdb90be3d2e927d39440c64bf8e584e2fb5a5bfc4329",
+          "source_url": "https://www.mediafire.com/file/9i3cu9l85hq1b2b/Team_Rocket_Jessie%2526James_v1.1_English.bps/file",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true
+        }
+      ],
+      "pending": []
     }
   ]
 }
