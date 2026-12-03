@@ -1,0 +1,30 @@
+{
+  "slug": "pokemon-kanto-expansion-pak",
+  "version": "v1.2",
+  "post_id": "7500354761213076921",
+  "platform": "GB",
+  "screenshots": [],
+  "patches": [
+    {
+      "edition_id": "english",
+      "format": "ips",
+      "current": false,
+      "filename": "KEP.v1-2.ips",
+      "url": "https://github.com/MementoMartha/kep-hack/releases/download/v1.2/KEP.v1-2.ips",
+      "release_page": "https://github.com/MementoMartha/kep-hack/releases/tag/v1.2",
+      "source_verified": true,
+      "redistribution_approved": true,
+      "permission_reference": "https://github.com/MementoMartha/kep-hack#credits",
+      "base_crc32": "9f7fdd53",
+      "base_sha256": "5ca7ba01642a3b27b0cc0b5349b52792795b62d3ed977e98a09390659af96b7b",
+      "source_size": 1048576,
+      "expected_bytes": 882369,
+      "expected_sha256": "b8680856352c7849246671cf0693566c0e36e4e6bc0403ffa37b725b23236983",
+      "base_name": "Pokémon Red (USA, Europe)",
+      "language": "Inglês",
+      "edition_name": "Edição em inglês",
+      "hash_reference": "https://api.github.com/repos/MementoMartha/kep-hack/releases/assets/145246882",
+      "hash_basis": "SHA-256 computed from two matching downloads of the creator-uploaded release asset; not a creator-published digest"
+    }
+  ]
+}

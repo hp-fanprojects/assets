@@ -132,6 +132,81 @@
       "pending": []
     },
     {
+      "slug": "pokemon-kanto-expansion-pak",
+      "version": "v1.2",
+      "post_id": "7500354761213076921",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/pokemon-kanto-expansion-pak/v1-2/KEP.v1-2.ips",
+          "edition_id": "english",
+          "version": "v1.2",
+          "platform": "GB",
+          "format": "ips",
+          "base_sha256": "5ca7ba01642a3b27b0cc0b5349b52792795b62d3ed977e98a09390659af96b7b",
+          "patch_sha256": "b8680856352c7849246671cf0693566c0e36e4e6bc0403ffa37b725b23236983",
+          "source_url": "https://github.com/MementoMartha/kep-hack/releases/tag/v1.2",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": false,
+          "base_name": "Pokémon Red (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês"
+        }
+      ],
+      "pending": []
+    },
+    {
+      "slug": "pokemon-kanto-expansion-pak",
+      "version": "v1.3.1",
+      "post_id": "7500354761213076921",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/pokemon-kanto-expansion-pak/v1-3-1/KEP.v1-3-1.ips",
+          "edition_id": "english",
+          "version": "v1.3.1",
+          "platform": "GB",
+          "format": "ips",
+          "base_sha256": "5ca7ba01642a3b27b0cc0b5349b52792795b62d3ed977e98a09390659af96b7b",
+          "patch_sha256": "f03ee1f2017598ae2aa6002f709c25832859da12a3e74938f8c74cd971ff3dfe",
+          "source_url": "https://github.com/MementoMartha/kep-hack/releases/tag/v1.3.1",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Red (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês"
+        }
+      ],
+      "pending": []
+    },
+    {
+      "slug": "pokemon-kanto-expansion-pak",
+      "version": "v1.3",
+      "post_id": "7500354761213076921",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/pokemon-kanto-expansion-pak/v1-3/kep.ips",
+          "edition_id": "english",
+          "version": "v1.3",
+          "platform": "GB",
+          "format": "ips",
+          "base_sha256": "5ca7ba01642a3b27b0cc0b5349b52792795b62d3ed977e98a09390659af96b7b",
+          "patch_sha256": "1049ad8232ce6452ecfb2ffb17265a22514e59f023ec61ddb7a48f3c302e65d1",
+          "source_url": "https://github.com/MementoMartha/kep-hack/releases/tag/v1.3",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": false,
+          "base_name": "Pokémon Red (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês"
+        }
+      ],
+      "pending": []
+    },
+    {
       "slug": "pokemon-repurpled",
       "version": "v1.0.2",
       "post_id": "pending",
