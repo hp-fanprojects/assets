@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "projects": [
+    {
+      "slug": "pokemon-team-rocket-jessie-james",
+      "version": "v1.1",
+      "post_id": "2166628982915376781",
+      "screenshots": [],
+      "patches": [],
+      "pending": [
+        "screenshot-1: approval/source pending",
+        "screenshot-2: approval/source pending",
+        "screenshot-3: approval/source pending",
+        "screenshot-4: approval/source pending",
+        "screenshot-5: approval/source pending",
+        "screenshot-6: approval/source pending",
+        "screenshot-7: approval/source pending",
+        "screenshot-8: approval/source pending",
+        "screenshot-9: approval/source pending",
+        "english: approval/source pending"
+      ]
+    }
+  ]
+}
