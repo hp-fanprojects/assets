@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - 'requests/**'
+      - 'patches/**'
+      - 'scripts/test_patch_ingestion.py'
       - 'scripts/ingest_assets.py'
       - '.github/workflows/ingest-assets.yml'
 permissions:
@@ -20,6 +22,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install Pillow==11.3.0
+      - run: python scripts/test_patch_ingestion.py
       - run: python scripts/ingest_assets.py stage
       - name: Commit verified assets
         run: |
