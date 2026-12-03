@@ -246,17 +246,17 @@ def verify_patch(data,s):
     if s.get("expected_sha256"): check(digest==s["expected_sha256"].lower(),"Patch SHA-256 mismatch")
     return digest
 
-def original_path(folder, filename, fmt):
+def original_path(folder, filename, fmt, allow_missing=False):
     check(isinstance(filename,str) and 0<len(filename)<=255 and filename not in (".","..") and "/" not in filename and "\\" not in filename and all(ord(ch)>=32 and ord(ch)!=127 for ch in filename),"Invalid original filename")
     p=folder/filename
-    check(patch_format(p.name)==fmt and p.is_file() and not p.is_symlink(),"Original patch missing or wrong format")
+    check(patch_format(p.name)==fmt and not p.is_symlink() and (p.is_file() or (allow_missing and not p.exists())),"Original patch missing or wrong format")
     check(p.resolve().parent==folder.resolve(),"Invalid patch path")
     return p
 
 def resolve_patch(folder,edition,s,one=False):
     fmt=s["format"]
     if s.get("filename"):
-        return original_path(folder,s["filename"],fmt)
+        return original_path(folder,s["filename"],fmt,allow_missing=bool(s.get("url")))
     dst=folder/f"{edition}.{fmt}"
     if dst.exists() or s.get("url"): return dst
     if one and folder.is_dir():
