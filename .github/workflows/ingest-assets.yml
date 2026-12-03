@@ -22,6 +22,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install Pillow==11.3.0
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends xdelta3
       - run: python scripts/test_patch_ingestion.py
       - run: python scripts/ingest_assets.py stage
       - name: Commit verified assets
