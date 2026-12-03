@@ -1,0 +1,100 @@
+{
+  "slug": "pokemon-firered-reignited-leafgreen-regrown",
+  "version": "v2.19.5",
+  "platform": "GBA",
+  "post_id": "pending",
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokerefirered-0.png",
+      "alt": "Pokémon FireRed Reignited — tela de título",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-7.png",
+      "alt": "Pokémon LeafGreen Regrown — tela de título",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-0.png",
+      "alt": "Seleção de dificuldade",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-2.png",
+      "alt": "Regras do modo desafiador",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-3.png",
+      "alt": "Exploração",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-4.png",
+      "alt": "Ordenação da mochila",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-5.png",
+      "alt": "Área de exploração",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-6.png",
+      "alt": "Equipe Pokémon",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Bruhcation/pokefireredlegacy/master/pokereleafgreen-8.png",
+      "alt": "Victory Road",
+      "source_verified": true,
+      "public_project_screenshot": true
+    }
+  ],
+  "patches": [
+    {
+      "edition_id": "firered",
+      "edition_name": "FireRed Reignited — inglês",
+      "format": "bps",
+      "current": true,
+      "url": "https://github.com/Bruhcation/pokefireredlegacy/releases/download/V2.19.5/Pokemon.Firered.Reignited.V2.19.5.Patch.bps",
+      "expected_sha256": "4cabdefd9a6f8bc397164311e87ab03a39a1703eb840e3c519c71ff243117459",
+      "expected_bytes": 9830559,
+      "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+      "base_crc32": "DD88761C",
+      "base_name": "FireRed USA v1.0",
+      "language": "Inglês",
+      "release_page": "https://github.com/Bruhcation/pokefireredlegacy/releases/tag/V2.19.5",
+      "public_creator_release": true,
+      "source_verified": true,
+      "redistribution_approved": false,
+      "permission_reference": null
+    },
+    {
+      "edition_id": "leafgreen",
+      "edition_name": "LeafGreen Regrown — inglês",
+      "format": "bps",
+      "current": true,
+      "url": "https://github.com/Bruhcation/pokefireredlegacy/releases/download/V2.19.5/Pokemon.Leafgreen.Regrown.V2.19.5.Patch.bps",
+      "expected_sha256": "fbd694a928a0c40fbb9af6a420d2c8ab66b6cecee7564c98dd435f4673cc3c1e",
+      "expected_bytes": 9829562,
+      "base_sha256": "78d310d557ceebc593bd393acc52d1b19a8f023fec40bc200e6063880d8531fc",
+      "base_crc32": "D69C96CC",
+      "base_name": "LeafGreen USA v1.0",
+      "language": "Inglês",
+      "release_page": "https://github.com/Bruhcation/pokefireredlegacy/releases/tag/V2.19.5",
+      "public_creator_release": true,
+      "source_verified": true,
+      "redistribution_approved": false,
+      "permission_reference": null
+    }
+  ]
+}
