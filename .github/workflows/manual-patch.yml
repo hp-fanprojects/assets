@@ -27,7 +27,7 @@ on:
         required: false
         type: string
       base_crc32:
-        description: 'CRC32 da base (automatico para BPS/UPS; necessario para IPS)'
+        description: 'CRC32 da base (automatico para BPS/UPS; necessario para IPS/XDelta)'
         required: false
         type: string
       base_sha256:
@@ -35,7 +35,7 @@ on:
         required: false
         type: string
       patch_sha256:
-        description: 'SHA-256 do patch confirmado pelo autor (obrigatorio IPS)'
+        description: 'SHA-256 do patch confirmado pelo autor (obrigatorio IPS/XDelta)'
         required: false
         type: string
       source_url:
