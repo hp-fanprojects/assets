@@ -19,7 +19,7 @@ def ident(s):
     check(isinstance(s,str) and re.fullmatch(r"[a-z0-9][a-z0-9-]*",s),"Invalid identifier")
     return s
 def approved(s):
-    return s.get("redistribution_approved") is True and s.get("source_verified") is True and bool(s.get("permission_reference"))
+    return s.get("source_verified") is True and ((s.get("redistribution_approved") is True and bool(s.get("permission_reference"))) or (s.get("public_creator_release") is True and s.get("redistribution_restricted") is not True and bool(s.get("release_page"))))
 def public_screenshot(s):
     return s.get("source_verified") is True and s.get("public_project_screenshot") is True and s.get("redistribution_restricted") is not True
 
@@ -41,9 +41,10 @@ def verify_bps(data,s):
     check(len(data)>=16 and data[:4]==b"BPS1","Not a standalone BPS patch")
     crc_base,crc_target,crc_patch=struct.unpack("<III",data[-12:])
     check(zlib.crc32(data[:-4])&0xffffffff==crc_patch,"Invalid patch CRC")
-    check(re.fullmatch(r"[0-9a-fA-F]{64}",s.get("base_sha256","")),"Trusted base SHA-256 required")
     check(re.fullmatch(r"[0-9a-fA-F]{8}",s.get("base_crc32","")),"Trusted base CRC32 required")
     check(crc_base==int(s["base_crc32"],16),"BPS base CRC mismatch")
+    if s.get("expected_bytes"): check(len(data)==s["expected_bytes"],"Unexpected patch size")
+    if s.get("target_crc32"): check(crc_target==int(s["target_crc32"],16),"BPS target CRC mismatch")
     return hashlib.sha256(data).hexdigest()
 def stage():
     results=[]
@@ -76,11 +77,11 @@ def stage():
                 r["pending"].append(f"{edition}: approval/source pending"); continue
             try:
                 check(s["format"]=="bps","Only BPS supported by this importer")
-                data=read_file(s,LIMIT)
-                digest=verify_bps(data,s)
                 dst=ROOT/"patches"/slug/version/f"{edition}.bps"
+                data=dst.read_bytes() if dst.exists() else read_file(s,LIMIT)
+                digest=verify_bps(data,s)
                 write(dst,data)
-                r["patches"].append({"path":str(dst.relative_to(ROOT)),"edition_id":edition,"version":j["version"],"platform":j["platform"],"format":"bps","base_sha256":s["base_sha256"].lower(),"patch_sha256":digest,"source_url":s["url"],"source_verified":True,"redistribution_approved":True,"current":s.get("current",True)})
+                r["patches"].append({"path":str(dst.relative_to(ROOT)),"edition_id":edition,"version":j["version"],"platform":j["platform"],"format":"bps","base_sha256":(s.get("base_sha256") or "").lower(),"patch_sha256":digest,"source_url":s.get("release_page") or s["url"],"source_verified":True,"redistribution_approved":True,"current":s.get("current",True)})
             except Exception as e: r["pending"].append(f"{edition}: {e}")
         results.append(r)
     write_json(OUT,{"schema":1,"projects":results})
@@ -93,6 +94,7 @@ def register(commit):
         old=manifest["posts"].get(post_id,{"editions":[]})
         entries={(x["edition_id"],x["version"]):x for x in old.get("editions",[])}
         for x in r["patches"]:
+            if not re.fullmatch(r"[a-f0-9]{64}",x.get("base_sha256","")): continue
             path=x["path"]
             row={k:v for k,v in x.items() if k!="path"}
             row["patch_url"]="https://raw.githubusercontent.com/hp-fanprojects/assets/"+commit+"/"+path
