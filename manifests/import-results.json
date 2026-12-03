@@ -415,6 +415,16 @@
       ]
     },
     {
+      "slug": "pokemon-soulgold",
+      "version": "v1.2.1",
+      "post_id": "8906248114319769725",
+      "screenshots": [],
+      "patches": [],
+      "pending": [
+        "english: Original patch missing or wrong format"
+      ]
+    },
+    {
       "slug": "pokemon-team-rocket-jessie-james",
       "version": "v1.1",
       "post_id": "2166628982915376781",
@@ -502,6 +512,36 @@
         }
       ],
       "pending": []
+    },
+    {
+      "slug": "pokemon-wishes-of-tomorrow",
+      "version": "v1.2.4",
+      "post_id": "4385186467198867564",
+      "screenshots": [],
+      "patches": [],
+      "pending": [
+        "english: Original patch missing or wrong format"
+      ]
+    },
+    {
+      "slug": "pokemon-wishes-of-tomorrow",
+      "version": "v1.2.6",
+      "post_id": "4385186467198867564",
+      "screenshots": [],
+      "patches": [],
+      "pending": [
+        "english: Original patch missing or wrong format"
+      ]
+    },
+    {
+      "slug": "pokemon-wishes-of-tomorrow",
+      "version": "v1.3.2",
+      "post_id": "4385186467198867564",
+      "screenshots": [],
+      "patches": [],
+      "pending": [
+        "english: Original patch missing or wrong format"
+      ]
     }
   ]
 }
