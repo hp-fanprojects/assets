@@ -1,0 +1,88 @@
+{
+  "slug": "pokemon-repurpled",
+  "version": "v1.0.2",
+  "platform": "GB",
+  "post_id": "pending",
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/title-screen.png",
+      "alt": "Pokémon Repurpled Edition — imagem 1",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/move-infobox.png",
+      "alt": "Pokémon Repurpled Edition — imagem 2",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/town-map.png",
+      "alt": "Pokémon Repurpled Edition — imagem 3",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/learn-moves.png",
+      "alt": "Pokémon Repurpled Edition — imagem 4",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/item-sorting.png",
+      "alt": "Pokémon Repurpled Edition — imagem 5",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/base-stats.png",
+      "alt": "Pokémon Repurpled Edition — imagem 6",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/evolution-methods.png",
+      "alt": "Pokémon Repurpled Edition — imagem 7",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/learnsets.png",
+      "alt": "Pokémon Repurpled Edition — imagem 8",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/sweetheart.png",
+      "alt": "Pokémon Repurpled Edition — imagem 9",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/melthelesbian/poke-repurpled/develop/docs/gallery/auto-repel.png",
+      "alt": "Pokémon Repurpled Edition — imagem 10",
+      "source_verified": true,
+      "public_project_screenshot": true
+    }
+  ],
+  "patches": [
+    {
+      "edition_id": "english",
+      "edition_name": "Edição em inglês",
+      "format": "bps",
+      "current": true,
+      "url": "https://github.com/melthelesbian/poke-repurpled/releases/download/v1.0.2/repurpled.bps",
+      "expected_sha256": "f1d302afe7ee9883beeec1b68f776b8b3d1a7f3b47c5cc4250d0d8d9e0a33b59",
+      "expected_bytes": 231703,
+      "base_sha256": "5ca7ba01642a3b27b0cc0b5349b52792795b62d3ed977e98a09390659af96b7b",
+      "base_crc32": "9F7FDD53",
+      "base_name": "Pokémon Red (USA/Europe)",
+      "language": "Inglês",
+      "release_page": "https://github.com/melthelesbian/poke-repurpled/releases/tag/v1.0.2",
+      "public_creator_release": true,
+      "source_verified": true,
+      "redistribution_approved": false,
+      "permission_reference": null
+    }
+  ]
+}
