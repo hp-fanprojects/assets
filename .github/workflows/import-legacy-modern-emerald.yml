@@ -1,0 +1,60 @@
+name: Import Modern Emerald legacy editions
+on:
+  push:
+    paths:
+      - '.github/workflows/import-legacy-modern-emerald.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hp-asset-ingestion
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0
+      - name: Validate official BPS assets and preserve original filenames
+        run: |
+          python - <<'PY'
+          import sys, hashlib
+          sys.path.insert(0,"scripts")
+          import ingest_assets as a
+          slug="pokemon-modern-emerald"
+          entries=[("2.3.1",None,False),("3.4","f24ab9acdb92829a5a99929f40a70a37108e6885fa5507e51ae2dfcfd9024480",False),("3.6","f7717bb027aef4cf30370db195cdd43b7dff8f21409c2dad7ecbfc4f26ecad72",True)]
+          for ver,published,current in entries:
+              tag="Release"+ver
+              name="PokemonModernEmerald"+ver+".bps"
+              release="https://github.com/resetes12/pokeemerald/releases/tag/"+tag
+              url="https://github.com/resetes12/pokeemerald/releases/download/"+tag+"/"+name
+              data=a.read_file({"url":url},a.LIMIT)
+              digest=hashlib.sha256(data).hexdigest()
+              if published: a.check(digest==published,"Published SHA-256 mismatch")
+              else: a.check(hashlib.sha256(a.read_file({"url":url},a.LIMIT)).hexdigest()==digest,"Creator asset changed on recheck")
+              opts={"edition_id":"english","format":"bps","current":current,"filename":name,"url":url,"release_page":release,"source_verified":True,"public_creator_release":True,"redistribution_restricted":False,"reuse_basis":"Public standalone BPS releases from the author, who explicitly permits reuse of the game as a hack base and any repository code; no explicit mirroring restriction identified.","base_crc32":"1f1c08fb","base_sha256":"a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af","source_size":16777216,"expected_bytes":len(data),"expected_sha256":digest,"base_name":"Pokémon Emerald (USA, Europe)","language":"Inglês","edition_name":"Edição em inglês","hash_basis":"Author-published SHA-256" if published else "SHA-256 computed from two matching official asset downloads"}
+              a.verify_patch(data,opts)
+              dest=a.ROOT/"patches"/slug/("v"+ver.replace(".","-"))/name
+              if dest.exists():a.check(dest.read_bytes()==data,"Existing historical patch differs")
+              else:a.write(dest,data)
+              req=a.ROOT/"requests"/(slug+"-v"+ver.replace(".","-")+".json")
+              a.write_json(req,{"slug":slug,"version":"v"+ver,"post_id":"1828115855762941714","platform":"GBA","screenshots":[],"patches":[opts]})
+              print(ver,name,digest,flush=True)
+          PY
+      - name: Stage and register
+        run: |
+          python scripts/test_patch_ingestion.py
+          python scripts/ingest_assets.py stage
+          git config user.name "H!P FanProjects Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add patches/pokemon-modern-emerald requests/pokemon-modern-emerald-*.json manifests/import-results.json
+          if ! git diff --cached --quiet; then git commit -m "Import official Modern Emerald BPS versions"; fi
+          python scripts/ingest_assets.py register "$(git rev-parse HEAD)"
+          git add manifests/post-patches.json
+          if ! git diff --cached --quiet; then git commit -m "Register Modern Emerald version history"; fi
+          git push origin HEAD:main
