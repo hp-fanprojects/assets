@@ -4,7 +4,7 @@ Run in a checkout of hp-fanprojects/assets. No ROM files, no hidden endpoints.
 import hashlib, json, os, re, struct, sys, zlib
 from io import BytesIO
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, quote
 from urllib.request import Request, urlopen
 from PIL import Image
 
@@ -127,6 +127,25 @@ def verify_patch(data,s):
     if s.get("expected_sha256"): check(digest==s["expected_sha256"].lower(),"Patch SHA-256 mismatch")
     return digest
 
+def original_path(folder, filename, fmt):
+    check(isinstance(filename,str) and 0<len(filename)<=255 and filename not in (".","..") and "/" not in filename and "\\" not in filename and all(ord(ch)>=32 and ord(ch)!=127 for ch in filename),"Invalid original filename")
+    p=folder/filename
+    check(p.suffix.lower()=="."+fmt and p.is_file() and not p.is_symlink(),"Original patch missing or wrong format")
+    check(p.resolve().parent==folder.resolve(),"Invalid patch path")
+    return p
+
+def resolve_patch(folder,edition,s,one=False):
+    fmt=s["format"]
+    if s.get("filename"):
+        return original_path(folder,s["filename"],fmt)
+    dst=folder/f"{edition}.{fmt}"
+    if dst.exists() or s.get("url"): return dst
+    if one and folder.is_dir():
+        candidates=[p for p in folder.iterdir() if p.is_file() and not p.is_symlink() and p.suffix.lower()=="."+fmt]
+        if len(candidates)==1: return original_path(folder,candidates[0].name,fmt)
+        check(len(candidates)==0,"Multiple patches: select original filename")
+    return dst
+
 def existing_patch(dst,s):
     # A local upload must already be in the canonical destination; no arbitrary filesystem path.
     if dst.exists():
@@ -168,7 +187,7 @@ def stage():
                 check(s["format"] in ("bps","ups","ips"),"Unsupported patch format")
                 check(re.fullmatch(r"[a-fA-F0-9]{64}",s.get("base_sha256","")),"Trusted base SHA-256 required")
                 check(j["platform"] in ("GB","GBC","GBA","NDS"),"Unknown base platform")
-                dst=ROOT/"patches"/slug/version/f'{edition}.{s["format"]}'
+                dst=resolve_patch(ROOT/"patches"/slug/version,edition,s,len(j.get("patches",[]))==1)
                 data=existing_patch(dst,s)
                 digest=verify_patch(data,s)
                 if not dst.exists(): write(dst,data)
@@ -189,7 +208,7 @@ def register(commit):
             if not re.fullmatch(r"[a-f0-9]{64}",x.get("base_sha256","")): continue
             path=x["path"]
             row={k:v for k,v in x.items() if k!="path"}
-            row["patch_url"]="https://raw.githubusercontent.com/hp-fanprojects/assets/"+commit+"/"+path
+            row["patch_url"]="https://raw.githubusercontent.com/hp-fanprojects/assets/"+commit+"/"+quote(path,safe="/")
             if row["current"]:
                 for prev in entries.values():
                     if prev["edition_id"]==row["edition_id"]: prev["current"]=False
