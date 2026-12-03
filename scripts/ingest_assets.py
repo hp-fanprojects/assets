@@ -28,7 +28,7 @@ def read_file(s, limit):
     check(u.scheme=="https" and u.hostname and not u.username and not u.password,"Public HTTPS only")
     with urlopen(Request(s["url"],headers={"User-Agent":"HP-FanProjects/1.0"}),timeout=30) as f:
         final = urlparse(f.geturl())
-        check(final.scheme=="https" and final.hostname==u.hostname,"Redirect to another host requires review")
+        check(final.scheme=="https" and (final.hostname==u.hostname or (u.hostname=="github.com" and "/releases/download/" in u.path and final.hostname in ("release-assets.githubusercontent.com","objects.githubusercontent.com","github-releases.githubusercontent.com"))),"Redirect to another host requires review")
         data = f.read(limit+1)
     check(0<len(data)<=limit,"Invalid file size")
     return data
@@ -45,7 +45,9 @@ def verify_bps(data,s):
     check(crc_base==int(s["base_crc32"],16),"BPS base CRC mismatch")
     if s.get("expected_bytes"): check(len(data)==s["expected_bytes"],"Unexpected patch size")
     if s.get("target_crc32"): check(crc_target==int(s["target_crc32"],16),"BPS target CRC mismatch")
-    return hashlib.sha256(data).hexdigest()
+    digest=hashlib.sha256(data).hexdigest()
+    if s.get("expected_sha256"): check(digest==s["expected_sha256"].lower(),"Published SHA-256 mismatch")
+    return digest
 def stage():
     results=[]
     for f in sorted(JOBS.glob("*.json")):
@@ -77,11 +79,13 @@ def stage():
                 r["pending"].append(f"{edition}: approval/source pending"); continue
             try:
                 check(s["format"]=="bps","Only BPS supported by this importer")
+                check(re.fullmatch(r"[a-fA-F0-9]{64}",s.get("base_sha256","")),"Trusted base SHA-256 required")
+                check(j["platform"] in ("GB","GBC","GBA","NDS"),"Unknown base platform")
                 dst=ROOT/"patches"/slug/version/f"{edition}.bps"
                 data=dst.read_bytes() if dst.exists() else read_file(s,LIMIT)
                 digest=verify_bps(data,s)
                 write(dst,data)
-                r["patches"].append({"path":str(dst.relative_to(ROOT)),"edition_id":edition,"version":j["version"],"platform":j["platform"],"format":"bps","base_sha256":(s.get("base_sha256") or "").lower(),"patch_sha256":digest,"source_url":s.get("release_page") or s["url"],"source_verified":True,"redistribution_approved":True,"current":s.get("current",True)})
+                r["patches"].append({"path":str(dst.relative_to(ROOT)),"edition_id":edition,"version":j["version"],"platform":j["platform"],"format":"bps","base_sha256":(s.get("base_sha256") or "").lower(),"patch_sha256":digest,"source_url":s.get("release_page") or s["url"],"source_verified":True,"redistribution_approved":True,"current":s.get("current",True),"base_name":s.get("base_name"),"language":s.get("language"),"edition":s.get("edition_name")})
             except Exception as e: r["pending"].append(f"{edition}: {e}")
         results.append(r)
     write_json(OUT,{"schema":1,"projects":results})
@@ -91,6 +95,7 @@ def register(commit):
     for r in json.loads(OUT.read_text())["projects"]:
         if not r["patches"]: continue
         post_id=r["post_id"]
+        if not re.fullmatch(r"[1-9][0-9]{0,23}",post_id): continue  # staging before draft creation
         old=manifest["posts"].get(post_id,{"editions":[]})
         entries={(x["edition_id"],x["version"]):x for x in old.get("editions",[])}
         for x in r["patches"]:
