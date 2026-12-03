@@ -1,4 +1,4 @@
-"""Import publicly distributed project screenshots and verified standalone BPS patches.
+"""Import publicly distributed project screenshots and verified standalone BPS, UPS and IPS patches.
 Run in a checkout of hp-fanprojects/assets. No ROM files, no hidden endpoints.
 """
 import hashlib, json, os, re, struct, sys, zlib
@@ -48,6 +48,93 @@ def verify_bps(data,s):
     digest=hashlib.sha256(data).hexdigest()
     if s.get("expected_sha256"): check(digest==s["expected_sha256"].lower(),"Published SHA-256 mismatch")
     return digest
+
+def read_var(data, p, end):
+    value, shift = 0, 1
+    for _ in range(8):
+        check(p < end, "Truncated patch number")
+        b = data[p]; p += 1
+        value += (b & 127) * shift
+        check(value <= (1 << 53)-1, "Invalid patch number")
+        if b & 128: return value, p
+        shift <<= 7
+        value += shift
+    raise ValueError("Invalid patch number")
+
+ROM_LIMIT = 128 * 1024 * 1024
+def verify_ups(data,s):
+    check(len(data)>=18 and data[:4]==b"UPS1","Not a standalone UPS patch")
+    end=len(data)-12
+    base,target,patch=struct.unpack("<III",data[end:])
+    check(zlib.crc32(data[:-4]) & 0xffffffff == patch,"Invalid patch CRC")
+    check(re.fullmatch(r"[a-fA-F0-9]{8}",s.get("base_crc32","")),"Trusted base CRC32 required")
+    check(base==int(s["base_crc32"],16),"UPS base CRC mismatch")
+    src,p=read_var(data,4,end)
+    dst,p=read_var(data,p,end)
+    check(0<src<=ROM_LIMIT and 0<dst<=ROM_LIMIT,"Invalid UPS ROM size")
+    if s.get("source_size") is not None: check(src==s["source_size"],"UPS source size mismatch")
+    if s.get("target_size") is not None: check(dst==s["target_size"],"UPS target size mismatch")
+    offset=0
+    while p<end:
+        delta,p=read_var(data,p,end)
+        offset+=delta
+        check(offset<max(src,dst),"UPS offset out of bounds")
+        stop=data.find(b"\0",p,end)
+        check(stop>=0,"Unterminated UPS record")
+        check(stop>p and offset+stop-p<=max(src,dst),"Invalid UPS XOR record")
+        offset+=stop-p+1
+        p=stop+1
+    if s.get("target_crc32"): check(target==int(s["target_crc32"],16),"UPS target CRC mismatch")
+
+def verify_ips(data,s):
+    check(len(data)>=8 and data[:5]==b"PATCH","Not a standalone IPS patch")
+    # IPS has no inherent source or target checksum.
+    check(re.fullmatch(r"[a-fA-F0-9]{64}",s.get("expected_sha256","")),"Trusted IPS patch SHA-256 required")
+    p=5
+    while True:
+        check(p+3<=len(data),"Missing IPS EOF")
+        if data[p:p+3]==b"EOF":
+            p+=3
+            check(len(data)-p in (0,3),"Unexpected IPS trailer")
+            if len(data)-p==3: check(0<int.from_bytes(data[p:],"big")<=ROM_LIMIT,"Invalid IPS output size")
+            break
+        offset=int.from_bytes(data[p:p+3],"big"); p+=3
+        check(p+2<=len(data),"Truncated IPS length")
+        count=int.from_bytes(data[p:p+2],"big"); p+=2
+        if count:
+            check(p+count<=len(data),"Truncated IPS data")
+            p+=count
+        else:
+            check(p+3<=len(data),"Truncated IPS RLE")
+            count=int.from_bytes(data[p:p+2],"big"); p+=3
+            check(count>0,"Invalid IPS RLE")
+        check(offset+count<=ROM_LIMIT,"IPS output limit exceeded")
+
+def verify_patch(data,s):
+    check(0<len(data)<=LIMIT,"Invalid patch size")
+    fmt=s["format"]
+    if fmt=="bps":
+        digest=verify_bps(data,s)
+    elif fmt=="ups":
+        verify_ups(data,s)
+        digest=hashlib.sha256(data).hexdigest()
+    elif fmt=="ips":
+        verify_ips(data,s)
+        digest=hashlib.sha256(data).hexdigest()
+    else:
+        raise ValueError("Unsupported patch format; use BPS, UPS or IPS")
+    if s.get("expected_bytes") is not None: check(len(data)==s["expected_bytes"],"Unexpected patch size")
+    if s.get("expected_sha256"): check(digest==s["expected_sha256"].lower(),"Patch SHA-256 mismatch")
+    return digest
+
+def existing_patch(dst,s):
+    # A local upload must already be in the canonical destination; no arbitrary filesystem path.
+    if dst.exists():
+        check(dst.is_file() and not dst.is_symlink() and 0<dst.stat().st_size<=LIMIT,"Invalid local patch")
+        return dst.read_bytes()
+    check(bool(s.get("url")),"Standalone patch not uploaded or URL not supplied")
+    return read_file(s,LIMIT)
+
 def stage():
     results=[]
     for f in sorted(JOBS.glob("*.json")):
@@ -78,14 +165,14 @@ def stage():
             if not approved(s):
                 r["pending"].append(f"{edition}: approval/source pending"); continue
             try:
-                check(s["format"]=="bps","Only BPS supported by this importer")
+                check(s["format"] in ("bps","ups","ips"),"Unsupported patch format")
                 check(re.fullmatch(r"[a-fA-F0-9]{64}",s.get("base_sha256","")),"Trusted base SHA-256 required")
                 check(j["platform"] in ("GB","GBC","GBA","NDS"),"Unknown base platform")
-                dst=ROOT/"patches"/slug/version/f"{edition}.bps"
-                data=dst.read_bytes() if dst.exists() else read_file(s,LIMIT)
-                digest=verify_bps(data,s)
-                write(dst,data)
-                r["patches"].append({"path":str(dst.relative_to(ROOT)),"edition_id":edition,"version":j["version"],"platform":j["platform"],"format":"bps","base_sha256":(s.get("base_sha256") or "").lower(),"patch_sha256":digest,"source_url":s.get("release_page") or s["url"],"source_verified":True,"redistribution_approved":True,"current":s.get("current",True),"base_name":s.get("base_name"),"language":s.get("language"),"edition":s.get("edition_name")})
+                dst=ROOT/"patches"/slug/version/f'{edition}.{s["format"]}'
+                data=existing_patch(dst,s)
+                digest=verify_patch(data,s)
+                if not dst.exists(): write(dst,data)
+                r["patches"].append({"path":str(dst.relative_to(ROOT)),"edition_id":edition,"version":j["version"],"platform":j["platform"],"format":s["format"],"base_sha256":(s.get("base_sha256") or "").lower(),"patch_sha256":digest,"source_url":s.get("release_page") or s.get("url") or s.get("permission_reference"),"source_verified":True,"redistribution_approved":True,"current":s.get("current",True),"base_name":s.get("base_name"),"language":s.get("language"),"edition":s.get("edition_name")})
             except Exception as e: r["pending"].append(f"{edition}: {e}")
         results.append(r)
     write_json(OUT,{"schema":1,"projects":results})
