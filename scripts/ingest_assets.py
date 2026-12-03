@@ -1,4 +1,4 @@
-"""Import explicitly approved screenshots and standalone BPS patches.
+"""Import publicly distributed project screenshots and verified standalone BPS patches.
 Run in a checkout of hp-fanprojects/assets. No ROM files, no hidden endpoints.
 """
 import hashlib, json, os, re, struct, sys, zlib
@@ -20,6 +20,9 @@ def ident(s):
     return s
 def approved(s):
     return s.get("redistribution_approved") is True and s.get("source_verified") is True and bool(s.get("permission_reference"))
+def public_screenshot(s):
+    return s.get("source_verified") is True and s.get("public_project_screenshot") is True and s.get("redistribution_restricted") is not True
+
 def read_file(s, limit):
     u = urlparse(s["url"])
     check(u.scheme=="https" and u.hostname and not u.username and not u.password,"Public HTTPS only")
@@ -48,9 +51,16 @@ def stage():
         j=json.loads(f.read_text()); slug=ident(j["slug"]); version=ident(j["version"].replace(".","-"))
         r={"slug":slug,"version":j["version"],"post_id":str(j["post_id"]),"screenshots":[],"patches":[],"pending":[]}
         for n,s in enumerate(j.get("screenshots",[]),1):
-            if not approved(s):
-                r["pending"].append(f"screenshot-{n}: approval/source pending"); continue
+            if not public_screenshot(s):
+                r["pending"].append(f"screenshot-{n}: public source missing or restricted"); continue
             try:
+                dst=ROOT/"screenshots"/slug/version/f"{n:02d}.webp"
+                if dst.exists():
+                    with Image.open(dst) as cached:
+                        cached.load()
+                        check(cached.format=="WEBP","Invalid cached image")
+                        r["screenshots"].append({"path":str(dst.relative_to(ROOT)),"width":cached.width,"height":cached.height,"alt":s["alt"],"source_url":s["url"]})
+                    continue
                 raw=read_file(s,10*1024*1024)
                 im=Image.open(BytesIO(raw))
                 check(im.format in ("PNG","WEBP","JPEG") and im.width<=4096 and im.height<=4096,"Invalid image")
