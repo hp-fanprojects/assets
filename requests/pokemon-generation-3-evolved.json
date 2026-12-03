@@ -1,0 +1,27 @@
+{
+  "slug": "pokemon-generation-3-evolved",
+  "version": "v1.0.26",
+  "platform": "GBA",
+  "post_id": "pending",
+  "screenshots": [],
+  "patches": [
+    {
+      "edition_id": "english",
+      "edition_name": "Edição em inglês",
+      "format": "bps",
+      "current": true,
+      "url": "https://github.com/specimendelta/Pokemon-Gen-3-Evolved/releases/download/v1.0.26/Pokemon_Gen_3_Evolved_v1.0.26.bps",
+      "expected_sha256": "68a1f044a3a34f294aeacd2a80048842daeddcae25818f54ad5da8e0ab5cb02a",
+      "expected_bytes": 18822732,
+      "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+      "base_crc32": "DD88761C",
+      "base_name": "FireRed USA v1.0",
+      "language": "Inglês",
+      "release_page": "https://github.com/specimendelta/Pokemon-Gen-3-Evolved/releases/tag/v1.0.26",
+      "public_creator_release": true,
+      "source_verified": true,
+      "redistribution_approved": false,
+      "permission_reference": null
+    }
+  ]
+}
