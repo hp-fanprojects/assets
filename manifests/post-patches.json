@@ -14,7 +14,10 @@
           "source_verified": true,
           "redistribution_approved": true,
           "current": true,
-          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/3305e989f6147712237d701da97e9f1acc4eec9d/patches/pokemon-team-rocket-jessie-james/v1-1/english.bps"
+          "base_name": "Pokémon FireRed (USA) v1.0",
+          "language": "English",
+          "edition": null,
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/3797ad31da570aa3d9f924773c4ef422276b17b5/patches/pokemon-team-rocket-jessie-james/v1-1/english.bps"
         }
       ]
     }
