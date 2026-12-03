@@ -1,0 +1,27 @@
+{
+  "slug": "pokemon-soulgold",
+  "post_id": "8906248114319769725",
+  "version": "v1.2.1",
+  "platform": "GBA",
+  "screenshots": [],
+  "patches": [
+    {
+      "edition_id": "english",
+      "format": "bps",
+      "current": true,
+      "filename": "soulgold.bps",
+      "url": "https://github.com/Eemeliri/soulgold/releases/download/1.2.1/soulgold.bps",
+      "release_page": "https://github.com/Eemeliri/soulgold/releases/tag/1.2.1",
+      "source_verified": true,
+      "public_creator_release": true,
+      "redistribution_restricted": false,
+      "base_crc32": "1f1c08fb",
+      "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+      "source_size": 16777216,
+      "expected_sha256": "c14194c6b8d30716fc81937bfd2a1edfb8ccaa9dd4972d56d9616715be9dea02",
+      "base_name": "Pokémon Emerald (USA, Europe)",
+      "language": "Inglês",
+      "edition_name": "Edição em inglês"
+    }
+  ]
+}
