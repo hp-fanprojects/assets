@@ -50,4 +50,18 @@ class Patches(unittest.TestCase):
             self.assertEqual(a.existing_patch(p,{}),UPS)
             with self.assertRaises(ValueError): a.existing_patch(Path(d)/"missing.ups",{})
 
+
+class XDelta(unittest.TestCase):
+    def test_xdelta(self):
+        raw=bytes([214,195,196,0,0,1,4,0,8,5,0,1,1,1,9,163,0])
+        opts={**job("xdelta",raw),"target_size":5}
+        self.assertEqual(a.verify_patch(raw,opts),hashlib.sha256(raw).hexdigest())
+        with self.assertRaises(ValueError):a.verify_patch(raw,{**opts,"source_size":3})
+        with self.assertRaises(ValueError):a.verify_patch(raw,{**opts,"expected_sha256":""})
+        bad=raw[:-1]
+        with self.assertRaises(ValueError):a.verify_patch(bad,{**opts,"expected_sha256":hashlib.sha256(bad).hexdigest(),"expected_bytes":len(bad)})
+        bad=bytearray(raw);bad[10]=1
+        with self.assertRaises(ValueError):a.verify_patch(bytes(bad),{**opts,"expected_sha256":hashlib.sha256(bad).hexdigest()})
+        self.assertEqual(a.patch_format("game.vcdiff"),"xdelta")
+        self.assertEqual(a.patch_format("game.xdelta3"),"xdelta")
 if __name__=="__main__": unittest.main()
