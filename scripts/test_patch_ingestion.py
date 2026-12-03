@@ -64,4 +64,15 @@ class XDelta(unittest.TestCase):
         with self.assertRaises(ValueError):a.verify_patch(bytes(bad),{**opts,"expected_sha256":hashlib.sha256(bad).hexdigest()})
         self.assertEqual(a.patch_format("game.vcdiff"),"xdelta")
         self.assertEqual(a.patch_format("game.xdelta3"),"xdelta")
+class NamedDownload(unittest.TestCase):
+    def test_named_remote_patch(self):
+        with tempfile.TemporaryDirectory() as d:
+            folder=Path(d)/"new-version"
+            p=a.resolve_patch(folder,"english",{"format":"bps","filename":"Game-v1.2.bps","url":"https://example.invalid/Game-v1.2.bps"},True)
+            self.assertEqual(p,folder/"Game-v1.2.bps")
+            with self.assertRaises(ValueError):
+                a.resolve_patch(folder,"english",{"format":"bps","filename":"Game-v1.2.bps"},True)
+            for name in ("../escape.bps","Game.ips","a/b.bps"):
+                with self.assertRaises(ValueError):
+                    a.resolve_patch(folder,"english",{"format":"bps","filename":name,"url":"https://example.invalid/patch"},True)
 if __name__=="__main__": unittest.main()
