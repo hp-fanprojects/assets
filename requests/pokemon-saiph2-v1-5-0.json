@@ -1,0 +1,26 @@
+{
+  "slug": "pokemon-saiph2",
+  "version": "v1.5.0",
+  "platform": "GBA",
+  "post_id": "3231989132470257199",
+  "screenshots": [],
+  "patches": [
+    {
+      "edition_id": "english",
+      "format": "ups",
+      "current": true,
+      "url": "https://drive.usercontent.google.com/download?id=1Mq0z6hFnRyGfbObt-w_M1et1JsgG_4Qq&export=download",
+      "source_filename": "Pokemon Saiph 2 Full Release v1_5_0.ups",
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-saiph-2-the-vytroverse-part-3-full-game-v1-5-0-in-english-v1-4-0-in-spanish-available.458509/",
+      "source_verified": true,
+      "redistribution_approved": true,
+      "permission_reference": "https://www.pokecommunity.com/threads/pok%C3%A9mon-saiph-2-the-vytroverse-part-3-full-game-v1-5-0-in-english-v1-4-0-in-spanish-available.458509/",
+      "base_crc32": "dd88761c",
+      "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+      "base_name": "Pokémon FireRed (USA) v1.0",
+      "source_size": 16777216,
+      "language": "Inglês",
+      "edition_name": "Edição em inglês"
+    }
+  ]
+}
