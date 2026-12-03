@@ -1,0 +1,30 @@
+{
+  "slug": "pokemon-modern-emerald",
+  "version": "v2.3.1",
+  "post_id": "1828115855762941714",
+  "platform": "GBA",
+  "screenshots": [],
+  "patches": [
+    {
+      "edition_id": "english",
+      "format": "bps",
+      "current": false,
+      "filename": "PokemonModernEmerald2.3.1.bps",
+      "url": "https://github.com/resetes12/pokeemerald/releases/download/Release2.3.1/PokemonModernEmerald2.3.1.bps",
+      "release_page": "https://github.com/resetes12/pokeemerald/releases/tag/Release2.3.1",
+      "source_verified": true,
+      "public_creator_release": true,
+      "redistribution_restricted": false,
+      "reuse_basis": "Public standalone BPS releases from the author, who explicitly permits reuse of the game as a hack base and any repository code; no explicit mirroring restriction identified.",
+      "base_crc32": "1f1c08fb",
+      "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+      "source_size": 16777216,
+      "expected_bytes": 5330812,
+      "expected_sha256": "9101d2ff2943eb6584cf457d3bb49fba90a5e97128f84b52792d46f3ae373e68",
+      "base_name": "Pokémon Emerald (USA, Europe)",
+      "language": "Inglês",
+      "edition_name": "Edição em inglês",
+      "hash_basis": "SHA-256 computed from two matching official asset downloads"
+    }
+  ]
+}

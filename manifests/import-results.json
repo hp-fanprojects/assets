@@ -207,6 +207,81 @@
       "pending": []
     },
     {
+      "slug": "pokemon-modern-emerald",
+      "version": "v2.3.1",
+      "post_id": "1828115855762941714",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/pokemon-modern-emerald/v2-3-1/PokemonModernEmerald2.3.1.bps",
+          "edition_id": "english",
+          "version": "v2.3.1",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "9101d2ff2943eb6584cf457d3bb49fba90a5e97128f84b52792d46f3ae373e68",
+          "source_url": "https://github.com/resetes12/pokeemerald/releases/tag/Release2.3.1",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": false,
+          "base_name": "Pokémon Emerald (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês"
+        }
+      ],
+      "pending": []
+    },
+    {
+      "slug": "pokemon-modern-emerald",
+      "version": "v3.4",
+      "post_id": "1828115855762941714",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/pokemon-modern-emerald/v3-4/PokemonModernEmerald3.4.bps",
+          "edition_id": "english",
+          "version": "v3.4",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "f24ab9acdb92829a5a99929f40a70a37108e6885fa5507e51ae2dfcfd9024480",
+          "source_url": "https://github.com/resetes12/pokeemerald/releases/tag/Release3.4",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": false,
+          "base_name": "Pokémon Emerald (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês"
+        }
+      ],
+      "pending": []
+    },
+    {
+      "slug": "pokemon-modern-emerald",
+      "version": "v3.6",
+      "post_id": "1828115855762941714",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/pokemon-modern-emerald/v3-6/PokemonModernEmerald3.6.bps",
+          "edition_id": "english",
+          "version": "v3.6",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "f7717bb027aef4cf30370db195cdd43b7dff8f21409c2dad7ecbfc4f26ecad72",
+          "source_url": "https://github.com/resetes12/pokeemerald/releases/tag/Release3.6",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês"
+        }
+      ],
+      "pending": []
+    },
+    {
       "slug": "pokemon-repurpled",
       "version": "v1.0.2",
       "post_id": "pending",
