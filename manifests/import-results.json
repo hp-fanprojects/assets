@@ -5,18 +5,73 @@
       "slug": "pokemon-team-rocket-jessie-james",
       "version": "v1.1",
       "post_id": "2166628982915376781",
-      "screenshots": [],
+      "screenshots": [
+        {
+          "path": "screenshots/pokemon-team-rocket-jessie-james/v1-1/01.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Team Rocket: Jessie & James — imagem do projeto 1",
+          "source_url": "https://images.hackdex.app/pokemon-team-rocket-jessie-james/1795882734601-0.png"
+        },
+        {
+          "path": "screenshots/pokemon-team-rocket-jessie-james/v1-1/02.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Team Rocket: Jessie & James — imagem do projeto 2",
+          "source_url": "https://images.hackdex.app/pokemon-team-rocket-jessie-james/1795882651939-5.png"
+        },
+        {
+          "path": "screenshots/pokemon-team-rocket-jessie-james/v1-1/03.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Team Rocket: Jessie & James — imagem do projeto 3",
+          "source_url": "https://images.hackdex.app/pokemon-team-rocket-jessie-james/1795882648341-2.png"
+        },
+        {
+          "path": "screenshots/pokemon-team-rocket-jessie-james/v1-1/04.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Team Rocket: Jessie & James — imagem do projeto 4",
+          "source_url": "https://images.hackdex.app/pokemon-team-rocket-jessie-james/1795882738761-3.png"
+        },
+        {
+          "path": "screenshots/pokemon-team-rocket-jessie-james/v1-1/05.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Team Rocket: Jessie & James — imagem do projeto 5",
+          "source_url": "https://images.hackdex.app/pokemon-team-rocket-jessie-james/1795882656762-9.png"
+        },
+        {
+          "path": "screenshots/pokemon-team-rocket-jessie-james/v1-1/06.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Team Rocket: Jessie & James — imagem do projeto 6",
+          "source_url": "https://images.hackdex.app/pokemon-team-rocket-jessie-james/1795882735855-1.png"
+        },
+        {
+          "path": "screenshots/pokemon-team-rocket-jessie-james/v1-1/07.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Team Rocket: Jessie & James — imagem do projeto 7",
+          "source_url": "https://images.hackdex.app/pokemon-team-rocket-jessie-james/1795882645413-0.png"
+        },
+        {
+          "path": "screenshots/pokemon-team-rocket-jessie-james/v1-1/08.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Team Rocket: Jessie & James — imagem do projeto 8",
+          "source_url": "https://images.hackdex.app/pokemon-team-rocket-jessie-james/1795882737601-2.png"
+        },
+        {
+          "path": "screenshots/pokemon-team-rocket-jessie-james/v1-1/09.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Team Rocket: Jessie & James — imagem do projeto 9",
+          "source_url": "https://images.hackdex.app/pokemon-team-rocket-jessie-james/1795882739963-4.png"
+        }
+      ],
       "patches": [],
       "pending": [
-        "screenshot-1: approval/source pending",
-        "screenshot-2: approval/source pending",
-        "screenshot-3: approval/source pending",
-        "screenshot-4: approval/source pending",
-        "screenshot-5: approval/source pending",
-        "screenshot-6: approval/source pending",
-        "screenshot-7: approval/source pending",
-        "screenshot-8: approval/source pending",
-        "screenshot-9: approval/source pending",
         "english: approval/source pending"
       ]
     }
