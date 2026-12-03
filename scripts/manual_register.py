@@ -58,7 +58,7 @@ def build(inputs, commit):
     expected=inputs.get("patch_sha256","").strip().lower()
     a.check(not expected or re.fullmatch(r"[0-9a-f]{64}",expected),"SHA-256 do patch inválido.")
     if fmt in ("ips","xdelta"): a.check(bool(expected),"IPS/XDelta exigem SHA-256 do patch confirmado pelo desenvolvedor.")
-    digest=a.verify_patch(raw,{"format":fmt,"base_crc32":base_crc,"expected_sha256":expected,"source_size":b["size"]})
+    digest=a.verify_patch(raw,{"format":fmt,"base_crc32":base_crc,"expected_sha256":expected,"source_size":b["size"],"allow_native_xdelta":True})
     a.check(re.fullmatch(r"[a-f0-9]{40}",commit),"Commit inválido.")
     rel=file.relative_to(ROOT).as_posix()
     name,language=NAMES.get(edition,(edition,None))
