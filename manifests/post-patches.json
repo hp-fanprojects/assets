@@ -17,7 +17,7 @@
           "base_name": "Pokémon FireRed (USA) v1.0",
           "language": "English",
           "edition": null,
-          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/d71f5b1b8e188d73b58c21f351a49c0396d8bd9b/patches/pokemon-team-rocket-jessie-james/v1-1/english.bps"
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/412ffb285473ef89d725cdee4ee8da55ebdda518/patches/pokemon-team-rocket-jessie-james/v1-1/english.bps"
         }
       ]
     },
@@ -39,6 +39,26 @@
           "edition": "Edição em inglês",
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/bedb8c5d93aa403eae313b795d3f121cef1be5d3/patches/pokemon-crystal-advance-redux/v2-12-26/2-12-26-Crystal%20Advance-Redux.ups",
           "approval_basis": "Editorial approval to use the user-uploaded standalone patch; public creator release referenced; no independent explicit redistribution license verified."
+        }
+      ]
+    },
+    "3231989132470257199": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v1.4.0",
+          "platform": "GBA",
+          "format": "ups",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "4488c2dc7d972772bac09763d28499f7ea8f799173156126b5523ba1b6fbb5c4",
+          "source_url": "https://www.pokecommunity.com/threads/pok%C3%A9mon-saiph-2-the-vytroverse-part-3-full-game-v1-5-0-in-english-v1-4-0-in-spanish-available.458509/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": false,
+          "base_name": "Pokémon FireRed (USA) v1.0",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/412ffb285473ef89d725cdee4ee8da55ebdda518/patches/pokemon-saiph2/v1-4-0/english.ups"
         }
       ]
     }
