@@ -65,6 +65,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install Pillow==11.3.0
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends xdelta3
       - run: python scripts/test_patch_ingestion.py
       - name: Validate existing UPS with its original filename (no registration)
         if: github.event_name == 'push'
@@ -90,6 +91,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install Pillow==11.3.0
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends xdelta3
       - name: Validate and register selected patch
         env:
           HP_POST: ${{ inputs.post }}
