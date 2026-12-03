@@ -20,6 +20,27 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/d2286cebd971deda6973a8c7005764f8f8babb9f/patches/pokemon-team-rocket-jessie-james/v1-1/english.bps"
         }
       ]
+    },
+    "6319133054751666367": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v2-12-26",
+          "platform": "GBA",
+          "format": "ups",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "147a97221a81a179f99648064e920817b4e9da3669e9f7c4696e62c3defc5a28",
+          "source_url": "https://www.pokecommunity.com/threads/pok%C3%A9mon-crystal-advance-redux.527988/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA) v1.0",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/bedb8c5d93aa403eae313b795d3f121cef1be5d3/patches/pokemon-crystal-advance-redux/v2-12-26/2-12-26-Crystal%20Advance-Redux.ups",
+          "approval_basis": "Editorial approval to use the user-uploaded standalone patch; public creator release referenced; no independent explicit redistribution license verified."
+        }
+      ]
     }
   }
 }
