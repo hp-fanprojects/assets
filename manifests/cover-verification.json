@@ -13,5 +13,20 @@
     "template_sha256": "8e3b1fa2410311d5ac11caf9ae62f1f8f342c5676a77e6924fb42f462ce93244",
     "url": "https://raw.githubusercontent.com/hp-fanprojects/assets/6acee1b77d8daa85031d8e1d047303ba51f0058a/pokemon-crestfall-v2-1-0-gba-rom-hack-heypikachu.webp",
     "width": 1280
+  },
+  "pokemon-tag-team-trials@v2.0.3": {
+    "geometry_verified": true,
+    "height": 768,
+    "path": "pokemon-tag-team-trials-v2-0-3-gba-rom-hack-heypikachu.webp",
+    "public_verified": true,
+    "sha256": "562ef565216522e39644e072eae612bc99f36528d0bebfab39f1b582021a38d7",
+    "source_height": 160,
+    "source_path": "screenshots/pokemon-tag-team-trials/v2-0-3/01.webp",
+    "source_sha256": "47e15f3841397f2fe139d35b5db1b9f1058fc654d9a77ea55013566b81a26d5f",
+    "source_width": 240,
+    "template_path": "BASE-ROM-HACKS-GBA-CAPA-MIDIAS-HEYPIKACHU.webp",
+    "template_sha256": "8e3b1fa2410311d5ac11caf9ae62f1f8f342c5676a77e6924fb42f462ce93244",
+    "url": "https://raw.githubusercontent.com/hp-fanprojects/assets/5490d3bdc73ba2fa8a58cfe8c779dd28d45b828a/pokemon-tag-team-trials-v2-0-3-gba-rom-hack-heypikachu.webp",
+    "width": 1280
   }
 }
