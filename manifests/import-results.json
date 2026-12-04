@@ -7,11 +7,24 @@
       "post_id": "staging",
       "screenshots": [],
       "patches": [],
-      "pending": [
-        "cover: Title screen aspect ratio mismatch"
-      ],
+      "pending": [],
       "request_sha256": "95cc1d433808efde8065554d0d7b023424d106e8d6fec3b325fa6af8f99e39b8",
-      "asset_sha256": {}
+      "cover": {
+        "path": "pokemon-crestfall-v2-1-0-gba-rom-hack-heypikachu.webp",
+        "width": 1280,
+        "height": 768,
+        "source_width": 552,
+        "source_height": 365,
+        "geometry_verified": true,
+        "sha256": "2bb6b12a31437d14483ff0e4daa1714896df39efc23c6b255afbb80e2313641e",
+        "source_sha256": "1ef10fdeba5af2f393c6c93a0d355081300e4185af18ea8138e3f63a5d201af0",
+        "template_sha256": "8e3b1fa2410311d5ac11caf9ae62f1f8f342c5676a77e6924fb42f462ce93244",
+        "source_path": "screenshots/pokemon-crestfall/v2-1-0/CF-SS1.png",
+        "template_path": "BASE-ROM-HACKS-GBA-CAPA-MIDIAS-HEYPIKACHU.webp"
+      },
+      "asset_sha256": {
+        "pokemon-crestfall-v2-1-0-gba-rom-hack-heypikachu.webp": "2bb6b12a31437d14483ff0e4daa1714896df39efc23c6b255afbb80e2313641e"
+      }
     },
     {
       "slug": "pokemon-emerald-rogue",
