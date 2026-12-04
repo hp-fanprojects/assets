@@ -1,0 +1,34 @@
+name: H!P Crestfall cover
+on:
+  push:
+    paths:
+      - '.github/workflows/crestfall-cover.yml'
+permissions:
+  contents: write
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0
+      - run: |
+          python - <<'PY'
+          from PIL import Image, ImageOps
+          base = Image.open("BASE-ROM-HACKS-GBA-CAPA-MIDIAS-HEYPIKACHU.webp").convert("RGB")
+          src = Image.open("screenshots/pokemon-crestfall/v2-1-0/CF-SS1.png").convert("RGB")
+          assert base.size == (1280,768)
+          assert abs(src.width/src.height-1.5)<.03
+          box=(364,163,926,539)
+          base.paste(src.resize((562,376),Image.Resampling.NEAREST),box[:2])
+          name="pokemon-crestfall-v2-1-0-gba-rom-hack-heypikachu.webp"
+          base.save(name,"WEBP",lossless=True,method=6)
+          assert Image.open(name).size == (1280,768)
+          PY
+          git config user.name "H!P FanProjects Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add pokemon-crestfall-v2-1-0-gba-rom-hack-heypikachu.webp
+          git commit -m "Add official Crestfall v2.1.0 GBA cover"
+          git push
