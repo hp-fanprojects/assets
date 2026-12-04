@@ -704,6 +704,35 @@
       }
     },
     {
+      "slug": "pokemon-tag-team-trials",
+      "version": "v3.0.0",
+      "post_id": "staging",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/pokemon-tag-team-trials/v3-0-0/Tag Team Trials v3.0.0.xdelta",
+          "edition_id": "english",
+          "version": "v3.0.0",
+          "platform": "GBA",
+          "format": "xdelta",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "60218c8e5efc93f4db53469035dea4017e8ccc6aef49f03445c630135a5cbcb4",
+          "source_url": "https://cdn.discordapp.com/attachments/948764006108262440/1577320799600250890/Tag_Team_Trials_v3.0.0.xdelta",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA/Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês"
+        }
+      ],
+      "pending": [],
+      "request_sha256": "68dede93d5a9dd11a0ff867868c57be3450c5310ebb4a47fe895ff53ae1fb541",
+      "asset_sha256": {
+        "patches/pokemon-tag-team-trials/v3-0-0/Tag Team Trials v3.0.0.xdelta": "60218c8e5efc93f4db53469035dea4017e8ccc6aef49f03445c630135a5cbcb4"
+      }
+    },
+    {
       "slug": "pokemon-team-rocket-jessie-james",
       "version": "v1.1",
       "post_id": "2166628982915376781",
