@@ -606,6 +606,104 @@
       }
     },
     {
+      "slug": "pokemon-tag-team-trials",
+      "version": "v2.0.3",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/pokemon-tag-team-trials/v2-0-3/01.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Tag Team Trials — tela de título",
+          "source_url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808172481-0.png"
+        },
+        {
+          "path": "screenshots/pokemon-tag-team-trials/v2-0-3/02.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Tag Team Trials — imagem do projeto 1",
+          "source_url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808173984-1.png"
+        },
+        {
+          "path": "screenshots/pokemon-tag-team-trials/v2-0-3/03.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Tag Team Trials — imagem do projeto 2",
+          "source_url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808175056-2.png"
+        },
+        {
+          "path": "screenshots/pokemon-tag-team-trials/v2-0-3/04.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Tag Team Trials — imagem do projeto 3",
+          "source_url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808176091-3.png"
+        },
+        {
+          "path": "screenshots/pokemon-tag-team-trials/v2-0-3/05.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Tag Team Trials — imagem do projeto 4",
+          "source_url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808177070-4.png"
+        },
+        {
+          "path": "screenshots/pokemon-tag-team-trials/v2-0-3/06.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Tag Team Trials — imagem do projeto 5",
+          "source_url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808178123-5.png"
+        },
+        {
+          "path": "screenshots/pokemon-tag-team-trials/v2-0-3/07.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Tag Team Trials — imagem do projeto 6",
+          "source_url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808179213-6.png"
+        },
+        {
+          "path": "screenshots/pokemon-tag-team-trials/v2-0-3/08.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Tag Team Trials — imagem do projeto 7",
+          "source_url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808180148-7.png"
+        },
+        {
+          "path": "screenshots/pokemon-tag-team-trials/v2-0-3/09.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Tag Team Trials — imagem do projeto 8",
+          "source_url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808181163-8.png"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "b0aa7c1c0b390f508883cf5008ad44447132eecf1cd978e6dddcd5232da0deb7",
+      "cover": {
+        "path": "pokemon-tag-team-trials-v2-0-3-gba-rom-hack-heypikachu.webp",
+        "width": 1280,
+        "height": 768,
+        "source_width": 240,
+        "source_height": 160,
+        "geometry_verified": true,
+        "sha256": "562ef565216522e39644e072eae612bc99f36528d0bebfab39f1b582021a38d7",
+        "source_sha256": "47e15f3841397f2fe139d35b5db1b9f1058fc654d9a77ea55013566b81a26d5f",
+        "template_sha256": "8e3b1fa2410311d5ac11caf9ae62f1f8f342c5676a77e6924fb42f462ce93244",
+        "source_path": "screenshots/pokemon-tag-team-trials/v2-0-3/01.webp",
+        "template_path": "BASE-ROM-HACKS-GBA-CAPA-MIDIAS-HEYPIKACHU.webp"
+      },
+      "asset_sha256": {
+        "screenshots/pokemon-tag-team-trials/v2-0-3/01.webp": "47e15f3841397f2fe139d35b5db1b9f1058fc654d9a77ea55013566b81a26d5f",
+        "screenshots/pokemon-tag-team-trials/v2-0-3/02.webp": "0ec92a3006c1c9afb83bbe13f05dc0c8c397f09cefa934bf978907f456809988",
+        "screenshots/pokemon-tag-team-trials/v2-0-3/03.webp": "3bfea641645f5be59eb3302ff2428c73bf5bc0907495b8102ab8ab84e15e9e73",
+        "screenshots/pokemon-tag-team-trials/v2-0-3/04.webp": "83a4a1d192cbbdca27172209aa398624106dabc0183d8582aa55f2abd5e5c711",
+        "screenshots/pokemon-tag-team-trials/v2-0-3/05.webp": "f378e33a2efce98fd63fcbdb8e7d9aae2a51d08683da3912e1f1294d58a4164a",
+        "screenshots/pokemon-tag-team-trials/v2-0-3/06.webp": "c5e5fd576e9cbd9be7c3ece0bcb7f94a658548deb54bce8dd99b38a3fd411c55",
+        "screenshots/pokemon-tag-team-trials/v2-0-3/07.webp": "3d03f15c57efc03e49ab1e8127f7ba581c101e2ccc35eb1bf107f803db2b19c6",
+        "screenshots/pokemon-tag-team-trials/v2-0-3/08.webp": "40c4542ac209f8b3e8603f3a9944cc43054c087d34ea178ca05664594847eef9",
+        "screenshots/pokemon-tag-team-trials/v2-0-3/09.webp": "e0810871b9c7cba8114f17b881f515f836a9599fdbd4e28b8fbec616115e10ff",
+        "pokemon-tag-team-trials-v2-0-3-gba-rom-hack-heypikachu.webp": "562ef565216522e39644e072eae612bc99f36528d0bebfab39f1b582021a38d7"
+      }
+    },
+    {
       "slug": "pokemon-team-rocket-jessie-james",
       "version": "v1.1",
       "post_id": "2166628982915376781",
