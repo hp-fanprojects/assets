@@ -275,9 +275,25 @@ def existing_patch(dst,s):
 
 def stage():
     results=[]
+    # Only reuse a completed import if its request and original assets are unchanged.
+    # A missing or changed file always forces validation again.
+    previous={}
+    if OUT.exists():
+        for old in json.loads(OUT.read_text()).get("projects",[]):
+            previous[(old["slug"],old["version"],str(old["post_id"]))]=old
     for f in sorted(JOBS.glob("*.json")):
-        j=json.loads(f.read_text()); slug=ident(j["slug"]); version=ident(j["version"].replace(".","-"))
-        r={"slug":slug,"version":j["version"],"post_id":str(j["post_id"]),"screenshots":[],"patches":[],"pending":[]}
+        request_bytes=f.read_bytes()
+        j=json.loads(request_bytes); slug=ident(j["slug"]); version=ident(j["version"].replace(".","-"))
+        fingerprint=hashlib.sha256(request_bytes).hexdigest()
+        old=previous.get((slug,j["version"],str(j["post_id"])))
+        if old and not old.get("pending") and old.get("request_sha256")==fingerprint:
+            files=old.get("patches",[])+old.get("screenshots",[])
+            hashes=old.get("asset_sha256",{})
+            if all((ROOT/x["path"]).is_file() and not (ROOT/x["path"]).is_symlink() and hashes.get(x["path"])==hashlib.sha256((ROOT/x["path"]).read_bytes()).hexdigest() for x in files):
+                results.append(old)
+                print("UNCHANGED:",slug,j["version"],flush=True)
+                continue
+        r={"slug":slug,"version":j["version"],"post_id":str(j["post_id"]),"screenshots":[],"patches":[],"pending":[],"request_sha256":fingerprint}
         for n,s in enumerate(j.get("screenshots",[]),1):
             if not public_screenshot(s):
                 r["pending"].append(f"screenshot-{n}: public source missing or restricted"); continue
@@ -312,6 +328,7 @@ def stage():
                 if not dst.exists(): write(dst,data)
                 r["patches"].append({"path":str(dst.relative_to(ROOT)),"edition_id":edition,"version":j["version"],"platform":j["platform"],"format":s["format"],"base_sha256":(s.get("base_sha256") or "").lower(),"patch_sha256":digest,"source_url":s.get("release_page") or s.get("url") or s.get("permission_reference"),"source_verified":True,"redistribution_approved":True,"current":s.get("current",True),"base_name":s.get("base_name"),"language":s.get("language"),"edition":s.get("edition_name")})
             except Exception as e: r["pending"].append(f"{edition}: {e}")
+        r["asset_sha256"]={x["path"]:hashlib.sha256((ROOT/x["path"]).read_bytes()).hexdigest() for x in r["patches"]+r["screenshots"]}
         results.append(r)
     write_json(OUT,{"schema":1,"projects":results})
 def register(commit):
@@ -327,7 +344,12 @@ def register(commit):
             if not re.fullmatch(r"[a-f0-9]{64}",x.get("base_sha256","")): continue
             path=x["path"]
             row={k:v for k,v in x.items() if k!="path"}
-            row["patch_url"]="https://raw.githubusercontent.com/hp-fanprojects/assets/"+commit+"/"+quote(path,safe="/")
+            prior=entries.get((row["edition_id"],row["version"]))
+            suffix="/"+quote(path,safe="/")
+            if prior and prior.get("patch_sha256")==row["patch_sha256"] and prior.get("patch_url","").startswith("https://raw.githubusercontent.com/hp-fanprojects/assets/") and prior["patch_url"].endswith(suffix):
+                row["patch_url"]=prior["patch_url"]
+            else:
+                row["patch_url"]="https://raw.githubusercontent.com/hp-fanprojects/assets/"+commit+suffix
             if row["current"]:
                 for prev in entries.values():
                     if prev["edition_id"]==row["edition_id"]: prev["current"]=False
