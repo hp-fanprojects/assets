@@ -1,0 +1,12 @@
+{
+  "slug": "pokemon-crestfall",
+  "version": "v2.1.0",
+  "platform": "GBA",
+  "post_id": "staging",
+  "screenshots": [],
+  "patches": [],
+  "cover": {
+    "title_screen_verified": true,
+    "local_path": "screenshots/pokemon-crestfall/v2-1-0/CF-SS1.png"
+  }
+}
