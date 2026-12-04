@@ -1,0 +1,25 @@
+{
+  "slug": "pokemon-rhythm",
+  "version": "v1.6.0",
+  "post_id": "4210493534870896816",
+  "platform": "GBA",
+  "screenshots": [],
+  "patches": [
+    {
+      "edition_id": "english",
+      "format": "ups",
+      "current": true,
+      "filename": "Pokemon Rhythm.ups",
+      "release_page": "https://www.reddit.com/r/PokemonROMhacks/comments/1xearcg/",
+      "source_verified": true,
+      "public_creator_release": true,
+      "base_crc32": "dd88761c",
+      "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+      "source_size": 16777216,
+      "base_name": "Pokémon FireRed (USA, Rev 0)",
+      "language": "Inglês",
+      "edition_name": "Edição em inglês",
+      "provenance": "Original UPS uploaded by site editor; public creator release directs to official Discord; no explicit license independently verified."
+    }
+  ]
+}
