@@ -67,5 +67,22 @@
       "release_page": "https://www.hackdex.app/hack/pokemon-kindred-gold-version"
     }
   ],
-  "patches": []
+  "patches": [
+    {
+      "edition_id": "english",
+      "edition_name": "Edição em inglês",
+      "language": "Inglês",
+      "format": "bps",
+      "filename": "KindredGold-1.0.3.bps",
+      "auto_upload": true,
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://kindredgold.net/",
+      "base_sha256": "65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105",
+      "base_crc32": "c180a0e9",
+      "base_name": "Pokémon HeartGold (USA)",
+      "expected_bytes": 26107384,
+      "current": true
+    }
+  ]
 }
