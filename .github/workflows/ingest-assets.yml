@@ -78,3 +78,58 @@ jobs:
           PY
           git add manifests/public-download-verification.json
           if ! git diff --cached --quiet; then git commit -m "Record verified public download bytes"; git push; fi
+
+      - name: Verify published covers
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, subprocess, urllib.request, time
+          from urllib.parse import quote
+          from PIL import Image
+          root=pathlib.Path(".")
+          projects=json.loads((root/"manifests/import-results.json").read_text())["projects"]
+          proof_path=root/"manifests/cover-verification.json"
+          proofs=json.loads(proof_path.read_text()) if proof_path.exists() else {}
+          commit=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
+          failures=[]
+          for project in projects:
+              key=project["slug"]+"@"+project["version"]
+              pending=[x for x in project.get("pending",[]) if x.startswith("cover:")]
+              if pending:
+                  proofs.pop(key,None)
+                  failures.extend(key+": "+x for x in pending)
+                  continue
+              c=project.get("cover")
+              if not c: continue
+              try:
+                  local=root/c["path"]
+                  data=local.read_bytes()
+                  assert hashlib.sha256(data).hexdigest()==c["sha256"]
+                  with Image.open(local) as im:
+                      assert im.format=="WEBP" and im.size==(1280,768)
+                  prior=proofs.get(key,{})
+                  if prior.get("sha256")==c["sha256"] and prior.get("source_sha256")==c["source_sha256"] and prior.get("template_sha256")==c["template_sha256"] and prior.get("path")==c["path"] and prior.get("public_verified") is True:
+                      print("COVER ALREADY VERIFIED:",key,flush=True)
+                      continue
+                  url="https://raw.githubusercontent.com/hp-fanprojects/assets/"+commit+"/"+quote(c["path"],safe="/")
+                  for attempt in range(3):
+                      try:
+                          with urllib.request.urlopen(url,timeout=30) as f:
+                              assert f.status==200
+                              assert f.read(len(data)+1)==data,"Public cover bytes differ"
+                          break
+                      except Exception:
+                          if attempt==2: raise
+                          time.sleep(3)
+                  proofs[key]={**c,"url":url,"public_verified":True}
+                  print("COVER PUBLIC VERIFIED:",key,url,flush=True)
+              except Exception as e:
+                  proofs.pop(key,None)
+                  failures.append(key+": "+str(e))
+          proof_path.write_text(json.dumps(proofs,indent=2,sort_keys=True)+"\n")
+          if failures:
+              print("\n".join(failures),flush=True)
+              pathlib.Path("/tmp/hp-cover-failures").write_text("\n".join(failures))
+          PY
+          git add manifests/cover-verification.json
+          if ! git diff --cached --quiet; then git commit -m "Record verified public covers"; git push; fi
+          if [ -f /tmp/hp-cover-failures ]; then cat /tmp/hp-cover-failures; exit 1; fi
