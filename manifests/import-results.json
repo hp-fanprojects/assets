@@ -378,6 +378,31 @@
       "pending": []
     },
     {
+      "slug": "pokemon-rhythm",
+      "version": "v1.6.0",
+      "post_id": "4210493534870896816",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/pokemon-rhythm/v1-6-0/Pokemon Rhythm.ups",
+          "edition_id": "english",
+          "version": "v1.6.0",
+          "platform": "GBA",
+          "format": "ups",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "8e9601f3c9bc405a6855c77ce128e3341a410ba0d094ebc8da8f4a83712d15ab",
+          "source_url": "https://www.reddit.com/r/PokemonROMhacks/comments/1xearcg/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA, Rev 0)",
+          "language": "Inglês",
+          "edition": "Edição em inglês"
+        }
+      ],
+      "pending": []
+    },
+    {
       "slug": "pokemon-saiph2",
       "version": "v1.4.0",
       "post_id": "3231989132470257199",
