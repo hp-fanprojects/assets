@@ -294,5 +294,375 @@
         }
       ]
     }
+  },
+  "projects": {
+    "pokemon-emerald-rogue": {
+      "editions": [
+        {
+          "edition_id": "ex",
+          "version": "v2.2.1",
+          "platform": "GBA",
+          "format": "ups",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "5cdbc32f17786be4478dd7f23aea065a2075be6070f9ad35584e2e5871ecd72c",
+          "source_url": "https://github.com/Pokabbie/pokeemerald-rogue",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA/Europe)",
+          "language": "Inglês",
+          "edition": "Padrão EX",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a59fb5cbcd33f0f8b25993bb4bed30711464d9ab/patches/pokemon-emerald-rogue/v2-2-1/emeraldrogue_ex_v2.2.1a.ups"
+        },
+        {
+          "edition_id": "vanilla",
+          "version": "v2.2.1",
+          "platform": "GBA",
+          "format": "ups",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "c2dd3842964718211145f59d539a211de124af0a12f80f9e2385d8ca3bd4843a",
+          "source_url": "https://github.com/Pokabbie/pokeemerald-rogue",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA/Europe)",
+          "language": "Inglês",
+          "edition": "Vanilla",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a59fb5cbcd33f0f8b25993bb4bed30711464d9ab/patches/pokemon-emerald-rogue/v2-2-1/emeraldrogue_vanilla_v2.2.1a.ups"
+        }
+      ]
+    },
+    "pokemon-firered-reignited-leafgreen-regrown": {
+      "editions": [
+        {
+          "edition_id": "firered",
+          "version": "v2.19.5",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "4cabdefd9a6f8bc397164311e87ab03a39a1703eb840e3c519c71ff243117459",
+          "source_url": "https://github.com/Bruhcation/pokefireredlegacy/releases/tag/V2.19.5",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "FireRed USA v1.0",
+          "language": "Inglês",
+          "edition": "FireRed Reignited — inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/fbee14a5e49f1c01a8934214efabab0d3f37cb64/patches/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/firered.bps"
+        },
+        {
+          "edition_id": "leafgreen",
+          "version": "v2.19.5",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "78d310d557ceebc593bd393acc52d1b19a8f023fec40bc200e6063880d8531fc",
+          "patch_sha256": "fbd694a928a0c40fbb9af6a420d2c8ab66b6cecee7564c98dd435f4673cc3c1e",
+          "source_url": "https://github.com/Bruhcation/pokefireredlegacy/releases/tag/V2.19.5",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "LeafGreen USA v1.0",
+          "language": "Inglês",
+          "edition": "LeafGreen Regrown — inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/fbee14a5e49f1c01a8934214efabab0d3f37cb64/patches/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/leafgreen.bps"
+        }
+      ]
+    },
+    "pokemon-generation-3-evolved": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v1.0.26",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "68a1f044a3a34f294aeacd2a80048842daeddcae25818f54ad5da8e0ab5cb02a",
+          "source_url": "https://github.com/specimendelta/Pokemon-Gen-3-Evolved/releases/tag/v1.0.26",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "FireRed USA v1.0",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/fbee14a5e49f1c01a8934214efabab0d3f37cb64/patches/pokemon-generation-3-evolved/v1-0-26/english.bps"
+        }
+      ]
+    },
+    "pokemon-kanto-expansion-pak": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v1.2",
+          "platform": "GB",
+          "format": "ips",
+          "base_sha256": "5ca7ba01642a3b27b0cc0b5349b52792795b62d3ed977e98a09390659af96b7b",
+          "patch_sha256": "b8680856352c7849246671cf0693566c0e36e4e6bc0403ffa37b725b23236983",
+          "source_url": "https://github.com/MementoMartha/kep-hack/releases/tag/v1.2",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": false,
+          "base_name": "Pokémon Red (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-kanto-expansion-pak/v1-2/KEP.v1-2.ips"
+        },
+        {
+          "edition_id": "english",
+          "version": "v1.3.1",
+          "platform": "GB",
+          "format": "ips",
+          "base_sha256": "5ca7ba01642a3b27b0cc0b5349b52792795b62d3ed977e98a09390659af96b7b",
+          "patch_sha256": "f03ee1f2017598ae2aa6002f709c25832859da12a3e74938f8c74cd971ff3dfe",
+          "source_url": "https://github.com/MementoMartha/kep-hack/releases/tag/v1.3.1",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Red (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-kanto-expansion-pak/v1-3-1/KEP.v1-3-1.ips"
+        },
+        {
+          "edition_id": "english",
+          "version": "v1.3",
+          "platform": "GB",
+          "format": "ips",
+          "base_sha256": "5ca7ba01642a3b27b0cc0b5349b52792795b62d3ed977e98a09390659af96b7b",
+          "patch_sha256": "1049ad8232ce6452ecfb2ffb17265a22514e59f023ec61ddb7a48f3c302e65d1",
+          "source_url": "https://github.com/MementoMartha/kep-hack/releases/tag/v1.3",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": false,
+          "base_name": "Pokémon Red (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-kanto-expansion-pak/v1-3/kep.ips"
+        }
+      ]
+    },
+    "pokemon-modern-emerald": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v2.3.1",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "9101d2ff2943eb6584cf457d3bb49fba90a5e97128f84b52792d46f3ae373e68",
+          "source_url": "https://github.com/resetes12/pokeemerald/releases/tag/Release2.3.1",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": false,
+          "base_name": "Pokémon Emerald (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-modern-emerald/v2-3-1/PokemonModernEmerald2.3.1.bps"
+        },
+        {
+          "edition_id": "english",
+          "version": "v3.4",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "f24ab9acdb92829a5a99929f40a70a37108e6885fa5507e51ae2dfcfd9024480",
+          "source_url": "https://github.com/resetes12/pokeemerald/releases/tag/Release3.4",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": false,
+          "base_name": "Pokémon Emerald (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-modern-emerald/v3-4/PokemonModernEmerald3.4.bps"
+        },
+        {
+          "edition_id": "english",
+          "version": "v3.6",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "f7717bb027aef4cf30370db195cdd43b7dff8f21409c2dad7ecbfc4f26ecad72",
+          "source_url": "https://github.com/resetes12/pokeemerald/releases/tag/Release3.6",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-modern-emerald/v3-6/PokemonModernEmerald3.6.bps"
+        }
+      ]
+    },
+    "pokemon-repurpled": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v1.0.2",
+          "platform": "GB",
+          "format": "bps",
+          "base_sha256": "5ca7ba01642a3b27b0cc0b5349b52792795b62d3ed977e98a09390659af96b7b",
+          "patch_sha256": "f1d302afe7ee9883beeec1b68f776b8b3d1a7f3b47c5cc4250d0d8d9e0a33b59",
+          "source_url": "https://github.com/melthelesbian/poke-repurpled/releases/tag/v1.0.2",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Red (USA/Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/fbee14a5e49f1c01a8934214efabab0d3f37cb64/patches/pokemon-repurpled/v1-0-2/english.bps"
+        }
+      ]
+    },
+    "pokemon-rhythm": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v1.6.0",
+          "platform": "GBA",
+          "format": "ups",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "8e9601f3c9bc405a6855c77ce128e3341a410ba0d094ebc8da8f4a83712d15ab",
+          "source_url": "https://www.reddit.com/r/PokemonROMhacks/comments/1xearcg/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA, Rev 0)",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-rhythm/v1-6-0/Pokemon%20Rhythm.ups"
+        }
+      ]
+    },
+    "pokemon-saiph2": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v1.4.0",
+          "platform": "GBA",
+          "format": "ups",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "4488c2dc7d972772bac09763d28499f7ea8f799173156126b5523ba1b6fbb5c4",
+          "source_url": "https://www.pokecommunity.com/threads/pok%C3%A9mon-saiph-2-the-vytroverse-part-3-full-game-v1-5-0-in-english-v1-4-0-in-spanish-available.458509/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA) v1.0",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-saiph2/v1-4-0/english.ups"
+        }
+      ]
+    },
+    "pokemon-soulgold": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v1.2.1",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "c14194c6b8d30716fc81937bfd2a1edfb8ccaa9dd4972d56d9616715be9dea02",
+          "source_url": "https://github.com/Eemeliri/soulgold/releases/tag/1.2.1",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-soulgold/v1-2-1/soulgold.bps"
+        }
+      ]
+    },
+    "pokemon-tag-team-trials": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v3.0.0",
+          "platform": "GBA",
+          "format": "xdelta",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "60218c8e5efc93f4db53469035dea4017e8ccc6aef49f03445c630135a5cbcb4",
+          "source_url": "https://cdn.discordapp.com/attachments/948764006108262440/1577320799600250890/Tag_Team_Trials_v3.0.0.xdelta",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA/Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/fbee14a5e49f1c01a8934214efabab0d3f37cb64/patches/pokemon-tag-team-trials/v3-0-0/Tag%20Team%20Trials%20v3.0.0.xdelta"
+        }
+      ]
+    },
+    "pokemon-team-rocket-jessie-james": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v1.1",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "985dbffd0e583ef4ab95cdb90be3d2e927d39440c64bf8e584e2fb5a5bfc4329",
+          "source_url": "https://www.mediafire.com/file/9i3cu9l85hq1b2b/Team_Rocket_Jessie%2526James_v1.1_English.bps/file",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA) v1.0",
+          "language": "English",
+          "edition": null,
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-team-rocket-jessie-james/v1-1/english.bps"
+        }
+      ]
+    },
+    "pokemon-wishes-of-tomorrow": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v1.2.4",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "e89547c5c3ba799361a8bc965001bdc9ed8197b55399f732ad3f618341a860bb",
+          "source_url": "https://github.com/jmaloney95/Wishes-Game/releases/tag/v1.2.4",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": false,
+          "base_name": "Pokémon Emerald (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-wishes-of-tomorrow/v1-2-4/wishes-of-tomorrow-1.2.4.bps"
+        },
+        {
+          "edition_id": "english",
+          "version": "v1.2.6",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "05bf04c8ad2ad4e2da6a353a6d0ed234c44930a6ba1231ec9d0f2738dfb1ff54",
+          "source_url": "https://github.com/jmaloney95/Wishes-Game/releases/tag/v1.2.6",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": false,
+          "base_name": "Pokémon Emerald (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-wishes-of-tomorrow/v1-2-6/wishes-of-tomorrow-1.2.6.bps"
+        },
+        {
+          "edition_id": "english",
+          "version": "v1.3.2",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "e795605a7cb40dcb65e690c94316f253acfb42dd8d89dab8c6ac3a9721defec2",
+          "source_url": "https://github.com/jmaloney95/Wishes-Game/releases/tag/v1.3.2",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-wishes-of-tomorrow/v1-3-2/wishes-of-tomorrow-1.3.2.bps"
+        }
+      ]
+    }
   }
 }
