@@ -35,3 +35,33 @@ jobs:
           git add manifests/post-patches.json
           if ! git diff --cached --quiet; then git commit -m "Register verified patches"; fi
           git push
+
+      - name: Verify complete public downloads
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, urllib.request, time
+          manifest=json.loads(pathlib.Path("manifests/post-patches.json").read_text())["posts"]
+          projects=json.loads(pathlib.Path("manifests/import-results.json").read_text())["projects"]
+          # Verify each current patch imported by this workflow against the actual public URL.
+          for project in projects:
+              post=manifest.get(str(project["post_id"]), {})
+              for item in project["patches"]:
+                  row=next((x for x in post.get("editions",[]) if x["edition_id"]==item["edition_id"] and x["version"]==item["version"] and x["current"]), None)
+                  if not row:
+                      continue
+                  local=pathlib.Path(item["path"])
+                  for attempt in range(3):
+                      try:
+                          with urllib.request.urlopen(urllib.request.Request(row["patch_url"],headers={"User-Agent":"HP-Patch-Verification/1.0"}),timeout=90) as response:
+                              assert response.status==200, "HTTP error"
+                              received=response.read(local.stat().st_size+1)
+                          assert len(received)==local.stat().st_size, "Public transfer size mismatch"
+                          assert hashlib.sha256(received).hexdigest()==row["patch_sha256"], "Public transfer SHA-256 mismatch"
+                          assert received==local.read_bytes(), "Public bytes differ from original"
+                          print("PUBLIC DOWNLOAD VERIFIED:", project["slug"], row["version"], len(received), row["patch_sha256"], flush=True)
+                          break
+                      except Exception:
+                          if attempt==2:
+                              raise
+                          time.sleep(3)
+          PY
