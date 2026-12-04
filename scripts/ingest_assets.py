@@ -358,6 +358,15 @@ def stage():
             if not approved(s):
                 r["pending"].append(f"{edition}: approval/source pending"); continue
             try:
+                if s.get("auto_upload") and not s.get("format"):
+                    folder=ROOT/"patches"/slug/version
+                    candidates=[p for p in folder.iterdir() if p.is_file() and not p.is_symlink() and patch_format(p.name) in ("bps","ups","ips","xdelta")] if folder.is_dir() else []
+                    if s.get("filename"): candidates=[p for p in candidates if p.name==s["filename"]]
+                    if not candidates:
+                        r["pending"].append(f"{edition}: awaiting upload")
+                        continue
+                    check(len(candidates)==1 and (len(j.get("patches",[]))==1 or bool(s.get("filename"))),"Ambiguous local uploads: distinguish editions by original filename")
+                    s={**s,"format":patch_format(candidates[0].name),"filename":candidates[0].name}
                 check(s["format"] in ("bps","ups","ips","xdelta"),"Unsupported patch format")
                 check(re.fullmatch(r"[a-fA-F0-9]{64}",s.get("base_sha256","")),"Trusted base SHA-256 required")
                 check(j["platform"] in ("GB","GBC","GBA","NDS"),"Unknown base platform")
@@ -410,7 +419,11 @@ def register(commit):
         slug_entries={(x["edition_id"],x["version"]):x for x in projects.get(slug,{}).get("editions",[])}
         for x in r["patches"]:
             key=(x["edition_id"],x["version"])
-            if key in entries: slug_entries[key]=entries[key]
+            if key in entries:
+                if entries[key].get("current"):
+                    for prev in slug_entries.values():
+                        if prev["edition_id"]==key[0]: prev["current"]=False
+                slug_entries[key]=dict(entries[key])
         projects[slug]={"editions":list(slug_entries.values())}
     write_json(REG,manifest)
 if __name__=="__main__":
