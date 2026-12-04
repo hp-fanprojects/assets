@@ -273,6 +273,44 @@ def existing_patch(dst,s):
     check(bool(s.get("url")),"Standalone patch not uploaded or URL not supplied")
     return read_file(s,LIMIT)
 
+def compose_cover(j, slug, version, r):
+    c=j["cover"]
+    platform=j["platform"]
+    family="GBC" if platform=="GB" else platform
+    boxes={"GBA":(364,163,926,539),"GBC":(425,159,860,549),"NDS":(391,164,892,540)}
+    ratios={"GBA":(3,2),"GBC":(10,9),"NDS":(4,3)}
+    check(family in boxes,"Unknown cover platform")
+    check(c.get("title_screen_verified") is True,"Original title screen not verified")
+    template=ROOT/f"BASE-ROM-HACKS-{family}-CAPA-MIDIAS-HEYPIKACHU.webp"
+    if "screenshot_index" in c:
+        n=c["screenshot_index"]
+        check(type(n) is int and 1<=n<=len(j.get("screenshots",[])),"Invalid title screen index")
+        source=ROOT/"screenshots"/slug/version/f"{n:02d}.webp"
+        check(any(x["path"]==str(source.relative_to(ROOT)) for x in r["screenshots"]),"Title screen import failed")
+    else:
+        source=ROOT/c["local_path"]
+        check(source.resolve().is_relative_to((ROOT/"screenshots"/slug/version).resolve()),"Title screen must belong to project/version")
+    check(source.is_file() and not source.is_symlink(),"Missing title screen")
+    check(template.is_file() and not template.is_symlink(),"Missing approved cover template")
+    with Image.open(template) as im:
+        check(im.size==(1280,768),"Invalid cover template size")
+        base=im.convert("RGB")
+    with Image.open(source) as im:
+        w,h=ratios[family]
+        check(im.width*w>0 and im.width*h==im.height*w,"Title screen aspect ratio mismatch")
+        check(im.convert("RGBA").getchannel("A").getextrema()==(255,255),"Title screen must be opaque")
+        src=im.convert("RGB")
+    x0,y0,x1,y1=boxes[family]
+    base.paste(src.resize((x1-x0,y1-y0),Image.Resampling.NEAREST),(x0,y0))
+    dst=ROOT/f"{slug}-{version}-{family.lower()}-rom-hack-heypikachu.webp"
+    buf=BytesIO()
+    base.save(buf,"WEBP",lossless=True,method=6)
+    data=buf.getvalue()
+    if not dst.exists() or dst.read_bytes()!=data: write(dst,data)
+    with Image.open(dst) as im:
+        check(im.size==(1280,768) and im.format=="WEBP" and im.convert("RGB").tobytes()==base.tobytes(),"Cover verification failed")
+    return {"path":str(dst.relative_to(ROOT)),"width":1280,"height":768,"sha256":hashlib.sha256(data).hexdigest(),"source_sha256":hashlib.sha256(source.read_bytes()).hexdigest(),"template_sha256":hashlib.sha256(template.read_bytes()).hexdigest(),"source_path":str(source.relative_to(ROOT)),"template_path":str(template.relative_to(ROOT))}
+ 
 def stage():
     results=[]
     # Only reuse a completed import if its request and original assets are unchanged.
@@ -286,7 +324,7 @@ def stage():
         j=json.loads(request_bytes); slug=ident(j["slug"]); version=ident(j["version"].replace(".","-"))
         fingerprint=hashlib.sha256(request_bytes).hexdigest()
         old=previous.get((slug,j["version"],str(j["post_id"])))
-        if old and not old.get("pending") and old.get("request_sha256")==fingerprint:
+        if old and not j.get("cover") and not old.get("pending") and old.get("request_sha256")==fingerprint:
             files=old.get("patches",[])+old.get("screenshots",[])
             hashes=old.get("asset_sha256",{})
             if all((ROOT/x["path"]).is_file() and not (ROOT/x["path"]).is_symlink() and hashes.get(x["path"])==hashlib.sha256((ROOT/x["path"]).read_bytes()).hexdigest() for x in files):
@@ -328,7 +366,10 @@ def stage():
                 if not dst.exists(): write(dst,data)
                 r["patches"].append({"path":str(dst.relative_to(ROOT)),"edition_id":edition,"version":j["version"],"platform":j["platform"],"format":s["format"],"base_sha256":(s.get("base_sha256") or "").lower(),"patch_sha256":digest,"source_url":s.get("release_page") or s.get("url") or s.get("permission_reference"),"source_verified":True,"redistribution_approved":True,"current":s.get("current",True),"base_name":s.get("base_name"),"language":s.get("language"),"edition":s.get("edition_name")})
             except Exception as e: r["pending"].append(f"{edition}: {e}")
-        r["asset_sha256"]={x["path"]:hashlib.sha256((ROOT/x["path"]).read_bytes()).hexdigest() for x in r["patches"]+r["screenshots"]}
+        if j.get("cover"):
+            try: r["cover"]=compose_cover(j,slug,version,r)
+            except Exception as e: r["pending"].append(f"cover: {e}")
+        r["asset_sha256"]={x["path"]:hashlib.sha256((ROOT/x["path"]).read_bytes()).hexdigest() for x in r["patches"]+r["screenshots"]+([r["cover"]] if r.get("cover") else [])}
         results.append(r)
     write_json(OUT,{"schema":1,"projects":results})
 def register(commit):
