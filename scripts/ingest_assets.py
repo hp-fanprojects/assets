@@ -324,15 +324,15 @@ def stage():
         request_bytes=f.read_bytes()
         j=json.loads(request_bytes); slug=ident(j["slug"]); version=ident(j["version"].replace(".","-"))
         fingerprint=hashlib.sha256(request_bytes).hexdigest()
-        old=previous.get((slug,j["version"],str(j["post_id"])))
-        if old and not j.get("cover") and not old.get("pending") and old.get("request_sha256")==fingerprint:
+        old=previous.get((slug,j["version"],str(j.get("post_id","staging"))))
+        if old and not j.get("cover") and not any(x.get("auto_upload") for x in j.get("patches",[])) and not old.get("pending") and old.get("request_sha256")==fingerprint:
             files=old.get("patches",[])+old.get("screenshots",[])
             hashes=old.get("asset_sha256",{})
             if all((ROOT/x["path"]).is_file() and not (ROOT/x["path"]).is_symlink() and hashes.get(x["path"])==hashlib.sha256((ROOT/x["path"]).read_bytes()).hexdigest() for x in files):
                 results.append(old)
                 print("UNCHANGED:",slug,j["version"],flush=True)
                 continue
-        r={"slug":slug,"version":j["version"],"post_id":str(j["post_id"]),"screenshots":[],"patches":[],"pending":[],"request_sha256":fingerprint}
+        r={"slug":slug,"version":j["version"],"post_id":str(j.get("post_id","staging")),"screenshots":[],"patches":[],"pending":[],"request_sha256":fingerprint}
         for n,s in enumerate(j.get("screenshots",[]),1):
             if not public_screenshot(s):
                 r["pending"].append(f"screenshot-{n}: public source missing or restricted"); continue
@@ -362,8 +362,16 @@ def stage():
                 check(re.fullmatch(r"[a-fA-F0-9]{64}",s.get("base_sha256","")),"Trusted base SHA-256 required")
                 check(j["platform"] in ("GB","GBC","GBA","NDS"),"Unknown base platform")
                 dst=resolve_patch(ROOT/"patches"/slug/version,edition,s,len(j.get("patches",[]))==1)
+                if s.get("auto_upload"):
+                    check(not s.get("url"),"Auto-upload requires a local original patch")
+                    if not dst.exists():
+                        r["pending"].append(f"{edition}: awaiting upload")
+                        continue
                 data=existing_patch(dst,s)
-                digest=verify_patch(data,s)
+                opts=dict(s)
+                if s.get("auto_upload"):
+                    opts.setdefault("expected_sha256",hashlib.sha256(data).hexdigest())
+                digest=verify_patch(data,opts)
                 if not dst.exists(): write(dst,data)
                 r["patches"].append({"path":str(dst.relative_to(ROOT)),"edition_id":edition,"version":j["version"],"platform":j["platform"],"format":s["format"],"base_sha256":(s.get("base_sha256") or "").lower(),"patch_sha256":digest,"source_url":s.get("release_page") or s.get("url") or s.get("permission_reference"),"source_verified":True,"redistribution_approved":True,"current":s.get("current",True),"base_name":s.get("base_name"),"language":s.get("language"),"edition":s.get("edition_name")})
             except Exception as e: r["pending"].append(f"{edition}: {e}")
@@ -376,11 +384,13 @@ def stage():
 def register(commit):
     check(re.fullmatch(r"[a-f0-9]{40}",commit),"Pinned Git commit required")
     manifest=json.loads(REG.read_text())
+    projects=manifest.setdefault("projects",{})
     for r in json.loads(OUT.read_text())["projects"]:
         if not r["patches"]: continue
         post_id=r["post_id"]
-        if not re.fullmatch(r"[1-9][0-9]{0,23}",post_id): continue  # staging before draft creation
-        old=manifest["posts"].get(post_id,{"editions":[]})
+        numeric=bool(re.fullmatch(r"[1-9][0-9]{0,23}",post_id))
+        slug=ident(r["slug"])
+        old=manifest["posts"].get(post_id,{"editions":[]}) if numeric else projects.get(slug,{"editions":[]})
         entries={(x["edition_id"],x["version"]):x for x in old.get("editions",[])}
         for x in r["patches"]:
             if not re.fullmatch(r"[a-f0-9]{64}",x.get("base_sha256","")): continue
@@ -396,7 +406,12 @@ def register(commit):
                 for prev in entries.values():
                     if prev["edition_id"]==row["edition_id"]: prev["current"]=False
             entries[(row["edition_id"],row["version"])]=row
-        manifest["posts"][post_id]={"editions":list(entries.values())}
+        if numeric: manifest["posts"][post_id]={"editions":list(entries.values())}
+        slug_entries={(x["edition_id"],x["version"]):x for x in projects.get(slug,{}).get("editions",[])}
+        for x in r["patches"]:
+            key=(x["edition_id"],x["version"])
+            if key in entries: slug_entries[key]=entries[key]
+        projects[slug]={"editions":list(slug_entries.values())}
     write_json(REG,manifest)
 if __name__=="__main__":
     if len(sys.argv)==2 and sys.argv[1]=="stage": stage()
