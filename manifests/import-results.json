@@ -2,6 +2,18 @@
   "schema": 1,
   "projects": [
     {
+      "slug": "pokemon-crestfall",
+      "version": "v2.1.0",
+      "post_id": "staging",
+      "screenshots": [],
+      "patches": [],
+      "pending": [
+        "cover: Title screen aspect ratio mismatch"
+      ],
+      "request_sha256": "95cc1d433808efde8065554d0d7b023424d106e8d6fec3b325fa6af8f99e39b8",
+      "asset_sha256": {}
+    },
+    {
       "slug": "pokemon-emerald-rogue",
       "version": "v2.2.1",
       "post_id": "8277472599998417367",
