@@ -1,0 +1,41 @@
+{
+  "slug": "pokemon-emerald-rogue",
+  "version": "v2.2.1",
+  "post_id": "8277472599998417367",
+  "platform": "GBA",
+  "screenshots": [],
+  "patches": [
+    {
+      "edition_id": "ex",
+      "edition_name": "Padrão EX",
+      "filename": "emeraldrogue_ex_v2.2.1a.ups",
+      "format": "ups",
+      "current": true,
+      "release_page": "https://github.com/Pokabbie/pokeemerald-rogue",
+      "source_verified": true,
+      "public_creator_release": true,
+      "base_crc32": "1f1c08fb",
+      "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+      "source_size": 16777216,
+      "base_name": "Pokémon Emerald (USA/Europe)",
+      "language": "Inglês",
+      "provenance": "Original UPS uploaded by editor, build v2.2.1a; release v2.2.1 directory and post markup preserved; explicit redistribution license not independently verified."
+    },
+    {
+      "edition_id": "vanilla",
+      "edition_name": "Vanilla",
+      "filename": "emeraldrogue_vanilla_v2.2.1a.ups",
+      "format": "ups",
+      "current": true,
+      "release_page": "https://github.com/Pokabbie/pokeemerald-rogue",
+      "source_verified": true,
+      "public_creator_release": true,
+      "base_crc32": "1f1c08fb",
+      "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+      "source_size": 16777216,
+      "base_name": "Pokémon Emerald (USA/Europe)",
+      "language": "Inglês",
+      "provenance": "Original UPS uploaded by editor, build v2.2.1a; release v2.2.1 directory and post markup preserved; explicit redistribution license not independently verified."
+    }
+  ]
+}
