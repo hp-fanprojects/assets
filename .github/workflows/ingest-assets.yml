@@ -42,13 +42,14 @@ jobs:
         run: |
           python - <<'PY'
           import hashlib, json, pathlib, urllib.request, time
-          manifest=json.loads(pathlib.Path("manifests/post-patches.json").read_text())["posts"]
+          registry=json.loads(pathlib.Path("manifests/post-patches.json").read_text())
+          manifest=registry["posts"]
           projects=json.loads(pathlib.Path("manifests/import-results.json").read_text())["projects"]
           proof_path=pathlib.Path("manifests/public-download-verification.json")
           proofs=json.loads(proof_path.read_text()) if proof_path.exists() else {}
           # Immutable URLs are rechecked only when their identity or content changes.
           for project in projects:
-              post=manifest.get(str(project["post_id"]), {})
+              post=registry.get("projects",{}).get(project["slug"],manifest.get(str(project["post_id"]), {}))
               for item in project["patches"]:
                   row=next((x for x in post.get("editions",[]) if x["edition_id"]==item["edition_id"] and x["version"]==item["version"]), None)
                   if not row:
