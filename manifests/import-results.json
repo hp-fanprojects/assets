@@ -2,6 +2,52 @@
   "schema": 1,
   "projects": [
     {
+      "slug": "pokemon-emerald-rogue",
+      "version": "v2.2.1",
+      "post_id": "8277472599998417367",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/pokemon-emerald-rogue/v2-2-1/emeraldrogue_ex_v2.2.1a.ups",
+          "edition_id": "ex",
+          "version": "v2.2.1",
+          "platform": "GBA",
+          "format": "ups",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "5cdbc32f17786be4478dd7f23aea065a2075be6070f9ad35584e2e5871ecd72c",
+          "source_url": "https://github.com/Pokabbie/pokeemerald-rogue",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA/Europe)",
+          "language": "Inglês",
+          "edition": "Padrão EX"
+        },
+        {
+          "path": "patches/pokemon-emerald-rogue/v2-2-1/emeraldrogue_vanilla_v2.2.1a.ups",
+          "edition_id": "vanilla",
+          "version": "v2.2.1",
+          "platform": "GBA",
+          "format": "ups",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "c2dd3842964718211145f59d539a211de124af0a12f80f9e2385d8ca3bd4843a",
+          "source_url": "https://github.com/Pokabbie/pokeemerald-rogue",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA/Europe)",
+          "language": "Inglês",
+          "edition": "Vanilla"
+        }
+      ],
+      "pending": [],
+      "request_sha256": "d3d7d30cadec95b71490b1a514022c5bc7df3e2e46e9734395787d7893ec2be2",
+      "asset_sha256": {
+        "patches/pokemon-emerald-rogue/v2-2-1/emeraldrogue_ex_v2.2.1a.ups": "5cdbc32f17786be4478dd7f23aea065a2075be6070f9ad35584e2e5871ecd72c",
+        "patches/pokemon-emerald-rogue/v2-2-1/emeraldrogue_vanilla_v2.2.1a.ups": "c2dd3842964718211145f59d539a211de124af0a12f80f9e2385d8ca3bd4843a"
+      }
+    },
+    {
       "slug": "pokemon-firered-reignited-leafgreen-regrown",
       "version": "v2.19.5",
       "post_id": "pending",
