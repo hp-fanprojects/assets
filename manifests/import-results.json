@@ -104,7 +104,21 @@
           "edition": "LeafGreen Regrown — inglês"
         }
       ],
-      "pending": []
+      "pending": [],
+      "request_sha256": "91cf34a45a764bf410e5fa0776b82b1406b7ca0a9ddbb7bfb7a0c307a7083fbe",
+      "asset_sha256": {
+        "patches/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/firered.bps": "4cabdefd9a6f8bc397164311e87ab03a39a1703eb840e3c519c71ff243117459",
+        "patches/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/leafgreen.bps": "fbd694a928a0c40fbb9af6a420d2c8ab66b6cecee7564c98dd435f4673cc3c1e",
+        "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/01.webp": "8e4a00001cea42ebf8736e0dca4c7cdf53c033012708a40fcf2d9e84da99e0cb",
+        "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/02.webp": "68f5d6914633332787e75feb6be9aefaef129bd78675baa301c5aa5fe5ca05d9",
+        "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/03.webp": "b9cc9aff392a6851f80c5bd8f925351340adc9abe9ab081e1387c9afbb6d4b52",
+        "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/04.webp": "d067d6ffe44584bb401e74fe1bc9028ab880d3ea5c53b3b6dba5a3fe956013d8",
+        "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/05.webp": "547be992773febb21c5bdb98c68f3228964a5ba382b55b74dbbb02c6a5bfae2b",
+        "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/06.webp": "0fe42aabb70e3f1d7ce505a4c2cb6beecac95e17a0720ef009fcc4d9e3e5257f",
+        "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/07.webp": "1e8cb5841e65492f513d6513bb2272d123bdb3854718d9b342c19a73ca6b65f3",
+        "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/08.webp": "d86f5e35a5e6657a195c8e70bec14417ae5ee6e8f8ea434866aea1efd0f2d134",
+        "screenshots/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/09.webp": "ee182f8989e5bc10cbcc40730a2216b14093e76859f1dfded1ce8d2d19d9bae7"
+      }
     },
     {
       "slug": "pokemon-generation-3-evolved",
@@ -129,7 +143,11 @@
           "edition": "Edição em inglês"
         }
       ],
-      "pending": []
+      "pending": [],
+      "request_sha256": "81eb3721205406b3c353faf35729fa1fbcb2db886e441e4a1443e4c7e975ca1e",
+      "asset_sha256": {
+        "patches/pokemon-generation-3-evolved/v1-0-26/english.bps": "68a1f044a3a34f294aeacd2a80048842daeddcae25818f54ad5da8e0ab5cb02a"
+      }
     },
     {
       "slug": "pokemon-kanto-expansion-pak",
@@ -154,7 +172,11 @@
           "edition": "Edição em inglês"
         }
       ],
-      "pending": []
+      "pending": [],
+      "request_sha256": "83a564bb37c28e00a15d0d50859869115cf858bdbea69cecd370b58f64111508",
+      "asset_sha256": {
+        "patches/pokemon-kanto-expansion-pak/v1-2/KEP.v1-2.ips": "b8680856352c7849246671cf0693566c0e36e4e6bc0403ffa37b725b23236983"
+      }
     },
     {
       "slug": "pokemon-kanto-expansion-pak",
@@ -179,7 +201,11 @@
           "edition": "Edição em inglês"
         }
       ],
-      "pending": []
+      "pending": [],
+      "request_sha256": "cae3633345f8c8287354147f3a06718b2b73d6669ae8fd64b341cca0a6145dab",
+      "asset_sha256": {
+        "patches/pokemon-kanto-expansion-pak/v1-3-1/KEP.v1-3-1.ips": "f03ee1f2017598ae2aa6002f709c25832859da12a3e74938f8c74cd971ff3dfe"
+      }
     },
     {
       "slug": "pokemon-kanto-expansion-pak",
@@ -204,7 +230,11 @@
           "edition": "Edição em inglês"
         }
       ],
-      "pending": []
+      "pending": [],
+      "request_sha256": "6be331db453c830efee629d377606345e233afc7651001a8fbd79851355dad53",
+      "asset_sha256": {
+        "patches/pokemon-kanto-expansion-pak/v1-3/kep.ips": "1049ad8232ce6452ecfb2ffb17265a22514e59f023ec61ddb7a48f3c302e65d1"
+      }
     },
     {
       "slug": "pokemon-modern-emerald",
@@ -229,7 +259,11 @@
           "edition": "Edição em inglês"
         }
       ],
-      "pending": []
+      "pending": [],
+      "request_sha256": "698e2ad83c52f882498af4da5d46f1c587d2e688f2ea85fa4f5457bf1aa40ef0",
+      "asset_sha256": {
+        "patches/pokemon-modern-emerald/v2-3-1/PokemonModernEmerald2.3.1.bps": "9101d2ff2943eb6584cf457d3bb49fba90a5e97128f84b52792d46f3ae373e68"
+      }
     },
     {
       "slug": "pokemon-modern-emerald",
@@ -254,7 +288,11 @@
           "edition": "Edição em inglês"
         }
       ],
-      "pending": []
+      "pending": [],
+      "request_sha256": "f06d2ddd9fd158121624b407be4fcf344d4dca5f5ac4716e2acb97ad85172a79",
+      "asset_sha256": {
+        "patches/pokemon-modern-emerald/v3-4/PokemonModernEmerald3.4.bps": "f24ab9acdb92829a5a99929f40a70a37108e6885fa5507e51ae2dfcfd9024480"
+      }
     },
     {
       "slug": "pokemon-modern-emerald",
@@ -279,7 +317,11 @@
           "edition": "Edição em inglês"
         }
       ],
-      "pending": []
+      "pending": [],
+      "request_sha256": "78eb6cb2cc887815f91fc638284afb6a2cbadbc79b1b36e25952ef25bebcea09",
+      "asset_sha256": {
+        "patches/pokemon-modern-emerald/v3-6/PokemonModernEmerald3.6.bps": "f7717bb027aef4cf30370db195cdd43b7dff8f21409c2dad7ecbfc4f26ecad72"
+      }
     },
     {
       "slug": "pokemon-repurpled",
@@ -375,7 +417,21 @@
           "edition": "Edição em inglês"
         }
       ],
-      "pending": []
+      "pending": [],
+      "request_sha256": "a580251c044cf07495fd000c2d607f52337aafed4e7a13d6e60460055e8ddd30",
+      "asset_sha256": {
+        "patches/pokemon-repurpled/v1-0-2/english.bps": "f1d302afe7ee9883beeec1b68f776b8b3d1a7f3b47c5cc4250d0d8d9e0a33b59",
+        "screenshots/pokemon-repurpled/v1-0-2/01.webp": "88cd39fe364c71c31ea0e9ae991c09b9a7c20f65bb054ebc64be041d0d40ee42",
+        "screenshots/pokemon-repurpled/v1-0-2/02.webp": "ef6b454de8714942eb2d0f700ce2a7e4ec8c376ae53b4e5a941ee9c809c29615",
+        "screenshots/pokemon-repurpled/v1-0-2/03.webp": "6a67e8bedbacb84bbdb6aa144005a1b81041ae24b3b3ea8ea2320457b573651c",
+        "screenshots/pokemon-repurpled/v1-0-2/04.webp": "e9f82b1ffbc6bc3eee14be8c3165c6b46f9e78dad6df048a2a245c55cda4bd19",
+        "screenshots/pokemon-repurpled/v1-0-2/05.webp": "eff291e2a8ab77ecc66d72146ecfd3e627f7053d4b621ea4b91e465855cb7f49",
+        "screenshots/pokemon-repurpled/v1-0-2/06.webp": "53d38090d8cd17be9bb2aeb38adc35b87a3e21560bc24ca558ee56d618876b85",
+        "screenshots/pokemon-repurpled/v1-0-2/07.webp": "62b0284cbf35d1bbd1a6f170aad16781b0f87dc2800d5f131f36cac8ce5ef70d",
+        "screenshots/pokemon-repurpled/v1-0-2/08.webp": "a0c1218a273ccf6e92b4afd5bd22b7488c66dba46f334602962e9249b452fbd5",
+        "screenshots/pokemon-repurpled/v1-0-2/09.webp": "3dd8424d40d2384b6001b2d59b75974d7858b97d7fda79d0a5e223bbc39b571f",
+        "screenshots/pokemon-repurpled/v1-0-2/10.webp": "77f9dc5644a23c74ba6ae85ea24e737d7dfd6a3ef86178cb2fceaa52c666a1bc"
+      }
     },
     {
       "slug": "pokemon-rhythm",
@@ -400,7 +456,11 @@
           "edition": "Edição em inglês"
         }
       ],
-      "pending": []
+      "pending": [],
+      "request_sha256": "2ebc017a2812d5529032c104f128ed4d07d60d945ccb2aaabff773c659fefa8b",
+      "asset_sha256": {
+        "patches/pokemon-rhythm/v1-6-0/Pokemon Rhythm.ups": "8e9601f3c9bc405a6855c77ce128e3341a410ba0d094ebc8da8f4a83712d15ab"
+      }
     },
     {
       "slug": "pokemon-saiph2",
@@ -427,7 +487,11 @@
       ],
       "pending": [
         "spanish: UPS base CRC mismatch"
-      ]
+      ],
+      "request_sha256": "c9038381b91b65dbfa2a2d74f4ee6c1753735b956ec26cca4037ff287a27baef",
+      "asset_sha256": {
+        "patches/pokemon-saiph2/v1-4-0/english.ups": "4488c2dc7d972772bac09763d28499f7ea8f799173156126b5523ba1b6fbb5c4"
+      }
     },
     {
       "slug": "pokemon-saiph2",
@@ -437,7 +501,9 @@
       "patches": [],
       "pending": [
         "english: UPS base CRC mismatch"
-      ]
+      ],
+      "request_sha256": "d3f46303090f60fc55dffba70661d1ff71d6a3bfebd0a8af48ede155a398036c",
+      "asset_sha256": {}
     },
     {
       "slug": "pokemon-soulgold",
@@ -462,7 +528,11 @@
           "edition": "Edição em inglês"
         }
       ],
-      "pending": []
+      "pending": [],
+      "request_sha256": "bd6d92328eab4f8e9fc029dc2f656e8282845fb5a01979340a6c79b6862e1934",
+      "asset_sha256": {
+        "patches/pokemon-soulgold/v1-2-1/soulgold.bps": "c14194c6b8d30716fc81937bfd2a1edfb8ccaa9dd4972d56d9616715be9dea02"
+      }
     },
     {
       "slug": "pokemon-team-rocket-jessie-james",
@@ -551,7 +621,20 @@
           "edition": null
         }
       ],
-      "pending": []
+      "pending": [],
+      "request_sha256": "df0964ed9aee74d677f0e18b1b1dc090ca81badfdd2c89c38f353320f2ac4968",
+      "asset_sha256": {
+        "patches/pokemon-team-rocket-jessie-james/v1-1/english.bps": "985dbffd0e583ef4ab95cdb90be3d2e927d39440c64bf8e584e2fb5a5bfc4329",
+        "screenshots/pokemon-team-rocket-jessie-james/v1-1/01.webp": "7f5cddbedef17b360c16d437a95ca5911a972d8c863391448a8070d3bd13b534",
+        "screenshots/pokemon-team-rocket-jessie-james/v1-1/02.webp": "34a26990f6861c49abd6cc27a0765911645fd718dc12f36d85e51b86e4f04c1f",
+        "screenshots/pokemon-team-rocket-jessie-james/v1-1/03.webp": "9a24884bbf76dcbe86f2c3025853cba626b26a09db85155dc2a6b42d795d87de",
+        "screenshots/pokemon-team-rocket-jessie-james/v1-1/04.webp": "fcbf705a8726ec45aeb8f9256105789b82284be8b21a56a151d44cad79f42921",
+        "screenshots/pokemon-team-rocket-jessie-james/v1-1/05.webp": "29cd98a92561e4ab072bcc2b0060b1d3d40c821f90476bf9750ca5dbb827dff6",
+        "screenshots/pokemon-team-rocket-jessie-james/v1-1/06.webp": "10c7598a06b225c9f6fef0c4c91076e97af9631b0b4524219cd7bfc88128822e",
+        "screenshots/pokemon-team-rocket-jessie-james/v1-1/07.webp": "37b233d127527695fe35d1ac8f61c1a8c79cc264a0fada15530baf532bc22c3a",
+        "screenshots/pokemon-team-rocket-jessie-james/v1-1/08.webp": "1492f8bae4f6334d3851a01f64d5e063e0fca13f88bb29cfbf2f12e34cb32a8b",
+        "screenshots/pokemon-team-rocket-jessie-james/v1-1/09.webp": "52cee8d73a5f4cd8ad9b78735b34dee5558dd62386e9529e3ca09408e47f00e9"
+      }
     },
     {
       "slug": "pokemon-wishes-of-tomorrow",
@@ -576,7 +659,11 @@
           "edition": "Edição em inglês"
         }
       ],
-      "pending": []
+      "pending": [],
+      "request_sha256": "cb49d5d2d3fe4d3d825af0e86edfa2378940b7e56fb8af147435ee2d73d7bcd3",
+      "asset_sha256": {
+        "patches/pokemon-wishes-of-tomorrow/v1-2-4/wishes-of-tomorrow-1.2.4.bps": "e89547c5c3ba799361a8bc965001bdc9ed8197b55399f732ad3f618341a860bb"
+      }
     },
     {
       "slug": "pokemon-wishes-of-tomorrow",
@@ -601,7 +688,11 @@
           "edition": "Edição em inglês"
         }
       ],
-      "pending": []
+      "pending": [],
+      "request_sha256": "00f9fdf32bb5d37fd4921905de2ce24a7ae23cda811b29d3366660c49009de42",
+      "asset_sha256": {
+        "patches/pokemon-wishes-of-tomorrow/v1-2-6/wishes-of-tomorrow-1.2.6.bps": "05bf04c8ad2ad4e2da6a353a6d0ed234c44930a6ba1231ec9d0f2738dfb1ff54"
+      }
     },
     {
       "slug": "pokemon-wishes-of-tomorrow",
@@ -626,7 +717,11 @@
           "edition": "Edição em inglês"
         }
       ],
-      "pending": []
+      "pending": [],
+      "request_sha256": "fcfd43073a290ba8295c306cc355c651d254e9659c570d9eac4079a187104dd2",
+      "asset_sha256": {
+        "patches/pokemon-wishes-of-tomorrow/v1-3-2/wishes-of-tomorrow-1.3.2.bps": "e795605a7cb40dcb65e690c94316f253acfb42dd8d89dab8c6ac3a9721defec2"
+      }
     }
   ]
 }
