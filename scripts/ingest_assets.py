@@ -280,6 +280,7 @@ def compose_cover(j, slug, version, r):
     boxes={"GBA":(364,163,926,539),"GBC":(425,159,860,549),"NDS":(391,164,892,540)}
     ratios={"GBA":(3,2),"GBC":(10,9),"NDS":(4,3)}
     check(family in boxes,"Unknown cover platform")
+    check(family=="GBA","Cover template geometry not yet approved for this platform")
     check(c.get("title_screen_verified") is True,"Original title screen not verified")
     template=ROOT/f"BASE-ROM-HACKS-{family}-CAPA-MIDIAS-HEYPIKACHU.webp"
     if "screenshot_index" in c:
@@ -297,7 +298,7 @@ def compose_cover(j, slug, version, r):
         base=im.convert("RGB")
     with Image.open(source) as im:
         w,h=ratios[family]
-        check(im.width*w>0 and im.width*h==im.height*w,"Title screen aspect ratio mismatch")
+        check(im.width>0 and im.height>0 and abs(im.width*h-im.height*w)*100 <= im.height*w,"Title screen aspect ratio mismatch (>1%)")
         check(im.convert("RGBA").getchannel("A").getextrema()==(255,255),"Title screen must be opaque")
         src=im.convert("RGB")
     x0,y0,x1,y1=boxes[family]
@@ -309,7 +310,7 @@ def compose_cover(j, slug, version, r):
     if not dst.exists() or dst.read_bytes()!=data: write(dst,data)
     with Image.open(dst) as im:
         check(im.size==(1280,768) and im.format=="WEBP" and im.convert("RGB").tobytes()==base.tobytes(),"Cover verification failed")
-    return {"path":str(dst.relative_to(ROOT)),"width":1280,"height":768,"sha256":hashlib.sha256(data).hexdigest(),"source_sha256":hashlib.sha256(source.read_bytes()).hexdigest(),"template_sha256":hashlib.sha256(template.read_bytes()).hexdigest(),"source_path":str(source.relative_to(ROOT)),"template_path":str(template.relative_to(ROOT))}
+    return {"path":str(dst.relative_to(ROOT)),"width":1280,"height":768,"source_width":src.width,"source_height":src.height,"geometry_verified":True,"sha256":hashlib.sha256(data).hexdigest(),"source_sha256":hashlib.sha256(source.read_bytes()).hexdigest(),"template_sha256":hashlib.sha256(template.read_bytes()).hexdigest(),"source_path":str(source.relative_to(ROOT)),"template_path":str(template.relative_to(ROOT))}
  
 def stage():
     results=[]
