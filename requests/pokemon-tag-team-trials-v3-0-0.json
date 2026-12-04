@@ -1,0 +1,23 @@
+{
+  "slug": "pokemon-tag-team-trials",
+  "version": "v3.0.0",
+  "platform": "GBA",
+  "screenshots": [],
+  "patches": [
+    {
+      "edition_id": "english",
+      "format": "xdelta",
+      "auto_upload": true,
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://cdn.discordapp.com/attachments/948764006108262440/1577320799600250890/Tag_Team_Trials_v3.0.0.xdelta",
+      "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+      "base_crc32": "1f1c08fb",
+      "source_size": 16777216,
+      "base_name": "Pokémon Emerald (USA/Europe)",
+      "language": "Inglês",
+      "edition_name": "Edição em inglês",
+      "current": true
+    }
+  ]
+}
