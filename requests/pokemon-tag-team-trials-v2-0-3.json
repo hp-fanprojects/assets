@@ -1,0 +1,67 @@
+{
+  "slug": "pokemon-tag-team-trials",
+  "version": "v2.0.3",
+  "platform": "GBA",
+  "post_id": "staging",
+  "screenshots": [
+    {
+      "url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808172481-0.png",
+      "alt": "Pokémon Tag Team Trials — tela de título",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808173984-1.png",
+      "alt": "Pokémon Tag Team Trials — imagem do projeto 1",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808175056-2.png",
+      "alt": "Pokémon Tag Team Trials — imagem do projeto 2",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808176091-3.png",
+      "alt": "Pokémon Tag Team Trials — imagem do projeto 3",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808177070-4.png",
+      "alt": "Pokémon Tag Team Trials — imagem do projeto 4",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808178123-5.png",
+      "alt": "Pokémon Tag Team Trials — imagem do projeto 5",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808179213-6.png",
+      "alt": "Pokémon Tag Team Trials — imagem do projeto 6",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808180148-7.png",
+      "alt": "Pokémon Tag Team Trials — imagem do projeto 7",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://www.pokeharbor.com/wp-content/uploads/2026/11/1788808181163-8.png",
+      "alt": "Pokémon Tag Team Trials — imagem do projeto 8",
+      "source_verified": true,
+      "public_project_screenshot": true
+    }
+  ],
+  "cover": {
+    "title_screen_verified": true,
+    "screenshot_index": 1
+  },
+  "patches": []
+}
