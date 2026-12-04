@@ -1,0 +1,54 @@
+name: H!P Kindred Gold NDS cover
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'BASE-ROM-HACKS-NDS-CAPA-MIDIAS-HEYPIKACHU*.webp'
+permissions:
+  contents: write
+concurrency:
+  group: hp-asset-ingestion
+  cancel-in-progress: false
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==11.3.0
+      - name: Compose original title screen into approved NDS template
+        run: |
+          python - <<'PY'
+          import hashlib
+          from pathlib import Path
+          from PIL import Image, ImageChops
+          expected="4b43900498d2e4e524c3914f498a5c8a16fa357abd34c2d8a9664b80bbe32b9d"
+          candidates=[p for p in Path(".").glob("BASE-ROM-HACKS-NDS-CAPA-MIDIAS-HEYPIKACHU*.webp") if hashlib.sha256(p.read_bytes()).hexdigest()==expected]
+          assert candidates, "Approved NDS template not found"
+          template=Image.open(candidates[0]).convert("RGB")
+          src=Image.open("screenshots/pokemon-kindred-gold/v1-0-3/01.webp").convert("RGB")
+          assert template.size==(1280,768) and src.size==(256,192)
+          box=(390,163,892,540)
+          cover=template.copy()
+          cover.paste(src.resize((502,377),Image.Resampling.NEAREST),box[:2])
+          dst=Path("pokemon-kindred-gold-v1-0-3-nds-rom-hack-heypikachu.webp")
+          cover.save(dst,"WEBP",lossless=True,method=6)
+          actual=Image.open(dst).convert("RGB")
+          assert actual.size==(1280,768)
+          assert ImageChops.difference(actual,cover).getbbox() is None
+          assert ImageChops.difference(actual.crop(box),src.resize((502,377),Image.Resampling.NEAREST)).getbbox() is None
+          outside=ImageChops.difference(actual,template)
+          outside.paste((0,0,0),box)
+          assert outside.getbbox() is None
+          print("Verified exact cover pixels and untouched template:",dst)
+          PY
+      - name: Publish cover only
+        run: |
+          git config user.name "H!P FanProjects Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add pokemon-kindred-gold-v1-0-3-nds-rom-hack-heypikachu.webp
+          if ! git diff --cached --quiet; then git commit -m "Publish approved Kindred Gold NDS cover"; git push; fi
