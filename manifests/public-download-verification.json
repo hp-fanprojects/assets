@@ -58,5 +58,25 @@
   "https://raw.githubusercontent.com/hp-fanprojects/assets/a59fb5cbcd33f0f8b25993bb4bed30711464d9ab/patches/pokemon-emerald-rogue/v2-2-1/emeraldrogue_vanilla_v2.2.1a.ups": {
     "bytes": 33529518,
     "sha256": "c2dd3842964718211145f59d539a211de124af0a12f80f9e2385d8ca3bd4843a"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/fbee14a5e49f1c01a8934214efabab0d3f37cb64/patches/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/firered.bps": {
+    "bytes": 9830559,
+    "sha256": "4cabdefd9a6f8bc397164311e87ab03a39a1703eb840e3c519c71ff243117459"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/fbee14a5e49f1c01a8934214efabab0d3f37cb64/patches/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/leafgreen.bps": {
+    "bytes": 9829562,
+    "sha256": "fbd694a928a0c40fbb9af6a420d2c8ab66b6cecee7564c98dd435f4673cc3c1e"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/fbee14a5e49f1c01a8934214efabab0d3f37cb64/patches/pokemon-generation-3-evolved/v1-0-26/english.bps": {
+    "bytes": 18822732,
+    "sha256": "68a1f044a3a34f294aeacd2a80048842daeddcae25818f54ad5da8e0ab5cb02a"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/fbee14a5e49f1c01a8934214efabab0d3f37cb64/patches/pokemon-repurpled/v1-0-2/english.bps": {
+    "bytes": 231703,
+    "sha256": "f1d302afe7ee9883beeec1b68f776b8b3d1a7f3b47c5cc4250d0d8d9e0a33b59"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/fbee14a5e49f1c01a8934214efabab0d3f37cb64/patches/pokemon-tag-team-trials/v3-0-0/Tag%20Team%20Trials%20v3.0.0.xdelta": {
+    "bytes": 15404834,
+    "sha256": "60218c8e5efc93f4db53469035dea4017e8ccc6aef49f03445c630135a5cbcb4"
   }
 }
