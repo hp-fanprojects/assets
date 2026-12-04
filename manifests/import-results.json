@@ -376,10 +376,28 @@
           "source_url": "https://images.hackdex.app/pokemon-kindred-gold-version/1795974586043-8.png"
         }
       ],
-      "patches": [],
+      "patches": [
+        {
+          "path": "patches/pokemon-kindred-gold/v1-0-3/KindredGold-1.0.3.bps",
+          "edition_id": "english",
+          "version": "v1.0.3",
+          "platform": "NDS",
+          "format": "bps",
+          "base_sha256": "65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105",
+          "patch_sha256": "415be5932e602779b746708ccb77314337bff7fd75336408beebb09c2c96ab30",
+          "source_url": "https://kindredgold.net/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon HeartGold (USA)",
+          "language": "Inglês",
+          "edition": "Edição em inglês"
+        }
+      ],
       "pending": [],
-      "request_sha256": "d7537b8f7182c824ace0a5944baf07363d0070533db458133641cde947464d63",
+      "request_sha256": "27352200040b4a0ab427ea3fb83bb5104fa66caa419f7e63b2fc6ba9ab4d6b66",
       "asset_sha256": {
+        "patches/pokemon-kindred-gold/v1-0-3/KindredGold-1.0.3.bps": "415be5932e602779b746708ccb77314337bff7fd75336408beebb09c2c96ab30",
         "screenshots/pokemon-kindred-gold/v1-0-3/01.webp": "163521853a1ff1782b2d70f1634f8586791351cd8b5f2c403e720bc8f4660971",
         "screenshots/pokemon-kindred-gold/v1-0-3/02.webp": "943f30c13d49d1838e5f51f7554033a6c3c0e2c1ba09df0746f6239938dca411",
         "screenshots/pokemon-kindred-gold/v1-0-3/03.webp": "502e95379541f67ee63909d0c344cdf273e14cf162817f9b74044242a6592939",
