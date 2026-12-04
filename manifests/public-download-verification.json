@@ -1,0 +1,54 @@
+{
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-kanto-expansion-pak/v1-2/KEP.v1-2.ips": {
+    "bytes": 882369,
+    "sha256": "b8680856352c7849246671cf0693566c0e36e4e6bc0403ffa37b725b23236983"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-kanto-expansion-pak/v1-3-1/KEP.v1-3-1.ips": {
+    "bytes": 899076,
+    "sha256": "f03ee1f2017598ae2aa6002f709c25832859da12a3e74938f8c74cd971ff3dfe"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-kanto-expansion-pak/v1-3/kep.ips": {
+    "bytes": 890920,
+    "sha256": "1049ad8232ce6452ecfb2ffb17265a22514e59f023ec61ddb7a48f3c302e65d1"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-modern-emerald/v2-3-1/PokemonModernEmerald2.3.1.bps": {
+    "bytes": 5330812,
+    "sha256": "9101d2ff2943eb6584cf457d3bb49fba90a5e97128f84b52792d46f3ae373e68"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-modern-emerald/v3-4/PokemonModernEmerald3.4.bps": {
+    "bytes": 5728410,
+    "sha256": "f24ab9acdb92829a5a99929f40a70a37108e6885fa5507e51ae2dfcfd9024480"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-modern-emerald/v3-6/PokemonModernEmerald3.6.bps": {
+    "bytes": 8373571,
+    "sha256": "f7717bb027aef4cf30370db195cdd43b7dff8f21409c2dad7ecbfc4f26ecad72"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-rhythm/v1-6-0/Pokemon%20Rhythm.ups": {
+    "bytes": 24626284,
+    "sha256": "8e9601f3c9bc405a6855c77ce128e3341a410ba0d094ebc8da8f4a83712d15ab"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-saiph2/v1-4-0/english.ups": {
+    "bytes": 20216147,
+    "sha256": "4488c2dc7d972772bac09763d28499f7ea8f799173156126b5523ba1b6fbb5c4"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-soulgold/v1-2-1/soulgold.bps": {
+    "bytes": 16259965,
+    "sha256": "c14194c6b8d30716fc81937bfd2a1edfb8ccaa9dd4972d56d9616715be9dea02"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-team-rocket-jessie-james/v1-1/english.bps": {
+    "bytes": 3547814,
+    "sha256": "985dbffd0e583ef4ab95cdb90be3d2e927d39440c64bf8e584e2fb5a5bfc4329"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-wishes-of-tomorrow/v1-2-4/wishes-of-tomorrow-1.2.4.bps": {
+    "bytes": 22890899,
+    "sha256": "e89547c5c3ba799361a8bc965001bdc9ed8197b55399f732ad3f618341a860bb"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-wishes-of-tomorrow/v1-2-6/wishes-of-tomorrow-1.2.6.bps": {
+    "bytes": 22864704,
+    "sha256": "05bf04c8ad2ad4e2da6a353a6d0ed234c44930a6ba1231ec9d0f2738dfb1ff54"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-wishes-of-tomorrow/v1-3-2/wishes-of-tomorrow-1.3.2.bps": {
+    "bytes": 23368502,
+    "sha256": "e795605a7cb40dcb65e690c94316f253acfb42dd8d89dab8c6ac3a9721defec2"
+  }
+}
