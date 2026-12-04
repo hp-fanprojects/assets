@@ -308,6 +308,90 @@
       }
     },
     {
+      "slug": "pokemon-kindred-gold",
+      "version": "v1.0.3",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/pokemon-kindred-gold/v1-0-3/01.webp",
+          "width": 256,
+          "height": 192,
+          "alt": "Pokémon Kindred Gold Version — imagem 1",
+          "source_url": "https://images.hackdex.app/pokemon-kindred-gold-version/1795974576999-0.png"
+        },
+        {
+          "path": "screenshots/pokemon-kindred-gold/v1-0-3/02.webp",
+          "width": 256,
+          "height": 192,
+          "alt": "Pokémon Kindred Gold Version — imagem 2",
+          "source_url": "https://images.hackdex.app/pokemon-kindred-gold-version/1795974578546-1.png"
+        },
+        {
+          "path": "screenshots/pokemon-kindred-gold/v1-0-3/03.webp",
+          "width": 256,
+          "height": 192,
+          "alt": "Pokémon Kindred Gold Version — imagem 3",
+          "source_url": "https://images.hackdex.app/pokemon-kindred-gold-version/1795974579597-2.png"
+        },
+        {
+          "path": "screenshots/pokemon-kindred-gold/v1-0-3/04.webp",
+          "width": 256,
+          "height": 192,
+          "alt": "Pokémon Kindred Gold Version — imagem 4",
+          "source_url": "https://images.hackdex.app/pokemon-kindred-gold-version/1795974580641-3.png"
+        },
+        {
+          "path": "screenshots/pokemon-kindred-gold/v1-0-3/05.webp",
+          "width": 256,
+          "height": 192,
+          "alt": "Pokémon Kindred Gold Version — imagem 5",
+          "source_url": "https://images.hackdex.app/pokemon-kindred-gold-version/1795974581719-4.png"
+        },
+        {
+          "path": "screenshots/pokemon-kindred-gold/v1-0-3/06.webp",
+          "width": 256,
+          "height": 192,
+          "alt": "Pokémon Kindred Gold Version — imagem 6",
+          "source_url": "https://images.hackdex.app/pokemon-kindred-gold-version/1795974582855-5.png"
+        },
+        {
+          "path": "screenshots/pokemon-kindred-gold/v1-0-3/07.webp",
+          "width": 256,
+          "height": 192,
+          "alt": "Pokémon Kindred Gold Version — imagem 7",
+          "source_url": "https://images.hackdex.app/pokemon-kindred-gold-version/1795974583899-6.png"
+        },
+        {
+          "path": "screenshots/pokemon-kindred-gold/v1-0-3/08.webp",
+          "width": 256,
+          "height": 192,
+          "alt": "Pokémon Kindred Gold Version — imagem 8",
+          "source_url": "https://images.hackdex.app/pokemon-kindred-gold-version/1795974584960-7.png"
+        },
+        {
+          "path": "screenshots/pokemon-kindred-gold/v1-0-3/09.webp",
+          "width": 256,
+          "height": 192,
+          "alt": "Pokémon Kindred Gold Version — imagem 9",
+          "source_url": "https://images.hackdex.app/pokemon-kindred-gold-version/1795974586043-8.png"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "d7537b8f7182c824ace0a5944baf07363d0070533db458133641cde947464d63",
+      "asset_sha256": {
+        "screenshots/pokemon-kindred-gold/v1-0-3/01.webp": "163521853a1ff1782b2d70f1634f8586791351cd8b5f2c403e720bc8f4660971",
+        "screenshots/pokemon-kindred-gold/v1-0-3/02.webp": "943f30c13d49d1838e5f51f7554033a6c3c0e2c1ba09df0746f6239938dca411",
+        "screenshots/pokemon-kindred-gold/v1-0-3/03.webp": "502e95379541f67ee63909d0c344cdf273e14cf162817f9b74044242a6592939",
+        "screenshots/pokemon-kindred-gold/v1-0-3/04.webp": "7f01e20e2218aea6a78e9ca1aaa9bb274bbec78ad16e839e3f19461967e802b3",
+        "screenshots/pokemon-kindred-gold/v1-0-3/05.webp": "9067e04c99b7e39c0778da5b4753af532f707ad7e7ec1173adb2950b5efbc32f",
+        "screenshots/pokemon-kindred-gold/v1-0-3/06.webp": "595b892aa0d4a0b09558f6252a66dcaa3a3dd149fe051b863482bcc2f2ec5a7a",
+        "screenshots/pokemon-kindred-gold/v1-0-3/07.webp": "61414b64033e36c709e3418cc4d8af938da45c35faac40c990b9b2f83b5c9c0e",
+        "screenshots/pokemon-kindred-gold/v1-0-3/08.webp": "b722d88efa8fa4ffc136931d310c18bb905b87244299cfdc6dc6affc9a2dacf9",
+        "screenshots/pokemon-kindred-gold/v1-0-3/09.webp": "418bb6012c9e641c2e43178512ff9fc0ddc81ea127993120a260c8dc87e56982"
+      }
+    },
+    {
       "slug": "pokemon-modern-emerald",
       "version": "v2.3.1",
       "post_id": "1828115855762941714",
