@@ -1,0 +1,64 @@
+{
+  "slug": "pokemon-journey",
+  "version": "v1.0.4",
+  "platform": "GBA",
+  "screenshots": [
+    {
+      "url": "https://images.hackdex.app/pokemon-journey/1796496724635-0.png",
+      "alt": "Pokémon Journey — tela de título com Eevee e Pikachu",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-journey"
+    },
+    {
+      "url": "https://images.hackdex.app/pokemon-journey/1796496689574-0.png",
+      "alt": "Pokémon Journey — personalização do personagem",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-journey"
+    },
+    {
+      "url": "https://images.hackdex.app/pokemon-journey/1796496697251-6.png",
+      "alt": "Pokémon Journey — fogueira para descansar, criar itens e passar o tempo",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-journey"
+    },
+    {
+      "url": "https://images.hackdex.app/pokemon-journey/1796496691168-1.png",
+      "alt": "Pokémon Journey — minigame de pesca",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-journey"
+    },
+    {
+      "url": "https://images.hackdex.app/pokemon-journey/1796496693450-3.png",
+      "alt": "Pokémon Journey — batalha em uma praia de Kanto",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-journey"
+    },
+    {
+      "url": "https://images.hackdex.app/pokemon-journey/1796496694583-4.png",
+      "alt": "Pokémon Journey — minigame do Game Corner",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-journey"
+    },
+    {
+      "url": "https://images.hackdex.app/pokemon-journey/1796496692305-2.png",
+      "alt": "Pokémon Journey — explorando Sunset Shore",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-journey"
+    },
+    {
+      "url": "https://images.hackdex.app/pokemon-journey/1796496698758-7.png",
+      "alt": "Pokémon Journey — encontro com Gimmighoul",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-journey"
+    }
+  ],
+  "patches": []
+}
