@@ -221,6 +221,82 @@
       }
     },
     {
+      "slug": "pokemon-journey",
+      "version": "v1.0.4",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/pokemon-journey/v1-0-4/01.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Journey — tela de título com Eevee e Pikachu",
+          "source_url": "https://images.hackdex.app/pokemon-journey/1796496724635-0.png"
+        },
+        {
+          "path": "screenshots/pokemon-journey/v1-0-4/02.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Journey — personalização do personagem",
+          "source_url": "https://images.hackdex.app/pokemon-journey/1796496689574-0.png"
+        },
+        {
+          "path": "screenshots/pokemon-journey/v1-0-4/03.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Journey — fogueira para descansar, criar itens e passar o tempo",
+          "source_url": "https://images.hackdex.app/pokemon-journey/1796496697251-6.png"
+        },
+        {
+          "path": "screenshots/pokemon-journey/v1-0-4/04.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Journey — minigame de pesca",
+          "source_url": "https://images.hackdex.app/pokemon-journey/1796496691168-1.png"
+        },
+        {
+          "path": "screenshots/pokemon-journey/v1-0-4/05.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Journey — batalha em uma praia de Kanto",
+          "source_url": "https://images.hackdex.app/pokemon-journey/1796496693450-3.png"
+        },
+        {
+          "path": "screenshots/pokemon-journey/v1-0-4/06.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Journey — minigame do Game Corner",
+          "source_url": "https://images.hackdex.app/pokemon-journey/1796496694583-4.png"
+        },
+        {
+          "path": "screenshots/pokemon-journey/v1-0-4/07.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Journey — explorando Sunset Shore",
+          "source_url": "https://images.hackdex.app/pokemon-journey/1796496692305-2.png"
+        },
+        {
+          "path": "screenshots/pokemon-journey/v1-0-4/08.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Journey — encontro com Gimmighoul",
+          "source_url": "https://images.hackdex.app/pokemon-journey/1796496698758-7.png"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "52252b9ec6112e0d760fb2667566ed472a4256ea3a5f1ad48d44b75c5ad3042b",
+      "asset_sha256": {
+        "screenshots/pokemon-journey/v1-0-4/01.webp": "6957b45839fd234f20d23237aa8acb0c53062ad2ddaab5703c910c11af693656",
+        "screenshots/pokemon-journey/v1-0-4/02.webp": "00004a841aa1af4aa65b054a34854cb206f02837c2d7858a1c049ea4a25cc76e",
+        "screenshots/pokemon-journey/v1-0-4/03.webp": "7fd1dd607a119270f54ce2d708e14f7717703afee8fc7768f4e3f6ed0df67bc7",
+        "screenshots/pokemon-journey/v1-0-4/04.webp": "1205d9f3c7ea114c7724f90f9170b1f96d125615094c733f529fdce6ecbaddbc",
+        "screenshots/pokemon-journey/v1-0-4/05.webp": "b66512f18ca85573cb60422562c5b6c5f04b68bf251ef4d1affb7ee399798fbd",
+        "screenshots/pokemon-journey/v1-0-4/06.webp": "7ab248587a57b1143a6c01b8512d42bfed4759ad05f3944d4e524ad2d5aa1e90",
+        "screenshots/pokemon-journey/v1-0-4/07.webp": "7dffa40ed5f2e25682bc599bbff470347624b0f94217dc82246f9d7eb46d2bdc",
+        "screenshots/pokemon-journey/v1-0-4/08.webp": "cd6c7dae2678560407996ab4c41a52e9c990e451377af036fadf6d7ad9e3713a"
+      }
+    },
+    {
       "slug": "pokemon-kanto-expansion-pak",
       "version": "v1.2",
       "post_id": "7500354761213076921",
