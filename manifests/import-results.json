@@ -192,6 +192,114 @@
       }
     },
     {
+      "slug": "pokemon-following-black-white-2",
+      "version": "v1.0.1",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/pokemon-following-black-white-2/v1-0-1/01.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Following Black & White 2 — Professora Juniper na introdução",
+          "source_url": "https://muse.ai/files/1502987699566961/1694944995320014/idce8zdcz4waf1tl14akxny4/01.webp"
+        },
+        {
+          "path": "screenshots/pokemon-following-black-white-2/v1-0-1/02.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Following Black & White 2 — escolha do personagem",
+          "source_url": "https://muse.ai/files/1502987699566961/1487403649398098/7mgpuf62oi69gpeqi44kcd99/02.webp"
+        },
+        {
+          "path": "screenshots/pokemon-following-black-white-2/v1-0-1/03.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Following Black & White 2 — explorando Aspertia City",
+          "source_url": "https://muse.ai/files/1502987699566961/1142759718360586/gt7s68m0kgodtwe7b0i7cngh/03.webp"
+        },
+        {
+          "path": "screenshots/pokemon-following-black-white-2/v1-0-1/04.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Following Black & White 2 — conversa com a irmã do Hugh",
+          "source_url": "https://muse.ai/files/1502987699566961/1030079669522121/s5wfo46z9yszskf4dzs3ven4/04.webp"
+        },
+        {
+          "path": "screenshots/pokemon-following-black-white-2/v1-0-1/05.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Following Black & White 2 — escolha do Snivy como inicial",
+          "source_url": "https://muse.ai/files/1502987699566961/2295571411380479/ajhmvy7ehoy74c98kfl8yms9/05.webp"
+        },
+        {
+          "path": "screenshots/pokemon-following-black-white-2/v1-0-1/06.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Following Black & White 2 — Snivy fora da Poké Bola no mirante",
+          "source_url": "https://muse.ai/files/1502987699566961/1183645041029012/61occ15wyy6nyjrjjokzcozh/06.webp"
+        },
+        {
+          "path": "screenshots/pokemon-following-black-white-2/v1-0-1/07.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Following Black & White 2 — Snivy e Tepig no mirante de Aspertia",
+          "source_url": "https://muse.ai/files/1502987699566961/1482198743332028/cqro4228s8ok6agt9ys7irbo/07.webp"
+        },
+        {
+          "path": "screenshots/pokemon-following-black-white-2/v1-0-1/08.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Following Black & White 2 — tela de confronto contra Hugh",
+          "source_url": "https://muse.ai/files/1502987699566961/1702031154933899/oinoci2yuu9kmw8dh0c8rotg/08.webp"
+        },
+        {
+          "path": "screenshots/pokemon-following-black-white-2/v1-0-1/09.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Following Black & White 2 — Hugh desafia para uma batalha",
+          "source_url": "https://muse.ai/files/1502987699566961/1504216208479635/cct2zfa80yg61902q5v18zsz/09.webp"
+        },
+        {
+          "path": "screenshots/pokemon-following-black-white-2/v1-0-1/10.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Following Black & White 2 — batalha de Snivy contra Tepig",
+          "source_url": "https://muse.ai/files/1502987699566961/1108129075592503/nmwraff0tzf32oosi7sutt14/10.webp"
+        },
+        {
+          "path": "screenshots/pokemon-following-black-white-2/v1-0-1/11.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Following Black & White 2 — menu de batalha na tela inferior",
+          "source_url": "https://muse.ai/files/1502987699566961/2284448702476965/mu0nmtyjjv049ghwlkza2dgx/11.webp"
+        },
+        {
+          "path": "screenshots/pokemon-following-black-white-2/v1-0-1/12.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Following Black & White 2 — Snivy em batalha contra Tepig",
+          "source_url": "https://muse.ai/files/1502987699566961/2326940928153234/eu92omktcxuc0kvjlgrf7rak/12.webp"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "881604e40b697aa9c47afed7d935b7bd0bb54de6b1f5403f222e252d55a7b9ab",
+      "asset_sha256": {
+        "screenshots/pokemon-following-black-white-2/v1-0-1/01.webp": "296c4cf3106efdc7137ec062a9634d3864449410b9f18e49cb1a5402ec8cd58d",
+        "screenshots/pokemon-following-black-white-2/v1-0-1/02.webp": "bedcc8a36aa3972e0b90dba2eaec0f59a8b61cd45bab101edb95ab67450d0066",
+        "screenshots/pokemon-following-black-white-2/v1-0-1/03.webp": "2991f6f161beab1b594b66ffac9650903174749377f7a278ad8ed2392d16eb05",
+        "screenshots/pokemon-following-black-white-2/v1-0-1/04.webp": "98536ffc39fe9f6fbb7dd0f8ef301882a1633dd180a6174e4d06e15aab2091e4",
+        "screenshots/pokemon-following-black-white-2/v1-0-1/05.webp": "166a31054fdce3c9e42ff8b71c03bc2a4b6d9328b98e586fa33bd229726f7b1f",
+        "screenshots/pokemon-following-black-white-2/v1-0-1/06.webp": "47ded60af9e6e39a80dbf41b7d1d681272255cd6459c5771faac0b53e88a039c",
+        "screenshots/pokemon-following-black-white-2/v1-0-1/07.webp": "99ebcd9464f54f8fddb27fe5edf512f12ba11971c09b53c35f63dde63bb8ec0c",
+        "screenshots/pokemon-following-black-white-2/v1-0-1/08.webp": "94c69150646c89aa4ebbf609f20182148f5bc9ab08751c2dfe1b8cfe0c86a551",
+        "screenshots/pokemon-following-black-white-2/v1-0-1/09.webp": "37d83c5e06ad17958e7ba2254b83c5d577667601afe8eb6407071483c5e261fd",
+        "screenshots/pokemon-following-black-white-2/v1-0-1/10.webp": "96cefea633f01b01643cbed7210c6e74efee53d28ab43efde8b0ce7a54cd052d",
+        "screenshots/pokemon-following-black-white-2/v1-0-1/11.webp": "734e02053387633a743b347b1b3b3c125dbfe124ebb4f4465cd3b408bb856314",
+        "screenshots/pokemon-following-black-white-2/v1-0-1/12.webp": "9a99cc26b21bf8bb99b2a0bcb0cf8fb7e17d5427d42cea5920aedd68eb97fc29"
+      }
+    },
+    {
       "slug": "pokemon-generation-3-evolved",
       "version": "v1.0.26",
       "post_id": "pending",
