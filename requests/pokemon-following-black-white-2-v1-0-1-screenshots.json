@@ -1,0 +1,92 @@
+{
+  "slug": "pokemon-following-black-white-2",
+  "version": "v1.0.1",
+  "platform": "NDS",
+  "screenshots": [
+    {
+      "url": "https://muse.ai/files/1502987699566961/1694944995320014/idce8zdcz4waf1tl14akxny4/01.webp",
+      "alt": "Pokémon Following Black & White 2 — Professora Juniper na introdução",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/omgkai/Following-Black-White-2"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1487403649398098/7mgpuf62oi69gpeqi44kcd99/02.webp",
+      "alt": "Pokémon Following Black & White 2 — escolha do personagem",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/omgkai/Following-Black-White-2"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1142759718360586/gt7s68m0kgodtwe7b0i7cngh/03.webp",
+      "alt": "Pokémon Following Black & White 2 — explorando Aspertia City",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/omgkai/Following-Black-White-2"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1030079669522121/s5wfo46z9yszskf4dzs3ven4/04.webp",
+      "alt": "Pokémon Following Black & White 2 — conversa com a irmã do Hugh",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/omgkai/Following-Black-White-2"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2295571411380479/ajhmvy7ehoy74c98kfl8yms9/05.webp",
+      "alt": "Pokémon Following Black & White 2 — escolha do Snivy como inicial",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/omgkai/Following-Black-White-2"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1183645041029012/61occ15wyy6nyjrjjokzcozh/06.webp",
+      "alt": "Pokémon Following Black & White 2 — Snivy fora da Poké Bola no mirante",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/omgkai/Following-Black-White-2"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1482198743332028/cqro4228s8ok6agt9ys7irbo/07.webp",
+      "alt": "Pokémon Following Black & White 2 — Snivy e Tepig no mirante de Aspertia",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/omgkai/Following-Black-White-2"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1702031154933899/oinoci2yuu9kmw8dh0c8rotg/08.webp",
+      "alt": "Pokémon Following Black & White 2 — tela de confronto contra Hugh",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/omgkai/Following-Black-White-2"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1504216208479635/cct2zfa80yg61902q5v18zsz/09.webp",
+      "alt": "Pokémon Following Black & White 2 — Hugh desafia para uma batalha",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/omgkai/Following-Black-White-2"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1108129075592503/nmwraff0tzf32oosi7sutt14/10.webp",
+      "alt": "Pokémon Following Black & White 2 — batalha de Snivy contra Tepig",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/omgkai/Following-Black-White-2"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2284448702476965/mu0nmtyjjv049ghwlkza2dgx/11.webp",
+      "alt": "Pokémon Following Black & White 2 — menu de batalha na tela inferior",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/omgkai/Following-Black-White-2"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2326940928153234/eu92omktcxuc0kvjlgrf7rak/12.webp",
+      "alt": "Pokémon Following Black & White 2 — Snivy em batalha contra Tepig",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/omgkai/Following-Black-White-2"
+    }
+  ],
+  "patches": []
+}
