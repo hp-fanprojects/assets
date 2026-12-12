@@ -1,0 +1,50 @@
+{
+  "slug": "pokemon-johto-legends",
+  "version": "v0.8.9.1",
+  "platform": "GBC",
+  "screenshots": [
+    {
+      "url": "https://muse.ai/files/1502987699566961/1111804851857902/bqpkp37uoqzpore0gddbr6gi/01.webp",
+      "alt": "Pokémon Johto Legends — tela de título com Dragonite",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/aforward9600/JohtoLegends"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1329092316029957/qtpzvogh59st7nfoiuokop6b/02.webp",
+      "alt": "Pokémon Johto Legends — cena no Dragon's Den",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/aforward9600/JohtoLegends"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/29369437809373340/32b47oc4hb1yo1ddifa40isq/03.webp",
+      "alt": "Pokémon Johto Legends — apresentação do protagonista",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/aforward9600/JohtoLegends"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/4608107729410231/3zm4v4f7dyv1j34be6m5bwxf/04.webp",
+      "alt": "Pokémon Johto Legends — mapa de Johto na Rota 31",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/aforward9600/JohtoLegends"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1903660050664095/ug5eri8670legj0enkenhh8o/05.webp",
+      "alt": "Pokémon Johto Legends — batalha entre Dratini e Larvitar",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/aforward9600/JohtoLegends"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1965502907754750/sg3jrtzvig1j2qbx5hq8ddp7/06.webp",
+      "alt": "Pokémon Johto Legends — explorando uma caverna de gelo",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/aforward9600/JohtoLegends"
+    }
+  ],
+  "patches": []
+}
