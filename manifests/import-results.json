@@ -2,6 +2,146 @@
   "schema": 1,
   "projects": [
     {
+      "slug": "pokemon-boundless-black-2",
+      "version": "v1.0.10",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/01.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — explorando Castelia City com Pokémon seguidor",
+          "source_url": "https://muse.ai/files/1502987699566961/1174826411928924/aqlvi3yqexh50luovnuti3a8/01.webp"
+        },
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/02.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — batalha de Dragapult contra Ceruledge",
+          "source_url": "https://muse.ai/files/1502987699566961/921912844281997/osgx1lnbl9bzw31qu6mcph8i/02.webp"
+        },
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/03.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — cena cósmica com lendário",
+          "source_url": "https://muse.ai/files/1502987699566961/1131370363054127/b5tfvoyq4d2caua42zinhk1p/03.webp"
+        },
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/04.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — batalha de Zorua",
+          "source_url": "https://muse.ai/files/1502987699566961/1875354820136740/ln3cl7mkvq8teucapsn3yagm/04.webp"
+        },
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/05.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — encontro em caverna com lendário",
+          "source_url": "https://muse.ai/files/1502987699566961/4575801402673936/aw5bm5z9po87tf8cf5ax8ata/05.webp"
+        },
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/06.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — explorando rota com seguidor",
+          "source_url": "https://muse.ai/files/1502987699566961/1848068006526150/ji480jf2kv75noz6585k4npo/06.webp"
+        },
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/07.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — cena em montanha com lendário de fogo",
+          "source_url": "https://muse.ai/files/1502987699566961/1832123244566838/1vene4utfzezttjb9wx372cv/07.webp"
+        },
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/08.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — cena em cidade com personagens conhecidos",
+          "source_url": "https://muse.ai/files/1502987699566961/1697915435335084/sokltv6pae2refraqdowdgnf/08.webp"
+        },
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/09.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — encontro com Ho-Oh",
+          "source_url": "https://muse.ai/files/1502987699566961/2734029457017292/8otlg47mcjfm9vspqa87ikx3/09.webp"
+        },
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/10.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — encontro em caverna com lendário",
+          "source_url": "https://muse.ai/files/1502987699566961/1682122746943493/p9anmmu4oswnhja7xcpiadtr/10.webp"
+        },
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/11.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — floresta de outono com seguidor",
+          "source_url": "https://muse.ai/files/1502987699566961/2467872743617328/fap0sd5ns5rfs2aohy0k30s8/11.webp"
+        },
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/12.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — cena em cemitério Pokémon",
+          "source_url": "https://muse.ai/files/1502987699566961/1682052076705738/ek4xao1751jbyoha4erumdqn/12.webp"
+        },
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/13.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — cena em rota de Johto",
+          "source_url": "https://muse.ai/files/1502987699566961/935558212881851/uag4iqfobjzpmyclvevlimmv/13.webp"
+        },
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/14.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — obtendo a Blastoisinite",
+          "source_url": "https://muse.ai/files/1502987699566961/1805206487629939/nqopk96gs2y3dh86j980pnka/14.webp"
+        },
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/15.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — obtendo a fantasia Pop Star no Musical",
+          "source_url": "https://muse.ai/files/1502987699566961/1437493361468843/fn3v66a9b3tw9atx2hqtf9fx/15.webp"
+        },
+        {
+          "path": "screenshots/pokemon-boundless-black-2/v1-0-10/16.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Boundless Black 2 — caminho de outono com seguidor",
+          "source_url": "https://muse.ai/files/1502987699566961/1485637200342650/d6tlkgbk4mrvhp6azpi6s6vj/16.webp"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "620bd3e9ac005bdc73fa2c7989842de88492cda2ed6b1864c7a8dcf102643472",
+      "asset_sha256": {
+        "screenshots/pokemon-boundless-black-2/v1-0-10/01.webp": "d7d4c3757910c0d7a7cd37849cd1279683770a7bc7f1d7f7b57901f8b3146a82",
+        "screenshots/pokemon-boundless-black-2/v1-0-10/02.webp": "492dba42ae54b0d0f09581fc461d0ca815347daf38cd6259f2fbab26e8fe84ae",
+        "screenshots/pokemon-boundless-black-2/v1-0-10/03.webp": "3c2521863c324b43a35284e0b86cdb13108c9e158257e5952f015cce51ad6451",
+        "screenshots/pokemon-boundless-black-2/v1-0-10/04.webp": "bbe77cb122e707a302a35f01f3e28b7723cfc8df75af2defa822459b3a957557",
+        "screenshots/pokemon-boundless-black-2/v1-0-10/05.webp": "805b773dcd0fca8c5b2f3f323276c51724b93026ceb515ab53e8afdde828328d",
+        "screenshots/pokemon-boundless-black-2/v1-0-10/06.webp": "7ab6a672c5d964a4f878809c63453d24e9fa16663fe56dfa2b7a34bfe7bed6ed",
+        "screenshots/pokemon-boundless-black-2/v1-0-10/07.webp": "e0ca6d0cda3f392eafdeecb1ee982cb11e8398b8e9b572c888ef576f529f8f7d",
+        "screenshots/pokemon-boundless-black-2/v1-0-10/08.webp": "363e66fc47138ff5873f90be7aca492a5873056854a8d32bf7cac9d593687e4a",
+        "screenshots/pokemon-boundless-black-2/v1-0-10/09.webp": "a844447ce7d8b287f3fefe51d5ca5ab6530a3f6b1a19821f57fecd45694c1caa",
+        "screenshots/pokemon-boundless-black-2/v1-0-10/10.webp": "7bef30cd6c7b4a1deb839b195d91a789d976b1bdc9e1dbbdd131ec2bedeea737",
+        "screenshots/pokemon-boundless-black-2/v1-0-10/11.webp": "1fbc70e7fa8ef9829f883a16181a2cc244f02a583900696475ba093809441e6f",
+        "screenshots/pokemon-boundless-black-2/v1-0-10/12.webp": "f038132338a9bb99784844c48ddac5d0eae0ec937dd90fb8be147a94ee6116f3",
+        "screenshots/pokemon-boundless-black-2/v1-0-10/13.webp": "2489e43fd28b452d7ecc0ee0d39a3748c8205f0aff87fc610bf710cc57b02d78",
+        "screenshots/pokemon-boundless-black-2/v1-0-10/14.webp": "0f3d3b72620273eb6f6cc637d89b87eb8765de86b4f2aba6309e140ed7c60d78",
+        "screenshots/pokemon-boundless-black-2/v1-0-10/15.webp": "f6ecb5d5be8f7ce4364fa152b95fee760b4deaf70a7dc48792e25c392f4676eb",
+        "screenshots/pokemon-boundless-black-2/v1-0-10/16.webp": "987dbbad0a6b91c28fc2b3efd1b792d4b82f85fab8268c2b85f48a2e1070e3f3"
+      }
+    },
+    {
       "slug": "pokemon-crestfall",
       "version": "v2.1.0",
       "post_id": "staging",
