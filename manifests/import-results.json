@@ -167,6 +167,34 @@
       }
     },
     {
+      "slug": "pokemon-crystal-reflection",
+      "version": "v1.33",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/pokemon-crystal-reflection/v1-33/01.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Crystal Reflection — diálogo novo mencionando Kurt",
+          "source_url": "https://muse.ai/files/1502987699566961/1482609933268623/tn81muupkml4j0tr6ubmwfv3/01.webp"
+        },
+        {
+          "path": "screenshots/pokemon-crystal-reflection/v1-33/02.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Crystal Reflection — recebendo o TM31 Mirror Move",
+          "source_url": "https://muse.ai/files/1502987699566961/1133132872681253/2s6l4q9rv3vftcnrhdk137nf/02.webp"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "10ffd3de46ac6d0704ffe45da32334eb34e6cebc9ba7b45c07d25ec26fe00ca1",
+      "asset_sha256": {
+        "screenshots/pokemon-crystal-reflection/v1-33/01.webp": "f1a1d1e4e77be4857d04abae99a7e8b40a44dcae0d4cfa5773460b0d1e657ed3",
+        "screenshots/pokemon-crystal-reflection/v1-33/02.webp": "ecb2f5c3e8ecb3293cdcdf4d3143fb6be53447b11a6bf897361b5c21bee15e02"
+      }
+    },
+    {
       "slug": "pokemon-emerald-rogue",
       "version": "v2.2.1",
       "post_id": "8277472599998417367",
