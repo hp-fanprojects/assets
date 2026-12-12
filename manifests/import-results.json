@@ -1321,6 +1321,122 @@
       }
     },
     {
+      "slug": "pokemon-timeless-diamond-spaceless-pearl",
+      "version": "v1.4.8",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/01.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Timeless Diamond & Spaceless Pearl — introdução em Twinleaf Town",
+          "source_url": "https://muse.ai/files/1502987699566961/1527832092565054/5oydvlpzc00fl4mkk0mktzpb/01.webp"
+        },
+        {
+          "path": "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/02.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Timeless Diamond & Spaceless Pearl — retorno a Sandgem Town",
+          "source_url": "https://muse.ai/files/1502987699566961/1003167292476943/45xk104829y5cylqp85fsdwm/02.webp"
+        },
+        {
+          "path": "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/03.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Timeless Diamond & Spaceless Pearl — encontro com Primo",
+          "source_url": "https://muse.ai/files/1502987699566961/1142782351875176/4f266xmz761ea2vd7ts4jpl9/03.webp"
+        },
+        {
+          "path": "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/04.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Timeless Diamond & Spaceless Pearl — fóssil na Oreburgh Mine",
+          "source_url": "https://muse.ai/files/1502987699566961/1192441329963852/2cqobp6k6ur2mdtvcbqtrc9e/04.webp"
+        },
+        {
+          "path": "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/05.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Timeless Diamond & Spaceless Pearl — TMs de uso infinito na mochila",
+          "source_url": "https://muse.ai/files/1502987699566961/1549716276983007/9snoz4o2nf0zaafg5xoqz7q0/05.webp"
+        },
+        {
+          "path": "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/06.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Timeless Diamond & Spaceless Pearl — Cyrus em Eterna City",
+          "source_url": "https://muse.ai/files/1502987699566961/3356698377846559/0yxe097sxdq3uznulnjnevym/06.webp"
+        },
+        {
+          "path": "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/07.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Timeless Diamond & Spaceless Pearl — encontro com Duskull",
+          "source_url": "https://muse.ai/files/1502987699566961/3132495027095686/ya6h3ti5mdfgkud8p857cat1/07.webp"
+        },
+        {
+          "path": "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/08.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Timeless Diamond & Spaceless Pearl — entrada da Pokédex do Gorebyss",
+          "source_url": "https://muse.ai/files/1502987699566961/2950017918713490/p8ccwun0el1tlj54srrm3qjy/08.webp"
+        },
+        {
+          "path": "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/09.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Timeless Diamond & Spaceless Pearl — Maylene na Rota 217",
+          "source_url": "https://muse.ai/files/1502987699566961/1720612049593504/sggwg4qf1qvdzei3qdj3fpah/09.webp"
+        },
+        {
+          "path": "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/10.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Timeless Diamond & Spaceless Pearl — distorção espaço-tempo na Rota 208",
+          "source_url": "https://muse.ai/files/1502987699566961/1632672131397885/24ydkmhsf83bp0zigw3jztml/10.webp"
+        },
+        {
+          "path": "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/11.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Timeless Diamond & Spaceless Pearl — batalha contra Marley",
+          "source_url": "https://muse.ai/files/1502987699566961/1681601420411918/x1rbfutn233p0viblosp23q3/11.webp"
+        },
+        {
+          "path": "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/12.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Timeless Diamond & Spaceless Pearl — encontro com Articuno",
+          "source_url": "https://muse.ai/files/1502987699566961/2373200223430627/xqg95aml8qmyfwgajdydxdnu/12.webp"
+        },
+        {
+          "path": "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/13.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Timeless Diamond & Spaceless Pearl — encontro com Arceus",
+          "source_url": "https://muse.ai/files/1502987699566961/1215779097645725/qzsxj7uuvewyhurgdevimss4/13.webp"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "7ae0f964fd20350577814670dffd84f0d3972a78698b85699a93a0ee324fc2fd",
+      "asset_sha256": {
+        "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/01.webp": "e42a2ad5f7209f723dd7e709730400b1679508854da6babde304e9c5172183e5",
+        "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/02.webp": "1ea05b9e18707c7f7574bbe6417b94d59f410531329d6e98496c648f339a79e0",
+        "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/03.webp": "a26d8e25cc509e8bd7ee142c9bb1909b3f8e3102a31cb7c5d41bc9393c92a619",
+        "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/04.webp": "eaa56538168346fd98eb24d15c1d5cdb09fee5d8a39160c8a8eb122f47580cb3",
+        "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/05.webp": "6cff812afbfcfdcb82fd923915e4d88e1be66e9699babe5520f2b7889838c90f",
+        "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/06.webp": "2f9db50e685c35dec8d6a6fb04c4c859649ab7e231149d4a2fe5d174e36ec198",
+        "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/07.webp": "5a1441e1479b086c1cf39027b2cbf76b1ca7b7bfdecfc31493f51df970c3e851",
+        "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/08.webp": "694e1c132f68f5fb50bdfafb7e6a12ea9c82fcf4611d59016a1676d1035d4314",
+        "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/09.webp": "3e06494adf3973220b0ea1445f97fb7489b78b81032dcf52d87fe4edced2a513",
+        "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/10.webp": "ebe4f4653dd95a34ebc3e84c6a2c961a52d98ed0a9f0bba6a6429f7b76c14178",
+        "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/11.webp": "e970a176ca856004cd6f888cb3c235e3467637180c75605c19de15d7aa0852a8",
+        "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/12.webp": "b5e26ce934a3dd4e25d73b4491734ff7641d991c618f42a90893d9b890f5a68b",
+        "screenshots/pokemon-timeless-diamond-spaceless-pearl/v1-4-8/13.webp": "0daee3b36de5b59d70850fc6e6ed871452d86f57714ef4eead47d5d5d34d14df"
+      }
+    },
+    {
       "slug": "pokemon-wishes-of-tomorrow",
       "version": "v1.2.4",
       "post_id": "4385186467198867564",
