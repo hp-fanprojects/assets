@@ -1,0 +1,22 @@
+{
+  "slug": "pokemon-crystal-reflection",
+  "version": "v1.33",
+  "platform": "GBC",
+  "screenshots": [
+    {
+      "url": "https://muse.ai/files/1502987699566961/1482609933268623/tn81muupkml4j0tr6ubmwfv3/01.webp",
+      "alt": "Pokémon Crystal Reflection — diálogo novo mencionando Kurt",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://pokehackzone.com/hacks/pokemon-crystal-reflection"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1133132872681253/2s6l4q9rv3vftcnrhdk137nf/02.webp",
+      "alt": "Pokémon Crystal Reflection — recebendo o TM31 Mirror Move",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://pokehackzone.com/hacks/pokemon-crystal-reflection"
+    }
+  ],
+  "patches": []
+}
