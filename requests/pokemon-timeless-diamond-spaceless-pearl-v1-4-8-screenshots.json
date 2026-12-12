@@ -1,0 +1,99 @@
+{
+  "slug": "pokemon-timeless-diamond-spaceless-pearl",
+  "version": "v1.4.8",
+  "platform": "NDS",
+  "screenshots": [
+    {
+      "url": "https://muse.ai/files/1502987699566961/1527832092565054/5oydvlpzc00fl4mkk0mktzpb/01.webp",
+      "alt": "Pokémon Timeless Diamond & Spaceless Pearl — introdução em Twinleaf Town",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://aurumsmods.com/tdsp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1003167292476943/45xk104829y5cylqp85fsdwm/02.webp",
+      "alt": "Pokémon Timeless Diamond & Spaceless Pearl — retorno a Sandgem Town",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://aurumsmods.com/tdsp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1142782351875176/4f266xmz761ea2vd7ts4jpl9/03.webp",
+      "alt": "Pokémon Timeless Diamond & Spaceless Pearl — encontro com Primo",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://aurumsmods.com/tdsp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1192441329963852/2cqobp6k6ur2mdtvcbqtrc9e/04.webp",
+      "alt": "Pokémon Timeless Diamond & Spaceless Pearl — fóssil na Oreburgh Mine",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://aurumsmods.com/tdsp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1549716276983007/9snoz4o2nf0zaafg5xoqz7q0/05.webp",
+      "alt": "Pokémon Timeless Diamond & Spaceless Pearl — TMs de uso infinito na mochila",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://aurumsmods.com/tdsp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/3356698377846559/0yxe097sxdq3uznulnjnevym/06.webp",
+      "alt": "Pokémon Timeless Diamond & Spaceless Pearl — Cyrus em Eterna City",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://aurumsmods.com/tdsp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/3132495027095686/ya6h3ti5mdfgkud8p857cat1/07.webp",
+      "alt": "Pokémon Timeless Diamond & Spaceless Pearl — encontro com Duskull",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://aurumsmods.com/tdsp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2950017918713490/p8ccwun0el1tlj54srrm3qjy/08.webp",
+      "alt": "Pokémon Timeless Diamond & Spaceless Pearl — entrada da Pokédex do Gorebyss",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://aurumsmods.com/tdsp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1720612049593504/sggwg4qf1qvdzei3qdj3fpah/09.webp",
+      "alt": "Pokémon Timeless Diamond & Spaceless Pearl — Maylene na Rota 217",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://aurumsmods.com/tdsp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1632672131397885/24ydkmhsf83bp0zigw3jztml/10.webp",
+      "alt": "Pokémon Timeless Diamond & Spaceless Pearl — distorção espaço-tempo na Rota 208",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://aurumsmods.com/tdsp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1681601420411918/x1rbfutn233p0viblosp23q3/11.webp",
+      "alt": "Pokémon Timeless Diamond & Spaceless Pearl — batalha contra Marley",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://aurumsmods.com/tdsp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2373200223430627/xqg95aml8qmyfwgajdydxdnu/12.webp",
+      "alt": "Pokémon Timeless Diamond & Spaceless Pearl — encontro com Articuno",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://aurumsmods.com/tdsp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1215779097645725/qzsxj7uuvewyhurgdevimss4/13.webp",
+      "alt": "Pokémon Timeless Diamond & Spaceless Pearl — encontro com Arceus",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://aurumsmods.com/tdsp/"
+    }
+  ],
+  "patches": []
+}
