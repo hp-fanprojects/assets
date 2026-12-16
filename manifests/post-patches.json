@@ -703,6 +703,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/0c9189fd53ffc39866362531a2e2a7b6288ba28d/patches/pokemon-sigma-emerald/v1-914/Sigma%20Emerald%20v1.914.ups"
         }
       ]
+    },
+    "pokemon-radical-red": {
+      "editions": [
+        {
+          "edition_id": "main",
+          "version": "v4.1",
+          "platform": "GBA",
+          "format": "ups",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "cc9279e126540f8f43088d4678bf72479da44e9e8c8c466372d5a1a0e0a5a223",
+          "source_url": "https://patch.radicalred.net/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA) Rev. 0",
+          "language": "en",
+          "edition": "v4.1",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/3d7ec31178065063df4e708262a99d88f28011d4/patches/pokemon-radical-red/v4-1/4.1.ups"
+        }
+      ]
     }
   }
 }
