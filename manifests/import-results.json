@@ -1126,12 +1126,28 @@
           "source_url": "https://muse.ai/files/1502987699566961/1686542659755899/83c7efj6okd92f1mdx96idv7/16.webp"
         }
       ],
-      "patches": [],
-      "pending": [
-        "main: Trusted base SHA-256 required"
+      "patches": [
+        {
+          "path": "patches/pokemon-radical-red/v4-1/4.1.ups",
+          "edition_id": "main",
+          "version": "v4.1",
+          "platform": "GBA",
+          "format": "ups",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "cc9279e126540f8f43088d4678bf72479da44e9e8c8c466372d5a1a0e0a5a223",
+          "source_url": "https://patch.radicalred.net/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA) Rev. 0",
+          "language": "en",
+          "edition": "v4.1"
+        }
       ],
-      "request_sha256": "ed088a58f445a3b0f404d62a8df2b94efa7a9ff08e62a599f88d838e70110eb8",
+      "pending": [],
+      "request_sha256": "f7db25a07b3786ea7d967084d7cf8b3c87be95683a9299042047880779edf45c",
       "asset_sha256": {
+        "patches/pokemon-radical-red/v4-1/4.1.ups": "cc9279e126540f8f43088d4678bf72479da44e9e8c8c466372d5a1a0e0a5a223",
         "screenshots/pokemon-radical-red/v4-1/01.webp": "7cc928a61b1b373f013a585f413643d02fd059ccbfa334dbaf6b808d255f23fd",
         "screenshots/pokemon-radical-red/v4-1/02.webp": "394946fc60828c0e0ac2247a59963d58acbe0c3faec7a3905c4f19f06ef56a6c",
         "screenshots/pokemon-radical-red/v4-1/03.webp": "64d65aff5a64a568176ea18cf8f6f846af55dc05ec8cb838b0e63d1ca0163267",
