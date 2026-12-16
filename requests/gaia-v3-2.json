@@ -1,0 +1,25 @@
+{
+  "slug": "gaia",
+  "version": "v3.2",
+  "platform": "GBA",
+  "screenshots": [],
+  "patches": [
+    {
+      "edition_id": "padrao",
+      "format": "ups",
+      "filename": "pokemon_gaia_v3.2.ups",
+      "url": "https://muse.ai/files/1502987699566961/1509032421154545/wft899vwf5m2gi7h4qj2f9vt/pokemon_gaia_v3.2.ups",
+      "expected_sha256": "237bf324b3897512c4c1726b37fd4c6db7c6698726a1dd5ea38eff5fb60290f9",
+      "expected_bytes": 25656435,
+      "base_crc32": "dd88761c",
+      "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+      "base_name": "Pokémon FireRed (USA) Rev. 0",
+      "language": "en",
+      "edition_name": "Padrão",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118",
+      "current": true
+    }
+  ]
+}
