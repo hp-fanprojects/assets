@@ -761,6 +761,22 @@
           "language": "en",
           "edition": "Custom UI",
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/17659d032bcf09fb74cc29a9aeafbc31e155e4f9/patches/inclement-emerald/v1-13/Inclement-Emerald-Custom-UI.bps"
+        },
+        {
+          "edition_id": "padrao",
+          "version": "v1.13",
+          "platform": "GBA",
+          "format": "xdelta",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "37aef691cb448bbe1fff777e19c5dd3c35a63e8ffd0ebd89f97e0a0daa0853e7",
+          "source_url": "https://github.com/BuffelSaft/pokeemerald/releases/tag/v1.13",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Padrão",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/2349f4b487d8d49aad177fa215ac929e0cf88e7b/patches/inclement-emerald/v1-13/Inclement_Emerald.xdelta"
         }
       ]
     }
