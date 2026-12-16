@@ -1,0 +1,25 @@
+{
+  "slug": "glazed",
+  "version": "v9.1",
+  "platform": "GBA",
+  "screenshots": [],
+  "patches": [
+    {
+      "edition_id": "padrao",
+      "format": "bps",
+      "filename": "GLAZED-v9.1.bps",
+      "url": "https://muse.ai/files/1502987699566961/1245582188325819/mg2cu4omsp027eestzta981r/GLAZED-v9.1.bps",
+      "expected_sha256": "20ab131283d143b45b2dfa17b29425bbbdfbdf0ffb4877783e327ef81214e6b8",
+      "expected_bytes": 4633083,
+      "base_crc32": "1f1c08fb",
+      "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+      "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+      "language": "en",
+      "edition_name": "Inglês",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html",
+      "current": true
+    }
+  ]
+}
