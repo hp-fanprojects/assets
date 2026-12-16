@@ -1281,8 +1281,10 @@
         }
       ],
       "patches": [],
-      "pending": [],
-      "request_sha256": "6f0a7ad3e560d38e1250d369b98c5b0e5eeb417176f212ac075ce780adf96021",
+      "pending": [
+        "sigma-emerald: Trusted base CRC32 required"
+      ],
+      "request_sha256": "259787546d727341b055f7f34edcebc0cb6daaf623e56ff65ea412eb3c5a39ef",
       "asset_sha256": {
         "screenshots/pokemon-sigma-emerald/v1-914/01.webp": "546e731e51011cd12ae7933e0afe8860a64a313739a399b75bd85f063835eb5e",
         "screenshots/pokemon-sigma-emerald/v1-914/02.webp": "4ebefcc2f75851bc4ac2c2094a40d8113dc216e9334127d8b046029af570486f",
