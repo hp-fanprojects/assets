@@ -1,0 +1,25 @@
+{
+ "slug": "unbound",
+ "version": "v2.1.1.1",
+ "platform": "GBA",
+ "screenshots": [],
+ "patches": [
+  {
+   "edition_id": "main",
+   "format": "ups",
+   "filename": "Unbound-2-1-1-1.ups",
+   "url": "https://raw.githubusercontent.com/hp-fanprojects/assets/main/patches/pokemon-unbound/v2-1-1-1/Unbound-2-1-1-1.ups",
+   "expected_sha256": "9b321914cf4acc22f6ef842cfab837a42d5ca031b76b88cb6a9d05818c8c04fa",
+   "expected_bytes": 26489729,
+   "base_crc32": "dd88761c",
+   "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+   "base_name": "Pokémon FireRed (USA) Rev. 0",
+   "language": "en",
+   "edition_name": "v2.1.1.1",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://www.pokecommunity.com/showthread.php?t=382178",
+   "current": true
+  }
+ ]
+}
