@@ -1191,6 +1191,114 @@
       "asset_sha256": {}
     },
     {
+      "slug": "pokemon-sigma-emerald",
+      "version": "v1.914",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/pokemon-sigma-emerald/v1-914/01.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Sigma Emerald — status do Blaziken",
+          "source_url": "https://muse.ai/files/1502987699566961/4661091334148153/swx32zacys06mzxrr24rn7ml/01.webp"
+        },
+        {
+          "path": "screenshots/pokemon-sigma-emerald/v1-914/02.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Sigma Emerald — batalha contra Lapras",
+          "source_url": "https://muse.ai/files/1502987699566961/1840239023886201/2yi1dztlqf1e2hekg18i5aqp/02.webp"
+        },
+        {
+          "path": "screenshots/pokemon-sigma-emerald/v1-914/03.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Sigma Emerald — desafio da Parasol Lady Clarissa",
+          "source_url": "https://muse.ai/files/1502987699566961/1799711947786125/t9511bf2ywq3zrc2xykl0e0a/03.webp"
+        },
+        {
+          "path": "screenshots/pokemon-sigma-emerald/v1-914/04.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Sigma Emerald — Elite Four Phoebe enviando Dusclops",
+          "source_url": "https://muse.ai/files/1502987699566961/1496565285901908/xbh46f8ygo3cqhmi4a7dtqdf/04.webp"
+        },
+        {
+          "path": "screenshots/pokemon-sigma-emerald/v1-914/05.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Sigma Emerald — encontro com o Campeão",
+          "source_url": "https://muse.ai/files/1502987699566961/1825620762035626/o5osg7v4wj0fpb4mz8dbdoo8/05.webp"
+        },
+        {
+          "path": "screenshots/pokemon-sigma-emerald/v1-914/06.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Sigma Emerald — Castform se transformando",
+          "source_url": "https://muse.ai/files/1502987699566961/1897659531432234/0x9h8ut21optiufcnvm0i8nc/06.webp"
+        },
+        {
+          "path": "screenshots/pokemon-sigma-emerald/v1-914/07.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Sigma Emerald — explorando a floresta",
+          "source_url": "https://muse.ai/files/1502987699566961/2374777803278356/4hy1n4v85i0ceq7ydis2s67e/07.webp"
+        },
+        {
+          "path": "screenshots/pokemon-sigma-emerald/v1-914/08.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Sigma Emerald — Hyper Trainer em Fallarbor",
+          "source_url": "https://muse.ai/files/1502987699566961/1178320908067017/e8nfn2htizx8xq6n8zm35rrx/08.webp"
+        },
+        {
+          "path": "screenshots/pokemon-sigma-emerald/v1-914/09.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Sigma Emerald — Leaf Storm em batalha",
+          "source_url": "https://muse.ai/files/1502987699566961/1866015514306559/wyw6tu6y10z9g2rid1yntdwq/09.webp"
+        },
+        {
+          "path": "screenshots/pokemon-sigma-emerald/v1-914/10.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Sigma Emerald — Kecleon virando tipo Dark",
+          "source_url": "https://muse.ai/files/1502987699566961/1503435138395671/q55btovbzwnuuxxs3rohmhg2/10.webp"
+        },
+        {
+          "path": "screenshots/pokemon-sigma-emerald/v1-914/11.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Sigma Emerald — golpes do Deoxys",
+          "source_url": "https://muse.ai/files/1502987699566961/2630370687464153/1fn18xd8lqxysqwf8bujbaj3/11.webp"
+        },
+        {
+          "path": "screenshots/pokemon-sigma-emerald/v1-914/12.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Sigma Emerald — Togepi nascendo do ovo",
+          "source_url": "https://muse.ai/files/1502987699566961/2417606709003034/gmz66ljf7k7jeoi3q6z08xv2/12.webp"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "6f0a7ad3e560d38e1250d369b98c5b0e5eeb417176f212ac075ce780adf96021",
+      "asset_sha256": {
+        "screenshots/pokemon-sigma-emerald/v1-914/01.webp": "546e731e51011cd12ae7933e0afe8860a64a313739a399b75bd85f063835eb5e",
+        "screenshots/pokemon-sigma-emerald/v1-914/02.webp": "4ebefcc2f75851bc4ac2c2094a40d8113dc216e9334127d8b046029af570486f",
+        "screenshots/pokemon-sigma-emerald/v1-914/03.webp": "a45350b758e0b8153d40ec7cfdfdc3df25ddf1183b6c0f203c23c57d177440a9",
+        "screenshots/pokemon-sigma-emerald/v1-914/04.webp": "41fcb5abee5b7c52241c0930bfef998b861b3ccaae816cc0d5e6f2940bd9c45a",
+        "screenshots/pokemon-sigma-emerald/v1-914/05.webp": "97813b9173aad87a1f7a227b17285ce4823743dbfe5b9974212b5549b9342cd5",
+        "screenshots/pokemon-sigma-emerald/v1-914/06.webp": "d7be20df63d77e3c2b6fb25611c89d173b90d9bf33777e1ceea46165a65c7c2c",
+        "screenshots/pokemon-sigma-emerald/v1-914/07.webp": "25c821ade6ce4551300446430c622cef6136da1403affb7f039cea9d3a0cfa2f",
+        "screenshots/pokemon-sigma-emerald/v1-914/08.webp": "c25bf510d134656c3d2706ebf6c64d2e138bf2f8476a98d452c6bdbb9f812f9b",
+        "screenshots/pokemon-sigma-emerald/v1-914/09.webp": "f7fdd8e77d116d341ac8ee4be6e6d43518138005b0b451e80a85e7f7be96f7f7",
+        "screenshots/pokemon-sigma-emerald/v1-914/10.webp": "dcd59285a88e28b2193b35494ab72f3b51a61c8c01d8c3ee3187630ebe1195af",
+        "screenshots/pokemon-sigma-emerald/v1-914/11.webp": "3b1225d457ad89980229ed1b55111e2394be851abd10fa6b34b729c8e6203182",
+        "screenshots/pokemon-sigma-emerald/v1-914/12.webp": "351573e5600b3e028849bab7263743eb8a36e0e12cb0674d3d39b6af7c1a5840"
+      }
+    },
+    {
       "slug": "pokemon-soulgold",
       "version": "v1.2.1",
       "post_id": "8906248114319769725",
