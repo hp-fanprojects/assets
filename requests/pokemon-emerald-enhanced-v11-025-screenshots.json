@@ -1,0 +1,85 @@
+{
+  "slug": "pokemon-emerald-enhanced",
+  "version": "v11.025",
+  "platform": "GBA",
+  "screenshots": [
+    {
+      "url": "https://muse.ai/files/1502987699566961/1914832979654421/o0tlqc2bky4quifks9tw8z6n/01.webp",
+      "alt": "Pokémon Emerald Enhanced — escolha do inicial",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/pokemon-emerald-enhanced"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1733505071624393/tesymetf1n8nq3i50yzg99c4/02.webp",
+      "alt": "Pokémon Emerald Enhanced — encontro com Brendan",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/pokemon-emerald-enhanced"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1954096232241421/c6j7bbq90fcpzi5k0n4exth1/03.webp",
+      "alt": "Pokémon Emerald Enhanced — batalha contra Suicune com Latias",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/pokemon-emerald-enhanced"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2061495612274601/p3rmynmpv6doik5sltzhgxfl/04.webp",
+      "alt": "Pokémon Emerald Enhanced — encontro selvagem com Charmander",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/pokemon-emerald-enhanced"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/3520354508144844/rjrkwol20wisjkqnjos4v2hx/05.webp",
+      "alt": "Pokémon Emerald Enhanced — explorando uma caverna",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/pokemon-emerald-enhanced"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1786629012908809/dw8rf75e756lrpgjjv68oru4/06.webp",
+      "alt": "Pokémon Emerald Enhanced — encontro selvagem pelo DexNav",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/pokemon-emerald-enhanced"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1754772036236883/n4ad89qir0nh7dkm89ztfkaw/07.webp",
+      "alt": "Pokémon Emerald Enhanced — diário de missões das facções",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/pokemon-emerald-enhanced"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2281101875769943/ozdfk6sbbx1akkr9b72ytags/08.webp",
+      "alt": "Pokémon Emerald Enhanced — conquista Pokémon Master",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/pokemon-emerald-enhanced"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1156307574053361/dbkbl3nwksfwng3ffg33ezod/09.webp",
+      "alt": "Pokémon Emerald Enhanced — menu de viagem Waystone",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/pokemon-emerald-enhanced"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1427401979472372/r89c7ijn9pmpwjh8kyphmstl/10.webp",
+      "alt": "Pokémon Emerald Enhanced — mochila com minérios das profissões",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/pokemon-emerald-enhanced"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2014647823253982/ohwr7tvb1rkep1qurs0qyhih/11.webp",
+      "alt": "Pokémon Emerald Enhanced — seguidor acompanhando o personagem",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/pokemon-emerald-enhanced"
+    }
+  ],
+  "patches": []
+}
