@@ -140,6 +140,22 @@
       "screenshots": [],
       "patches": [
         {
+          "path": "patches/inclement-emerald/v1-13/Inclement_Emerald.xdelta",
+          "edition_id": "padrao",
+          "version": "v1.13",
+          "platform": "GBA",
+          "format": "xdelta",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "37aef691cb448bbe1fff777e19c5dd3c35a63e8ffd0ebd89f97e0a0daa0853e7",
+          "source_url": "https://github.com/BuffelSaft/pokeemerald/releases/tag/v1.13",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Padrão"
+        },
+        {
           "path": "patches/inclement-emerald/v1-13/Inclement-Emerald-Custom-UI.bps",
           "edition_id": "custom-ui",
           "version": "v1.13",
@@ -156,11 +172,10 @@
           "edition": "Custom UI"
         }
       ],
-      "pending": [
-        "padrao: Trusted XDelta base size required"
-      ],
-      "request_sha256": "e5e909ec7efdb6255ea8148e0dba0e9a7f539823fac8ecb60a9582e3cdfbf352",
+      "pending": [],
+      "request_sha256": "fc533a052612305b2204bc4f62272f4eee2730188ad34c4213e68d2914105368",
       "asset_sha256": {
+        "patches/inclement-emerald/v1-13/Inclement_Emerald.xdelta": "37aef691cb448bbe1fff777e19c5dd3c35a63e8ffd0ebd89f97e0a0daa0853e7",
         "patches/inclement-emerald/v1-13/Inclement-Emerald-Custom-UI.bps": "26621337fdee0fdd691a1f4f7845bb761eb5394479b167cd34070518537a6761"
       }
     },
