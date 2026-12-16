@@ -116,5 +116,22 @@
       "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-radical-red-version-4-1-released-gen-9-dlc-pokemon-character-customization-now-available.437688/"
     }
   ],
-  "patches": []
+  "patches": [
+    {
+      "edition_id": "main",
+      "format": "ups",
+      "filename": "4.1.ups",
+      "url": "https://muse.ai/files/1502987699566961/1848000049596328/vdebyamtwlaxs5q7xvbmr8v5/4.1.ups",
+      "expected_sha256": "cc9279e126540f8f43088d4678bf72479da44e9e8c8c466372d5a1a0e0a5a223",
+      "expected_bytes": 18629021,
+      "base_crc32": "dd88761c",
+      "base_name": "Pokémon FireRed (USA) Rev. 0",
+      "language": "en",
+      "edition_name": "v4.1",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://patch.radicalred.net/",
+      "current": true
+    }
+  ]
 }
