@@ -163,7 +163,120 @@
       "slug": "glazed",
       "version": "v9.1",
       "post_id": "staging",
-      "screenshots": [],
+      "screenshots": [
+        {
+          "path": "screenshots/glazed/v9-1/01.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - mapa da região de Tunod",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,2,1&output=png"
+        },
+        {
+          "path": "screenshots/glazed/v9-1/02.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - rota sobre as águas",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,251,1&output=png"
+        },
+        {
+          "path": "screenshots/glazed/v9-1/03.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - inventor falando das ruínas do pântano",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,500,1&output=png"
+        },
+        {
+          "path": "screenshots/glazed/v9-1/04.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - batalha contra treinador",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,2,169&output=png"
+        },
+        {
+          "path": "screenshots/glazed/v9-1/05.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - escolha do Pokémon inicial",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,500,169&output=png"
+        },
+        {
+          "path": "screenshots/glazed/v9-1/06.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - relógio do sistema de tempo",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,500,337&output=png"
+        },
+        {
+          "path": "screenshots/glazed/v9-1/07.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - teletransporte entre cidades",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,2,505&output=png"
+        },
+        {
+          "path": "screenshots/glazed/v9-1/08.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - estação de trem",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,251,505&output=png"
+        },
+        {
+          "path": "screenshots/glazed/v9-1/09.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - batalha contra Palkia",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,2,673&output=png"
+        },
+        {
+          "path": "screenshots/glazed/v9-1/10.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - entrada de templo antigo",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,251,673&output=png"
+        },
+        {
+          "path": "screenshots/glazed/v9-1/11.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - lago em Tunod",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,500,673&output=png"
+        },
+        {
+          "path": "screenshots/glazed/v9-1/12.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - batalha contra Dragonite",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,2,841&output=png"
+        },
+        {
+          "path": "screenshots/glazed/v9-1/13.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - cidade nevada",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,251,841&output=png"
+        },
+        {
+          "path": "screenshots/glazed/v9-1/14.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - golpes de Keldeo",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,500,841&output=png"
+        },
+        {
+          "path": "screenshots/glazed/v9-1/15.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - caminho na floresta",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,2,1009&output=png"
+        },
+        {
+          "path": "screenshots/glazed/v9-1/16.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Glazed - Pikachu selvagem apareceu",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,500,1009&output=png"
+        }
+      ],
       "patches": [
         {
           "path": "patches/glazed/v9-1/GLAZED-v9.1.bps",
@@ -183,9 +296,25 @@
         }
       ],
       "pending": [],
-      "request_sha256": "acf83c4c8bc473a07c2c853b37191614ed8a4bf7837a917429480421a2d1af9f",
+      "request_sha256": "341f1e022ea7a6b4864e61a7701af0c123ed7b0e171946d256fe77fccbb34d6e",
       "asset_sha256": {
-        "patches/glazed/v9-1/GLAZED-v9.1.bps": "20ab131283d143b45b2dfa17b29425bbbdfbdf0ffb4877783e327ef81214e6b8"
+        "patches/glazed/v9-1/GLAZED-v9.1.bps": "20ab131283d143b45b2dfa17b29425bbbdfbdf0ffb4877783e327ef81214e6b8",
+        "screenshots/glazed/v9-1/01.webp": "300e00abfbb62a86c44a66329b3c8d68002b0a4c84725b3e391d6f27f64341db",
+        "screenshots/glazed/v9-1/02.webp": "be5cad355c67fe4e9a51f338e6e5e58717402bb223d907b80f686f0b3f8fcbac",
+        "screenshots/glazed/v9-1/03.webp": "9c90e639e71d730d9461a1072f10ac34e95081ee67e2856f08d3924665e26272",
+        "screenshots/glazed/v9-1/04.webp": "6ca94e2782ae6fc831c040aea012c07b94bebb49af5f62ecf7292eb3717900be",
+        "screenshots/glazed/v9-1/05.webp": "68516202d6a502655a6c0ddc6ebbacb26d210ec706d684edd567908f2da91a4b",
+        "screenshots/glazed/v9-1/06.webp": "04ec1d4635ed52ca8033f530cbc2887c6598b2799805c6fcad3f9ed0dd1e0c0d",
+        "screenshots/glazed/v9-1/07.webp": "317adbff68d4e65ddcd446988fdfadf518306a1d2d198c9ead39984f23800b50",
+        "screenshots/glazed/v9-1/08.webp": "7e39cf3f37ce090c5a1370565d4cec730e6583b221cce44657ddaf9187bb3495",
+        "screenshots/glazed/v9-1/09.webp": "63435d32386d1805318f923156e28dfbfd460c6106c475b32ed461013353d86d",
+        "screenshots/glazed/v9-1/10.webp": "f6fa25fc6d70f24d9d54ba56fd6a24ef19700bc3432e689e429f79e5e783aca4",
+        "screenshots/glazed/v9-1/11.webp": "40ce0537d58c1666899036761355c0d1e90ea7d5429b2a139863b63d6969600e",
+        "screenshots/glazed/v9-1/12.webp": "5b71000199f867a290dee93ef1170de9c7cc9f5c61ed5d40965a8148df58b856",
+        "screenshots/glazed/v9-1/13.webp": "d3c158df1e860cbd23199bcd9295eb783dfa41d0631e1053cce17949dc146e27",
+        "screenshots/glazed/v9-1/14.webp": "000e600bb3749ba15dc3d600c66320165ae87f9e2fa107b02df2fe8dd1db10cd",
+        "screenshots/glazed/v9-1/15.webp": "bda12f8b46248419260d633ecdb5315decdebd42d1a87a29c202d478cd5edbc6",
+        "screenshots/glazed/v9-1/16.webp": "9ba28958b7c91bdb517124ea0321b19c3256e8e16ba0d99923844fdf8070770e"
       }
     },
     {
