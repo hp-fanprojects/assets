@@ -1,0 +1,92 @@
+{
+  "slug": "pokemon-sigma-emerald",
+  "version": "v1.914",
+  "platform": "GBA",
+  "screenshots": [
+    {
+      "url": "https://muse.ai/files/1502987699566961/4661091334148153/swx32zacys06mzxrr24rn7ml/01.webp",
+      "alt": "Pokémon Sigma Emerald — status do Blaziken",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/showthread.php?t=356042"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1840239023886201/2yi1dztlqf1e2hekg18i5aqp/02.webp",
+      "alt": "Pokémon Sigma Emerald — batalha contra Lapras",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/showthread.php?t=356042"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1799711947786125/t9511bf2ywq3zrc2xykl0e0a/03.webp",
+      "alt": "Pokémon Sigma Emerald — desafio da Parasol Lady Clarissa",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/showthread.php?t=356042"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1496565285901908/xbh46f8ygo3cqhmi4a7dtqdf/04.webp",
+      "alt": "Pokémon Sigma Emerald — Elite Four Phoebe enviando Dusclops",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/showthread.php?t=356042"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1825620762035626/o5osg7v4wj0fpb4mz8dbdoo8/05.webp",
+      "alt": "Pokémon Sigma Emerald — encontro com o Campeão",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/showthread.php?t=356042"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1897659531432234/0x9h8ut21optiufcnvm0i8nc/06.webp",
+      "alt": "Pokémon Sigma Emerald — Castform se transformando",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/showthread.php?t=356042"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2374777803278356/4hy1n4v85i0ceq7ydis2s67e/07.webp",
+      "alt": "Pokémon Sigma Emerald — explorando a floresta",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/showthread.php?t=356042"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1178320908067017/e8nfn2htizx8xq6n8zm35rrx/08.webp",
+      "alt": "Pokémon Sigma Emerald — Hyper Trainer em Fallarbor",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/showthread.php?t=356042"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1866015514306559/wyw6tu6y10z9g2rid1yntdwq/09.webp",
+      "alt": "Pokémon Sigma Emerald — Leaf Storm em batalha",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/showthread.php?t=356042"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1503435138395671/q55btovbzwnuuxxs3rohmhg2/10.webp",
+      "alt": "Pokémon Sigma Emerald — Kecleon virando tipo Dark",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/showthread.php?t=356042"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2630370687464153/1fn18xd8lqxysqwf8bujbaj3/11.webp",
+      "alt": "Pokémon Sigma Emerald — golpes do Deoxys",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/showthread.php?t=356042"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2417606709003034/gmz66ljf7k7jeoi3q6z08xv2/12.webp",
+      "alt": "Pokémon Sigma Emerald — Togepi nascendo do ovo",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/showthread.php?t=356042"
+    }
+  ],
+  "patches": []
+}
