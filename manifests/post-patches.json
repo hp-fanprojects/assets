@@ -743,6 +743,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/639b589738b92282f5811c5656292c08028fa33e/patches/unbound/v2-1-1-1/Unbound-2-1-1-1.ups"
         }
       ]
+    },
+    "inclement-emerald": {
+      "editions": [
+        {
+          "edition_id": "custom-ui",
+          "version": "v1.13",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "26621337fdee0fdd691a1f4f7845bb761eb5394479b167cd34070518537a6761",
+          "source_url": "https://www.pokecommunity.com/threads/pok%C3%A9mon-inclement-emerald-a-decomp-difficulty-hack-version-1-13.457039/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Custom UI",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/17659d032bcf09fb74cc29a9aeafbc31e155e4f9/patches/inclement-emerald/v1-13/Inclement-Emerald-Custom-UI.bps"
+        }
+      ]
     }
   }
 }
