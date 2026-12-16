@@ -1849,6 +1849,146 @@
       }
     },
     {
+      "slug": "pokemon-unbound",
+      "version": "v2.1.1.1",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/01.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — cartão de treinador",
+          "source_url": "https://muse.ai/files/1502987699566961/1477252453931557/2ebud74u779pv7edba0srgha/01.webp"
+        },
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/02.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — interior com estátuas",
+          "source_url": "https://muse.ai/files/1502987699566961/1887958802209173/86iaoym7yu0qu9z8fxb4b3dj/02.webp"
+        },
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/03.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — Log se apresenta",
+          "source_url": "https://muse.ai/files/1502987699566961/2368648117011886/dtip5ccmhpr0kovsxwle5laz/03.webp"
+        },
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/04.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — cidade nevada de Borrius",
+          "source_url": "https://muse.ai/files/1502987699566961/1830611511527644/mr482mluv7e9050ak8ettc8d/04.webp"
+        },
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/05.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — estátua de Articuno na neve",
+          "source_url": "https://muse.ai/files/1502987699566961/3684259498403978/vzo9k9apxe2nbltwks5xlisi/05.webp"
+        },
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/06.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — Jax chega a Borrius",
+          "source_url": "https://muse.ai/files/1502987699566961/1178719915017614/a91zfgmm8wylwpc4xwnpwoj9/06.webp"
+        },
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/07.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — escadaria na floresta",
+          "source_url": "https://muse.ai/files/1502987699566961/1757758315765811/7q8hkal34w208oyy2pc0pkyc/07.webp"
+        },
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/08.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — cidade de Borrius",
+          "source_url": "https://muse.ai/files/1502987699566961/1473339154917107/0ejvcr9kwfqeqtklkg5l1rlv/08.webp"
+        },
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/09.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — explorando área aquática",
+          "source_url": "https://muse.ai/files/1502987699566961/2044636792847205/g9ucutug3oforp6juny2muzo/09.webp"
+        },
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/10.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — fragmento verde encontrado",
+          "source_url": "https://muse.ai/files/1502987699566961/1813282389889576/476npi6sfk21ztejps1wxfcr/10.webp"
+        },
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/11.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — mineração em caverna",
+          "source_url": "https://muse.ai/files/1502987699566961/1145107778505668/qo9s39tu7rlabwqzfoerd0w8/11.webp"
+        },
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/12.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — explorando a neve",
+          "source_url": "https://muse.ai/files/1502987699566961/1041889014915764/qg5uocf3wq2rhsbirbstmvfc/12.webp"
+        },
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/13.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — Zebstrika come uma Bluk Berry",
+          "source_url": "https://muse.ai/files/1502987699566961/29864523846505328/huuywrk4w4zc4bz1biohctcn/13.webp"
+        },
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/14.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — caverna escura",
+          "source_url": "https://muse.ai/files/1502987699566961/1741008400967693/0e8xy7lv1wmonw9t22cqvbiu/14.webp"
+        },
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/15.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — beira do rio",
+          "source_url": "https://muse.ai/files/1502987699566961/1824742168605309/5cjkmag5sd5wikayppfhvlpm/15.webp"
+        },
+        {
+          "path": "screenshots/pokemon-unbound/v2-1-1-1/16.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Unbound — minigame de voo",
+          "source_url": "https://muse.ai/files/1502987699566961/1499068835683166/9q4edxvfrsq9jx3gtwjisitp/16.webp"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "b3f52b848bf9beac966c7ebc2640a72aa5bde1e17854a9c23336173eb241a48c",
+      "asset_sha256": {
+        "screenshots/pokemon-unbound/v2-1-1-1/01.webp": "e2bf5cb51516a099c8a5c4f37f7d726c8da8c71495b9d1bd9af50c8fd68df826",
+        "screenshots/pokemon-unbound/v2-1-1-1/02.webp": "8f46e4e88f47f1bfeb53e90a411c5a7bca0003fd905c3ba51d297527623f28b6",
+        "screenshots/pokemon-unbound/v2-1-1-1/03.webp": "7fa538251bfe097e2a4f55bd2629431103604848d4bc12cb11ff2f0342e7678c",
+        "screenshots/pokemon-unbound/v2-1-1-1/04.webp": "e9539226aeccc43b612b0cbbc17e64b89c6fada97447f004cfff9a8aa3801d7d",
+        "screenshots/pokemon-unbound/v2-1-1-1/05.webp": "9b01de674d580e1bc5da3be02de9074d6eaee302f0fe4776af08f4c022ecb5d5",
+        "screenshots/pokemon-unbound/v2-1-1-1/06.webp": "63da5be03992113630aee4f1350f4ad04009a3c0ce742036a0a9fa607b48a4c6",
+        "screenshots/pokemon-unbound/v2-1-1-1/07.webp": "ee0bce6ba864d1685d43fa92439ab82f577d8cd1f2a89d9b78268e857e01afee",
+        "screenshots/pokemon-unbound/v2-1-1-1/08.webp": "18a0ce6a0cf34d3a10f5c3b3091bde641071d2200f34d4d12014d8f3064613d9",
+        "screenshots/pokemon-unbound/v2-1-1-1/09.webp": "84c3e15bb3935ff3f74130cdf7d4881283a17d5343e8b32db8d76498515e642f",
+        "screenshots/pokemon-unbound/v2-1-1-1/10.webp": "76d614f8f055ea420911f0aa1b30c38773161d338f94de184f412c79a518ce73",
+        "screenshots/pokemon-unbound/v2-1-1-1/11.webp": "c7e9c65dd8a20aafa1a28c96677acc393aff5bafc411bfa68a5c2bc2f57a7f0a",
+        "screenshots/pokemon-unbound/v2-1-1-1/12.webp": "d9844c7bea2a9b56417d2995bbf19ae0f16f16c1c15c38e5cd447be7a73d0ece",
+        "screenshots/pokemon-unbound/v2-1-1-1/13.webp": "88215235ff02711904f4640f32c25cbbdd1b5865ef713390e1619f52f651ab51",
+        "screenshots/pokemon-unbound/v2-1-1-1/14.webp": "b61a845dd22a058a2353a073d26f7071d92e8b0605fd820b103fdf4536acc0c4",
+        "screenshots/pokemon-unbound/v2-1-1-1/15.webp": "4e7c6efec7514cdc696488f060fdff164fc58d6f62b260e0d097af3a6a403e72",
+        "screenshots/pokemon-unbound/v2-1-1-1/16.webp": "9031131fbfed6ba6cd6cc3eb5047d966cc340fcf7be30ecf96e170c49ed36abd"
+      }
+    },
+    {
       "slug": "pokemon-wishes-of-tomorrow",
       "version": "v1.2.4",
       "post_id": "4385186467198867564",
