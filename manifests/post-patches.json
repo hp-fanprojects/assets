@@ -799,6 +799,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/92b2fe6726b3e66482ab532f00b3ee65c03c28fb/patches/gaia/v3-2/pokemon_gaia_v3.2.ups"
         }
       ]
+    },
+    "glazed": {
+      "editions": [
+        {
+          "edition_id": "padrao",
+          "version": "v9.1",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "20ab131283d143b45b2dfa17b29425bbbdfbdf0ffb4877783e327ef81214e6b8",
+          "source_url": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/ca06ffe808717ef604e233470c7d50b893f9b361/patches/glazed/v9-1/GLAZED-v9.1.bps"
+        }
+      ]
     }
   }
 }
