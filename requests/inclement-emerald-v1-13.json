@@ -19,7 +19,8 @@
       "source_verified": true,
       "public_creator_release": true,
       "release_page": "https://github.com/BuffelSaft/pokeemerald/releases/tag/v1.13",
-      "current": true
+      "current": true,
+      "base_size": 16777216
     },
     {
       "edition_id": "custom-ui",
