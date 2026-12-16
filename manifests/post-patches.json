@@ -723,6 +723,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/3d7ec31178065063df4e708262a99d88f28011d4/patches/pokemon-radical-red/v4-1/4.1.ups"
         }
       ]
+    },
+    "unbound": {
+      "editions": [
+        {
+          "edition_id": "main",
+          "version": "v2.1.1.1",
+          "platform": "GBA",
+          "format": "ups",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "9b321914cf4acc22f6ef842cfab837a42d5ca031b76b88cb6a9d05818c8c04fa",
+          "source_url": "https://www.pokecommunity.com/showthread.php?t=382178",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA) Rev. 0",
+          "language": "en",
+          "edition": "v2.1.1.1",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/639b589738b92282f5811c5656292c08028fa33e/patches/unbound/v2-1-1-1/Unbound-2-1-1-1.ups"
+        }
+      ]
     }
   }
 }
