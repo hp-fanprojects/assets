@@ -11,6 +11,10 @@
     "bytes": 26107384,
     "sha256": "415be5932e602779b746708ccb77314337bff7fd75336408beebb09c2c96ab30"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/639b589738b92282f5811c5656292c08028fa33e/patches/unbound/v2-1-1-1/Unbound-2-1-1-1.ups": {
+    "bytes": 26489729,
+    "sha256": "9b321914cf4acc22f6ef842cfab837a42d5ca031b76b88cb6a9d05818c8c04fa"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/a2d7fc9fdf139e1a4223a42525d0114214745dca/patches/pokemon-kanto-expansion-pak/v1-2/KEP.v1-2.ips": {
     "bytes": 882369,
     "sha256": "b8680856352c7849246671cf0693566c0e36e4e6bc0403ffa37b725b23236983"
