@@ -779,6 +779,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/2349f4b487d8d49aad177fa215ac929e0cf88e7b/patches/inclement-emerald/v1-13/Inclement_Emerald.xdelta"
         }
       ]
+    },
+    "gaia": {
+      "editions": [
+        {
+          "edition_id": "padrao",
+          "version": "v3.2",
+          "platform": "GBA",
+          "format": "ups",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "237bf324b3897512c4c1726b37fd4c6db7c6698726a1dd5ea38eff5fb60290f9",
+          "source_url": "https://www.pokecommunity.com/threads/326118",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA) Rev. 0",
+          "language": "en",
+          "edition": "Padrão",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/92b2fe6726b3e66482ab532f00b3ee65c03c28fb/patches/gaia/v3-2/pokemon_gaia_v3.2.ups"
+        }
+      ]
     }
   }
 }
