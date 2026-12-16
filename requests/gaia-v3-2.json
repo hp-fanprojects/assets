@@ -2,7 +2,120 @@
   "slug": "gaia",
   "version": "v3.2",
   "platform": "GBA",
-  "screenshots": [],
+  "screenshots": [
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,0,0&output=png",
+      "alt": "Pokémon Gaia - tela de título",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,251,0&output=png",
+      "alt": "Pokémon Gaia - revivendo Kabuto de fóssil",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,502,0&output=png",
+      "alt": "Pokémon Gaia - floresta de Orbtus",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,0,171&output=png",
+      "alt": "Pokémon Gaia - caverna com pedra rachada",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,251,171&output=png",
+      "alt": "Pokémon Gaia - rota entre árvores",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,502,171&output=png",
+      "alt": "Pokémon Gaia - especialista em batalhas inversas",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,0,342&output=png",
+      "alt": "Pokémon Gaia - mapa da região de Orbtus",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,251,342&output=png",
+      "alt": "Pokémon Gaia - Mega Charizard em batalha",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,502,342&output=png",
+      "alt": "Pokémon Gaia - área gelada e tremores",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,0,513&output=png",
+      "alt": "Pokémon Gaia - desafio do líder Fernando",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,251,513&output=png",
+      "alt": "Pokémon Gaia - templo antigo",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,502,513&output=png",
+      "alt": "Pokémon Gaia - concurso de captura de insetos",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,0,684&output=png",
+      "alt": "Pokémon Gaia - batalha com Hawlucha",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,251,684&output=png",
+      "alt": "Pokémon Gaia - explorando rota",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,502,684&output=png",
+      "alt": "Pokémon Gaia - tutor de golpes por shards",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,0,855&output=png",
+      "alt": "Pokémon Gaia - cidade portuária",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/326118"
+    }
+  ],
   "patches": [
     {
       "edition_id": "padrao",
