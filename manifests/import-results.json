@@ -195,6 +195,106 @@
       }
     },
     {
+      "slug": "pokemon-emerald-enhanced",
+      "version": "v11.025",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/pokemon-emerald-enhanced/v11-025/01.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Emerald Enhanced — escolha do inicial",
+          "source_url": "https://muse.ai/files/1502987699566961/1914832979654421/o0tlqc2bky4quifks9tw8z6n/01.webp"
+        },
+        {
+          "path": "screenshots/pokemon-emerald-enhanced/v11-025/02.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Emerald Enhanced — encontro com Brendan",
+          "source_url": "https://muse.ai/files/1502987699566961/1733505071624393/tesymetf1n8nq3i50yzg99c4/02.webp"
+        },
+        {
+          "path": "screenshots/pokemon-emerald-enhanced/v11-025/03.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Emerald Enhanced — batalha contra Suicune com Latias",
+          "source_url": "https://muse.ai/files/1502987699566961/1954096232241421/c6j7bbq90fcpzi5k0n4exth1/03.webp"
+        },
+        {
+          "path": "screenshots/pokemon-emerald-enhanced/v11-025/04.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Emerald Enhanced — encontro selvagem com Charmander",
+          "source_url": "https://muse.ai/files/1502987699566961/2061495612274601/p3rmynmpv6doik5sltzhgxfl/04.webp"
+        },
+        {
+          "path": "screenshots/pokemon-emerald-enhanced/v11-025/05.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Emerald Enhanced — explorando uma caverna",
+          "source_url": "https://muse.ai/files/1502987699566961/3520354508144844/rjrkwol20wisjkqnjos4v2hx/05.webp"
+        },
+        {
+          "path": "screenshots/pokemon-emerald-enhanced/v11-025/06.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Emerald Enhanced — encontro selvagem pelo DexNav",
+          "source_url": "https://muse.ai/files/1502987699566961/1786629012908809/dw8rf75e756lrpgjjv68oru4/06.webp"
+        },
+        {
+          "path": "screenshots/pokemon-emerald-enhanced/v11-025/07.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Emerald Enhanced — diário de missões das facções",
+          "source_url": "https://muse.ai/files/1502987699566961/1754772036236883/n4ad89qir0nh7dkm89ztfkaw/07.webp"
+        },
+        {
+          "path": "screenshots/pokemon-emerald-enhanced/v11-025/08.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Emerald Enhanced — conquista Pokémon Master",
+          "source_url": "https://muse.ai/files/1502987699566961/2281101875769943/ozdfk6sbbx1akkr9b72ytags/08.webp"
+        },
+        {
+          "path": "screenshots/pokemon-emerald-enhanced/v11-025/09.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Emerald Enhanced — menu de viagem Waystone",
+          "source_url": "https://muse.ai/files/1502987699566961/1156307574053361/dbkbl3nwksfwng3ffg33ezod/09.webp"
+        },
+        {
+          "path": "screenshots/pokemon-emerald-enhanced/v11-025/10.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Emerald Enhanced — mochila com minérios das profissões",
+          "source_url": "https://muse.ai/files/1502987699566961/1427401979472372/r89c7ijn9pmpwjh8kyphmstl/10.webp"
+        },
+        {
+          "path": "screenshots/pokemon-emerald-enhanced/v11-025/11.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Emerald Enhanced — seguidor acompanhando o personagem",
+          "source_url": "https://muse.ai/files/1502987699566961/2014647823253982/ohwr7tvb1rkep1qurs0qyhih/11.webp"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "cfc1e2425e4bc1cabfd557a0eb44658b4112d4cac9c4c5f34b535350ebeeda60",
+      "asset_sha256": {
+        "screenshots/pokemon-emerald-enhanced/v11-025/01.webp": "f8e7ae592283ef25a4b3af4eabca83f0e44880c8289fda8e1b3fd72bfb660bee",
+        "screenshots/pokemon-emerald-enhanced/v11-025/02.webp": "be82f47f8eeaafb6b9435a3ec9aaaf359a3c5b3ff5e4b06b844f2d769460729f",
+        "screenshots/pokemon-emerald-enhanced/v11-025/03.webp": "be907bdc627fc14220f185e4d02d4794d4da4c31fb122200bc0342a96ef49dba",
+        "screenshots/pokemon-emerald-enhanced/v11-025/04.webp": "3ebab8612f7827464086f94610f1fd9206022a28566cea7742601efb384210bb",
+        "screenshots/pokemon-emerald-enhanced/v11-025/05.webp": "e867684e587451e9046d5d387b2961841e0b755a170760ddaa31132087c2d049",
+        "screenshots/pokemon-emerald-enhanced/v11-025/06.webp": "9d22d9a8004a9eef1adaf4bd2c259de43bc05a9271172b487b4ec8fdefe14810",
+        "screenshots/pokemon-emerald-enhanced/v11-025/07.webp": "f42fbf648203341a2776f0c9d56d82b82c5726a5cb7a1e174d56247306e54551",
+        "screenshots/pokemon-emerald-enhanced/v11-025/08.webp": "3228a09ef8f439e9a77c923f546e859b4cf142743674822e529bedca546b3c62",
+        "screenshots/pokemon-emerald-enhanced/v11-025/09.webp": "5478f1655a9da8ca770f8597a0b68baeee837d611d6856fb5090271e3b460ff3",
+        "screenshots/pokemon-emerald-enhanced/v11-025/10.webp": "ff8ba2f045a8453de7e981d7e4180d927fd2a9896e8caf88751b0bfc2058b832",
+        "screenshots/pokemon-emerald-enhanced/v11-025/11.webp": "e01311dbb046a67fb2089c4403e198cdebcbedd0906c7656849e1cf306ca7b9c"
+      }
+    },
+    {
       "slug": "pokemon-emerald-rogue",
       "version": "v2.2.1",
       "post_id": "8277472599998417367",
