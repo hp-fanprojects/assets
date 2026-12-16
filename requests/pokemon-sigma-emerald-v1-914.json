@@ -103,7 +103,8 @@
       "source_verified": true,
       "public_creator_release": true,
       "release_page": "https://www.pokecommunity.com/showthread.php?t=356042",
-      "current": true
+      "current": true,
+      "base_crc32": "1f1c08fb"
     }
   ]
 }
