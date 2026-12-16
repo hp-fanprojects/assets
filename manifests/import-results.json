@@ -27,7 +27,7 @@
       "pending": [
         "padrao: Trusted XDelta base size required"
       ],
-      "request_sha256": "fd7076ff99000bd40b56c8e94dd3f16d79e5b62793e990ae16a6fdc9d172b037",
+      "request_sha256": "e5e909ec7efdb6255ea8148e0dba0e9a7f539823fac8ecb60a9582e3cdfbf352",
       "asset_sha256": {
         "patches/inclement-emerald/v1-13/Inclement-Emerald-Custom-UI.bps": "26621337fdee0fdd691a1f4f7845bb761eb5394479b167cd34070518537a6761"
       }
