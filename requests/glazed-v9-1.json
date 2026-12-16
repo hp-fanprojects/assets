@@ -2,7 +2,120 @@
   "slug": "glazed",
   "version": "v9.1",
   "platform": "GBA",
-  "screenshots": [],
+  "screenshots": [
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,2,1&output=png",
+      "alt": "Pokémon Glazed - mapa da região de Tunod",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,251,1&output=png",
+      "alt": "Pokémon Glazed - rota sobre as águas",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,500,1&output=png",
+      "alt": "Pokémon Glazed - inventor falando das ruínas do pântano",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,2,169&output=png",
+      "alt": "Pokémon Glazed - batalha contra treinador",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,500,169&output=png",
+      "alt": "Pokémon Glazed - escolha do Pokémon inicial",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,500,337&output=png",
+      "alt": "Pokémon Glazed - relógio do sistema de tempo",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,2,505&output=png",
+      "alt": "Pokémon Glazed - teletransporte entre cidades",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,251,505&output=png",
+      "alt": "Pokémon Glazed - estação de trem",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,2,673&output=png",
+      "alt": "Pokémon Glazed - batalha contra Palkia",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,251,673&output=png",
+      "alt": "Pokémon Glazed - entrada de templo antigo",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,500,673&output=png",
+      "alt": "Pokémon Glazed - lago em Tunod",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,2,841&output=png",
+      "alt": "Pokémon Glazed - batalha contra Dragonite",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,251,841&output=png",
+      "alt": "Pokémon Glazed - cidade nevada",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,500,841&output=png",
+      "alt": "Pokémon Glazed - golpes de Keldeo",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,2,1009&output=png",
+      "alt": "Pokémon Glazed - caminho na floresta",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    },
+    {
+      "url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjIQm7p2L6r7pR5hNj4OTUgSeANpaGQY-kI_e-b1fy37gGxzrKlbRQRrbFGbo9ArgNQN-e1-swZlUwZIY4Xz8hgsomzvz6aH1TnmJyQBDOQN1oOScfdRo9kwvJvDhlogm7Anj0ZQJaf2UEv%2Fs1600%2Fpkm-glazed-version-GAME.png&crop=240,160,500,1009&output=png",
+      "alt": "Pokémon Glazed - Pikachu selvagem apareceu",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html"
+    }
+  ],
   "patches": [
     {
       "edition_id": "padrao",
