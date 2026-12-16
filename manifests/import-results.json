@@ -1127,8 +1127,10 @@
         }
       ],
       "patches": [],
-      "pending": [],
-      "request_sha256": "a02d7d993e9693b6f91c7d07940118ca973450acbbe13bd15c199ed397176757",
+      "pending": [
+        "main: Trusted base SHA-256 required"
+      ],
+      "request_sha256": "ed088a58f445a3b0f404d62a8df2b94efa7a9ff08e62a599f88d838e70110eb8",
       "asset_sha256": {
         "screenshots/pokemon-radical-red/v4-1/01.webp": "7cc928a61b1b373f013a585f413643d02fd059ccbfa334dbaf6b808d255f23fd",
         "screenshots/pokemon-radical-red/v4-1/02.webp": "394946fc60828c0e0ac2247a59963d58acbe0c3faec7a3905c4f19f06ef56a6c",
