@@ -88,5 +88,22 @@
       "release_page": "https://www.pokecommunity.com/showthread.php?t=356042"
     }
   ],
-  "patches": []
+  "patches": [
+    {
+      "edition_id": "sigma-emerald",
+      "format": "ups",
+      "filename": "Sigma Emerald v1.914.ups",
+      "url": "https://muse.ai/files/1502987699566961/1165150675910793/4e2nfdkyxeujs65jka4j8mqp/Sigma-Emerald-v1.914.ups",
+      "expected_sha256": "ff1da88e6240320e7f36774277dec19b17ba1b592248e90e664e3f3412fefc20",
+      "expected_bytes": 22314534,
+      "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+      "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+      "language": "Inglês",
+      "edition_name": "Sigma Emerald",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://www.pokecommunity.com/showthread.php?t=356042",
+      "current": true
+    }
+  ]
 }
