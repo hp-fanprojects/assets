@@ -5,6 +5,138 @@
       "slug": "inclement-emerald",
       "version": "v1.13",
       "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/inclement-emerald/v1-13/01.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Inclement Emerald — NPC de troca de item",
+          "source_url": "https://muse.ai/files/1502987699566961/1492118175587413/prl3dudfgrtoq71tnewe1knu/01.webp"
+        },
+        {
+          "path": "screenshots/inclement-emerald/v1-13/02.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Inclement Emerald — Rayquaza capturado",
+          "source_url": "https://muse.ai/files/1502987699566961/1162873573339220/aqa2d464de4vn89ipe3a7wpm/02.webp"
+        },
+        {
+          "path": "screenshots/inclement-emerald/v1-13/03.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Inclement Emerald — escolha de forma do Rotom",
+          "source_url": "https://muse.ai/files/1502987699566961/1861456411563304/82w5gp5co6ecptdm75ize54r/03.webp"
+        },
+        {
+          "path": "screenshots/inclement-emerald/v1-13/04.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Inclement Emerald — bolsa de Mega Stones",
+          "source_url": "https://muse.ai/files/1502987699566961/1179987437752687/b6dzmaxs1pr4415qt84d0hre/04.webp"
+        },
+        {
+          "path": "screenshots/inclement-emerald/v1-13/05.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Inclement Emerald — área nevada de Hoenn",
+          "source_url": "https://muse.ai/files/1502987699566961/1499175738984675/fl1bsci4n0kz5u7o1nfmbj9v/05.webp"
+        },
+        {
+          "path": "screenshots/inclement-emerald/v1-13/06.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Inclement Emerald — Mega Garchomp da Cynthia",
+          "source_url": "https://muse.ai/files/1502987699566961/1498558465103616/dvc1jg5dv6sluehlufh2mpyv/06.webp"
+        },
+        {
+          "path": "screenshots/inclement-emerald/v1-13/07.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Inclement Emerald — caixa de Pokémon",
+          "source_url": "https://muse.ai/files/1502987699566961/1917987739553849/l3vi24drk0qa02zjemjl81ew/07.webp"
+        },
+        {
+          "path": "screenshots/inclement-emerald/v1-13/08.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Inclement Emerald — Arcanine da Flannery empurrando pedra",
+          "source_url": "https://muse.ai/files/1502987699566961/1859293628629093/nqbrbbmad2cdfambdul9wavs/09.webp"
+        },
+        {
+          "path": "screenshots/inclement-emerald/v1-13/09.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Inclement Emerald — Hall da Fama",
+          "source_url": "https://muse.ai/files/1502987699566961/1169932982115236/fqpkr2xfdm5pdnc5hkgzl8mz/10.webp"
+        },
+        {
+          "path": "screenshots/inclement-emerald/v1-13/10.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Inclement Emerald — editor de IVs do Empoleon",
+          "source_url": "https://muse.ai/files/1502987699566961/2278128473080820/1y8oy9atc7cm2ytqdp5v82vd/11.webp"
+        },
+        {
+          "path": "screenshots/inclement-emerald/v1-13/11.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Inclement Emerald — NPC de golpes",
+          "source_url": "https://muse.ai/files/1502987699566961/1878178866705279/gjuhea14z8uwzlp6ny1ldh74/12.webp"
+        },
+        {
+          "path": "screenshots/inclement-emerald/v1-13/12.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Inclement Emerald — itens-chave e Poké Vial",
+          "source_url": "https://muse.ai/files/1502987699566961/1171796432490407/qsl6i6vznl8gqlwhuxw8d6iy/13.webp"
+        },
+        {
+          "path": "screenshots/inclement-emerald/v1-13/13.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Inclement Emerald — troca de habilidade do Snivy",
+          "source_url": "https://muse.ai/files/1502987699566961/3764729580345063/cgtfu6lwptz4x54snpxr9jwt/14.webp"
+        },
+        {
+          "path": "screenshots/inclement-emerald/v1-13/14.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Inclement Emerald — explorando caverna",
+          "source_url": "https://muse.ai/files/1502987699566961/3928588820649978/im1uc7252ogqsrnme1su1mri/15.webp"
+        },
+        {
+          "path": "screenshots/inclement-emerald/v1-13/15.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Inclement Emerald — batalha em dupla",
+          "source_url": "https://muse.ai/files/1502987699566961/1711681273715714/gkmx6d7hgfph524dfyp4b0fp/16.webp"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "c21be922e056dfad14b288f56bbbda71e4c808653bfaf0b4b59453ac9083d48d",
+      "asset_sha256": {
+        "screenshots/inclement-emerald/v1-13/01.webp": "e5c990bfda947e4eebbf06b9965d731df558ef6c167fb2b744a012adf798048e",
+        "screenshots/inclement-emerald/v1-13/02.webp": "a27d707fb6692fab89e9334d3bc11457d71d13979b59834a30456baae6dee870",
+        "screenshots/inclement-emerald/v1-13/03.webp": "7f74e589f03d52ee051bda4df6db6cb4cbe2e0be34b1cd2b0566d21a1b8dbec2",
+        "screenshots/inclement-emerald/v1-13/04.webp": "e57234dca2b7e795d039990e33ea726f9fc0fd882405ca0019e655e359f45f87",
+        "screenshots/inclement-emerald/v1-13/05.webp": "2ff5cec41702da99e5cd4b377267348680a61ea33e262dd354d708d28bc158d4",
+        "screenshots/inclement-emerald/v1-13/06.webp": "058f2f6f252ce2a822848ea0048538b4e15524fe0c17057b81c771f11cf143d4",
+        "screenshots/inclement-emerald/v1-13/07.webp": "4db41b442458cdeb2e9a901fbb65259625afa285fb3aec86bd94ef1057a3874b",
+        "screenshots/inclement-emerald/v1-13/08.webp": "183c1f9dc0655bcb6d5511a1d169a6a2edc67e0f76282ba6a25ba4d83eae2ed0",
+        "screenshots/inclement-emerald/v1-13/09.webp": "0f6286d3bca8acbb2619ff8cacf8a968a6b4de1cdea773198c9ec581b80cbdf5",
+        "screenshots/inclement-emerald/v1-13/10.webp": "f1b706bfba7ee16c98788181d6daa6a50eeffac695b007a573b7b8855271b094",
+        "screenshots/inclement-emerald/v1-13/11.webp": "069c739bf096aeb88755880e5bbf48ebc94bb3e5f5a7889ca188de0f753e0385",
+        "screenshots/inclement-emerald/v1-13/12.webp": "b5201e02d2a18375e8aaae1191390c50637873e9b87228261e55804d7fb2cc0c",
+        "screenshots/inclement-emerald/v1-13/13.webp": "af84f0c7ca0709f12230b2ded0b9094069501fcc131fafa089bb4647d65435e4",
+        "screenshots/inclement-emerald/v1-13/14.webp": "6b0a6b098ad5eaf3b6968db1b032aacb62a3d03bace110eb5326a5bca6ea4995",
+        "screenshots/inclement-emerald/v1-13/15.webp": "b570a31645b5570b120b8e46a15e43daa83fc27593fd10ba6175933bac6d3261"
+      }
+    },
+    {
+      "slug": "inclement-emerald",
+      "version": "v1.13",
+      "post_id": "staging",
       "screenshots": [],
       "patches": [
         {
