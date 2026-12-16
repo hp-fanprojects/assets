@@ -2,6 +2,37 @@
   "schema": 1,
   "projects": [
     {
+      "slug": "inclement-emerald",
+      "version": "v1.13",
+      "post_id": "staging",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/inclement-emerald/v1-13/Inclement-Emerald-Custom-UI.bps",
+          "edition_id": "custom-ui",
+          "version": "v1.13",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "26621337fdee0fdd691a1f4f7845bb761eb5394479b167cd34070518537a6761",
+          "source_url": "https://www.pokecommunity.com/threads/pok%C3%A9mon-inclement-emerald-a-decomp-difficulty-hack-version-1-13.457039/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Custom UI"
+        }
+      ],
+      "pending": [
+        "padrao: Trusted XDelta base size required"
+      ],
+      "request_sha256": "fd7076ff99000bd40b56c8e94dd3f16d79e5b62793e990ae16a6fdc9d172b037",
+      "asset_sha256": {
+        "patches/inclement-emerald/v1-13/Inclement-Emerald-Custom-UI.bps": "26621337fdee0fdd691a1f4f7845bb761eb5394479b167cd34070518537a6761"
+      }
+    },
+    {
       "slug": "pokemon-boundless-black-2",
       "version": "v1.0.10",
       "post_id": "staging",
