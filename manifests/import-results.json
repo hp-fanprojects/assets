@@ -1009,6 +1009,146 @@
       }
     },
     {
+      "slug": "pokemon-radical-red",
+      "version": "v4.1",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/01.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — explorando Kanto",
+          "source_url": "https://muse.ai/files/1502987699566961/1828250968449703/3q7w7fc03de415py9jjqyr44/01.webp"
+        },
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/02.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — admins Archer e Ariana da Equipe Rocket",
+          "source_url": "https://muse.ai/files/1502987699566961/1817810299950552/e0rcqbhcr0728tso04vagmbg/02.webp"
+        },
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/03.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — informações do Mimikyu",
+          "source_url": "https://muse.ai/files/1502987699566961/1790980425301531/uontvge4ls6jjl2j84x0qdpw/03.webp"
+        },
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/04.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — mapa de Pewter City",
+          "source_url": "https://muse.ai/files/1502987699566961/1047744501716430/hhqe332f5ex45hj75vm58916/04.webp"
+        },
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/05.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — Landorus, Tornadus e Thundurus",
+          "source_url": "https://muse.ai/files/1502987699566961/1039303708517109/2mo9ib7ai6yhp3y5atvwtef9/05.webp"
+        },
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/06.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — Electivire usando Rise Voltage",
+          "source_url": "https://muse.ai/files/1502987699566961/1619450000226918/o0zmr198z074mvysdaixfrww/06.webp"
+        },
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/07.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — pedido de revanche",
+          "source_url": "https://muse.ai/files/1502987699566961/1461278736178091/q45lyo4ptjy3vnajqm3jyp9n/07.webp"
+        },
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/08.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — Krookodile usando Wicked Blow",
+          "source_url": "https://muse.ai/files/1502987699566961/28688848834123217/3g0opln6f5wll4s722u1rdes/08.webp"
+        },
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/09.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — Lanturn selvagem usando Discharge",
+          "source_url": "https://muse.ai/files/1502987699566961/1511365207629194/s94ty870orlnnlanrk8fg03k/09.webp"
+        },
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/10.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — Dusclops selvagem usando Hex",
+          "source_url": "https://muse.ai/files/1502987699566961/1162142676606133/zzrkf0vf5bgllqac8jkv4dj5/10.webp"
+        },
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/11.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — Paras e seu TinyMushroom",
+          "source_url": "https://muse.ai/files/1502987699566961/1904012313983457/i67tmvt20vdberdmksm7mh7z/11.webp"
+        },
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/12.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — Mega Garbodor",
+          "source_url": "https://muse.ai/files/1502987699566961/1461587756089464/x2inhnjv1m9kgvzrqzc78e6q/12.webp"
+        },
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/13.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — Ampharos animado",
+          "source_url": "https://muse.ai/files/1502987699566961/2604329790071983/r47gkcpskzgmy5uffol3su5u/13.webp"
+        },
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/14.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — reunião da Equipe Rocket",
+          "source_url": "https://muse.ai/files/1502987699566961/1567253098551058/kk94tns1ahc7yl4ybx82pi6v/14.webp"
+        },
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/15.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — Furret após a batalha",
+          "source_url": "https://muse.ai/files/1502987699566961/4551200335125558/si33lx83v4sm57gm7gi32ftf/15.webp"
+        },
+        {
+          "path": "screenshots/pokemon-radical-red/v4-1/16.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Radical Red — escolha de Pokémon da equipe",
+          "source_url": "https://muse.ai/files/1502987699566961/1686542659755899/83c7efj6okd92f1mdx96idv7/16.webp"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "a02d7d993e9693b6f91c7d07940118ca973450acbbe13bd15c199ed397176757",
+      "asset_sha256": {
+        "screenshots/pokemon-radical-red/v4-1/01.webp": "7cc928a61b1b373f013a585f413643d02fd059ccbfa334dbaf6b808d255f23fd",
+        "screenshots/pokemon-radical-red/v4-1/02.webp": "394946fc60828c0e0ac2247a59963d58acbe0c3faec7a3905c4f19f06ef56a6c",
+        "screenshots/pokemon-radical-red/v4-1/03.webp": "64d65aff5a64a568176ea18cf8f6f846af55dc05ec8cb838b0e63d1ca0163267",
+        "screenshots/pokemon-radical-red/v4-1/04.webp": "25a43f29c48de89b076d51d3612e5bee76d64628b3f4de7d07d74fbe7a119081",
+        "screenshots/pokemon-radical-red/v4-1/05.webp": "c098b902e0cd9b4fb7528138d772d530744924b55de2316cc108aafa30b85e20",
+        "screenshots/pokemon-radical-red/v4-1/06.webp": "cc91ec321e3f383eaf768656b7aadafe5da3bcc157c1798d264af3b0022c3229",
+        "screenshots/pokemon-radical-red/v4-1/07.webp": "8c7da578058ad0c736480c3b5944f13c14d22ea4737b90fc24ab7d493e29a5a0",
+        "screenshots/pokemon-radical-red/v4-1/08.webp": "e57886e5d575fbe7306e0a5a2efbec346bd2255bb31b02d1fd85091f9b08fb53",
+        "screenshots/pokemon-radical-red/v4-1/09.webp": "d3cd3409661770bf64a174793c444d0377c0b7526ba5039be41e4f00bc1a9e69",
+        "screenshots/pokemon-radical-red/v4-1/10.webp": "af49bbb45f37aa61c667e3a7f31060c8da88effbebef8ffb94f9051d5757670e",
+        "screenshots/pokemon-radical-red/v4-1/11.webp": "cf96f580e1e8ff1303e78921501f1daba3adcfb7c352ef3f7fde1a95ace66935",
+        "screenshots/pokemon-radical-red/v4-1/12.webp": "14cf1ec0e3c52f5866809ef0a909ec9d0bbb44e1168761ceed56eec73aa21c82",
+        "screenshots/pokemon-radical-red/v4-1/13.webp": "df192420220ae8c2b325c05e2ea74bf0e58282e4aa8d8b0009102a9ffd82dce2",
+        "screenshots/pokemon-radical-red/v4-1/14.webp": "7eafae9847cd52be8df8885c5fd6d7eaf69262e761d03417ad667ae1249b7b99",
+        "screenshots/pokemon-radical-red/v4-1/15.webp": "ccc845b6267a3593b544d88cb1fd0a6e3ad2961f38059889666300a0708ed171",
+        "screenshots/pokemon-radical-red/v4-1/16.webp": "c908d37f0aad0fe4fc9c2d8bdffda1c738ef7a3ac64d779260fc29efb47cccc6"
+      }
+    },
+    {
       "slug": "pokemon-repurpled",
       "version": "v1.0.2",
       "post_id": "pending",
