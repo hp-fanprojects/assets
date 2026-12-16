@@ -160,6 +160,35 @@
       }
     },
     {
+      "slug": "glazed",
+      "version": "v9.1",
+      "post_id": "staging",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/glazed/v9-1/GLAZED-v9.1.bps",
+          "edition_id": "padrao",
+          "version": "v9.1",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "20ab131283d143b45b2dfa17b29425bbbdfbdf0ffb4877783e327ef81214e6b8",
+          "source_url": "https://midias.heypikachu.com/2024/04/pokemon-glazed-original-version.html",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês"
+        }
+      ],
+      "pending": [],
+      "request_sha256": "acf83c4c8bc473a07c2c853b37191614ed8a4bf7837a917429480421a2d1af9f",
+      "asset_sha256": {
+        "patches/glazed/v9-1/GLAZED-v9.1.bps": "20ab131283d143b45b2dfa17b29425bbbdfbdf0ffb4877783e327ef81214e6b8"
+      }
+    },
+    {
       "slug": "inclement-emerald",
       "version": "v1.13",
       "post_id": "staging",
