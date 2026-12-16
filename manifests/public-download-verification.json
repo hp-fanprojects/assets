@@ -87,6 +87,10 @@
     "bytes": 33529518,
     "sha256": "c2dd3842964718211145f59d539a211de124af0a12f80f9e2385d8ca3bd4843a"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/ca06ffe808717ef604e233470c7d50b893f9b361/patches/glazed/v9-1/GLAZED-v9.1.bps": {
+    "bytes": 4633083,
+    "sha256": "20ab131283d143b45b2dfa17b29425bbbdfbdf0ffb4877783e327ef81214e6b8"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/fbee14a5e49f1c01a8934214efabab0d3f37cb64/patches/pokemon-firered-reignited-leafgreen-regrown/v2-19-5/firered.bps": {
     "bytes": 9830559,
     "sha256": "4cabdefd9a6f8bc397164311e87ab03a39a1703eb840e3c519c71ff243117459"
