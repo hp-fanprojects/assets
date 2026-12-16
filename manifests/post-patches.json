@@ -683,6 +683,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/477a48e8300bd6392ea0031cde6f6aaed67dda7b/patches/pokemon-kindred-gold/v1-0-3/KindredGold-1.0.3.bps"
         }
       ]
+    },
+    "pokemon-sigma-emerald": {
+      "editions": [
+        {
+          "edition_id": "sigma-emerald",
+          "version": "v1.914",
+          "platform": "GBA",
+          "format": "ups",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "ff1da88e6240320e7f36774277dec19b17ba1b592248e90e664e3f3412fefc20",
+          "source_url": "https://www.pokecommunity.com/showthread.php?t=356042",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "Inglês",
+          "edition": "Sigma Emerald",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/0c9189fd53ffc39866362531a2e2a7b6288ba28d/patches/pokemon-sigma-emerald/v1-914/Sigma%20Emerald%20v1.914.ups"
+        }
+      ]
     }
   }
 }
