@@ -1,0 +1,42 @@
+{
+  "slug": "inclement-emerald",
+  "version": "v1.13",
+  "platform": "GBA",
+  "screenshots": [],
+  "patches": [
+    {
+      "edition_id": "padrao",
+      "format": "xdelta",
+      "filename": "Inclement_Emerald.xdelta",
+      "url": "https://muse.ai/files/1502987699566961/1916181862847712/2ey5j62uz6mr0i6qpk8u50xl/Inclement_Emerald.xdelta",
+      "expected_sha256": "37aef691cb448bbe1fff777e19c5dd3c35a63e8ffd0ebd89f97e0a0daa0853e7",
+      "expected_bytes": 16543830,
+      "base_crc32": "1f1c08fb",
+      "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+      "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+      "language": "en",
+      "edition_name": "Padrão",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://github.com/BuffelSaft/pokeemerald/releases/tag/v1.13",
+      "current": true
+    },
+    {
+      "edition_id": "custom-ui",
+      "format": "bps",
+      "filename": "Inclement-Emerald-Custom-UI.bps",
+      "url": "https://muse.ai/files/1502987699566961/2323977681499910/47xcg06vxhd9klqsp4p51drn/Inclement-Emerald-Custom-UI.bps",
+      "expected_sha256": "26621337fdee0fdd691a1f4f7845bb761eb5394479b167cd34070518537a6761",
+      "expected_bytes": 16553126,
+      "base_crc32": "1f1c08fb",
+      "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+      "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+      "language": "en",
+      "edition_name": "Custom UI",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-inclement-emerald-a-decomp-difficulty-hack-version-1-13.457039/",
+      "current": true
+    }
+  ]
+}
