@@ -2,6 +2,164 @@
   "schema": 1,
   "projects": [
     {
+      "slug": "gaia",
+      "version": "v3.2",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/gaia/v3-2/01.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - tela de título",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,0,0&output=png"
+        },
+        {
+          "path": "screenshots/gaia/v3-2/02.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - revivendo Kabuto de fóssil",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,251,0&output=png"
+        },
+        {
+          "path": "screenshots/gaia/v3-2/03.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - floresta de Orbtus",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,502,0&output=png"
+        },
+        {
+          "path": "screenshots/gaia/v3-2/04.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - caverna com pedra rachada",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,0,171&output=png"
+        },
+        {
+          "path": "screenshots/gaia/v3-2/05.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - rota entre árvores",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,251,171&output=png"
+        },
+        {
+          "path": "screenshots/gaia/v3-2/06.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - especialista em batalhas inversas",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,502,171&output=png"
+        },
+        {
+          "path": "screenshots/gaia/v3-2/07.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - mapa da região de Orbtus",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,0,342&output=png"
+        },
+        {
+          "path": "screenshots/gaia/v3-2/08.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - Mega Charizard em batalha",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,251,342&output=png"
+        },
+        {
+          "path": "screenshots/gaia/v3-2/09.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - área gelada e tremores",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,502,342&output=png"
+        },
+        {
+          "path": "screenshots/gaia/v3-2/10.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - desafio do líder Fernando",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,0,513&output=png"
+        },
+        {
+          "path": "screenshots/gaia/v3-2/11.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - templo antigo",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,251,513&output=png"
+        },
+        {
+          "path": "screenshots/gaia/v3-2/12.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - concurso de captura de insetos",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,502,513&output=png"
+        },
+        {
+          "path": "screenshots/gaia/v3-2/13.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - batalha com Hawlucha",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,0,684&output=png"
+        },
+        {
+          "path": "screenshots/gaia/v3-2/14.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - explorando rota",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,251,684&output=png"
+        },
+        {
+          "path": "screenshots/gaia/v3-2/15.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - tutor de golpes por shards",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,502,684&output=png"
+        },
+        {
+          "path": "screenshots/gaia/v3-2/16.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Gaia - cidade portuária",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEj5PNkuk0r_v53iMecOWOcBEqbG3wO-Ne4_8HjOC0dhRlfnf05squ08LZQrbJyFSkB15Odiwiw40d0WH7gsnafDe5uapR5ca2X3BZOHn1FXy3YKY9H0S7q4u087Wmg8DePpg1mWZILpUklY%2Fs1600%2Fpokemon-gaia-hackrom-GAME.png&crop=240,160,0,855&output=png"
+        }
+      ],
+      "patches": [
+        {
+          "path": "patches/gaia/v3-2/pokemon_gaia_v3.2.ups",
+          "edition_id": "padrao",
+          "version": "v3.2",
+          "platform": "GBA",
+          "format": "ups",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "237bf324b3897512c4c1726b37fd4c6db7c6698726a1dd5ea38eff5fb60290f9",
+          "source_url": "https://www.pokecommunity.com/threads/326118",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA) Rev. 0",
+          "language": "en",
+          "edition": "Padrão"
+        }
+      ],
+      "pending": [],
+      "request_sha256": "f1a750e8c948785b8118604710bcb29b9ffcb4db98908e2fcd37c8d355a1f6b5",
+      "asset_sha256": {
+        "patches/gaia/v3-2/pokemon_gaia_v3.2.ups": "237bf324b3897512c4c1726b37fd4c6db7c6698726a1dd5ea38eff5fb60290f9",
+        "screenshots/gaia/v3-2/01.webp": "d1f89814b80fc011c8e256c43be4c7f351259ea3c9ee70a3cb8dd1401b1b8266",
+        "screenshots/gaia/v3-2/02.webp": "5374cf9270fbc85c3bae3c8cfaa262786112a2dbc6bd2c5663a29bfbdd4a254e",
+        "screenshots/gaia/v3-2/03.webp": "b31ad4f9850940f40509e8bf5a344b04daa574e49f3d8e501b7aeb093d1186a5",
+        "screenshots/gaia/v3-2/04.webp": "eeba28ca88b25fbc93399553ba0a5eb7231817e776818dc83d2dbe84be0af1fd",
+        "screenshots/gaia/v3-2/05.webp": "16b6df1aa6b523ba73309aeb481687b92dca74cb8c2cc06a6f09a2937af3749c",
+        "screenshots/gaia/v3-2/06.webp": "7486643433c7bb7f6b360293d82422e6024a7a39d8496c1475de463d38c1bda4",
+        "screenshots/gaia/v3-2/07.webp": "dc0a76f1d3dc4f77daf75ed5d3750d1452dbac2f2a6a3427bab6de25b99f07cf",
+        "screenshots/gaia/v3-2/08.webp": "be5f13f7189586ef9634aea686fe39aed6bee4d6ead8bf3475aa17e6fd646429",
+        "screenshots/gaia/v3-2/09.webp": "afcc2f285af046c10cfafdd9a241466d2fc2b6a285a7e9037e428ae0953df35d",
+        "screenshots/gaia/v3-2/10.webp": "b72ce6a86f8e9e02766658ce5ffb0d55afb8f006515baffeb73107c0874e5141",
+        "screenshots/gaia/v3-2/11.webp": "10d0d1b4bbc36f79698764bb326c107d8500ff89d4462386ed900e37711561b1",
+        "screenshots/gaia/v3-2/12.webp": "2ace9ab429b5413f84de6991ae00b91ac77ca7fe5808267114794b6e7bf73a6d",
+        "screenshots/gaia/v3-2/13.webp": "018b65dca790849365c81d7b7f1c2afa3e25a0e0354f889323cbf4d5c39d9f99",
+        "screenshots/gaia/v3-2/14.webp": "444b0ed5b4dcecbe7f4ad78410e915933871a8d5bb5c554b65e8acfd136b03cf",
+        "screenshots/gaia/v3-2/15.webp": "0581e63e8c5f0e7f400baf746475ff30738fb15f5ce2bd19df54b712a662b176",
+        "screenshots/gaia/v3-2/16.webp": "0aa53498a33b9f8fe50f871ec44cfeabd41b047f45ddc5116a9186b005e6455f"
+      }
+    },
+    {
       "slug": "inclement-emerald",
       "version": "v1.13",
       "post_id": "staging",
