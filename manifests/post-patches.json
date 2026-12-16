@@ -819,6 +819,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/ca06ffe808717ef604e233470c7d50b893f9b361/patches/glazed/v9-1/GLAZED-v9.1.bps"
         }
       ]
+    },
+    "super-light-platinum-ultimate": {
+      "editions": [
+        {
+          "edition_id": "padrao",
+          "version": "v2.5",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "53d591215de2cab847d14fbcf8c516f0128cfa8556f1236065e0535aa5936d4e",
+          "patch_sha256": "1cdad1cdce0dd7bf61c4d6d0403e952789592ccb1168b4bf7903b153bc9dc290",
+          "source_url": "https://midias.heypikachu.com/pokemon-super-light-platinum-ultimate",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Ruby (USA, Europe) Rev. 0",
+          "language": "es",
+          "edition": "Moves em inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/f0d40eb42728ad5ce7eded5b66b28db1604cfe54/patches/super-light-platinum-ultimate/v2-5/SLPUltimate-Ingles.bps"
+        }
+      ]
     }
   }
 }
