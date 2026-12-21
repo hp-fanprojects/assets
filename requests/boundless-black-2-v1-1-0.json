@@ -1,0 +1,27 @@
+{
+  "slug": "boundless-black-2",
+  "version": "v1.1.0",
+  "platform": "NDS",
+  "screenshots": [],
+  "patches": [
+    {
+      "edition_id": "padrao",
+      "format": "xdelta",
+      "filename": "boundless-black-2-v1.1.0.xdelta",
+      "url": "https://raw.githubusercontent.com/hp-fanprojects/assets/main/patches/pokemon-boundless-black-2/v1-1-0/boundless-b-2-v1.1.0.xdelta",
+      "expected_sha256": "f5114662588c1c8862e413168b35009b1ee5835ee36e0a6254e30b060523d516",
+      "expected_bytes": 76218083,
+      "base_crc32": "d4427fd1",
+      "base_sha256": "2e6b2415354aa41471bc7617068dce059a59931bf5c4348a264f8043f297683a",
+      "base_name": "Pokémon Black Version 2 (USA, Europe) (NDSi Enhanced)",
+      "source_size": 536870912,
+      "target_size": 536870912,
+      "language": "en",
+      "edition_name": "Padrão",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://magickappy.github.io/boundless-black-2/download/",
+      "current": true
+    }
+  ]
+}
