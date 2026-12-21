@@ -879,6 +879,106 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/7540fea5b8c1e19576407a80d2f1a141c6b29598/patches/ghost-grey/v1-0-5/GhostGrey.bps"
         }
       ]
+    },
+    "anime-version": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v3.0.1",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "9fcf9dae7ea847a1538429f82ae418bc6d5c5f02d1f52231411075e6e393b8c6",
+          "source_url": "https://tekcafe.vn/noi-bat/pokemon-anime-version/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA) Rev. 0",
+          "language": "en",
+          "edition": "Inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/92021e164e47fc190168ce18657c3bb9d420683f/patches/anime-version/v3-0-1/Pokemon%20Anime%20Version%20v3.0.1%20English%20%28FireRed%29.bps"
+        },
+        {
+          "edition_id": "tieng-viet",
+          "version": "v3.0.1",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "cba6321dbc42b112bb3dd7dc15673d86a27c435d715fe129cedc9d30239e1e4f",
+          "source_url": "https://tekcafe.vn/noi-bat/pokemon-anime-version/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA) Rev. 0",
+          "language": "vi",
+          "edition": "Tiếng Việt",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/92021e164e47fc190168ce18657c3bb9d420683f/patches/anime-version/v3-0-1/Pokemon%20Anime%20Version%20v3.0.1%20%28FireRed%29.bps"
+        },
+        {
+          "edition_id": "portugues",
+          "version": "v3.0.1",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "8339d620796f6ed1b1afad0cf29fa1cdab627a2d99029227d907338201794978",
+          "source_url": "https://tekcafe.vn/noi-bat/pokemon-anime-version/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA) Rev. 0",
+          "language": "pt",
+          "edition": "Português",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/92021e164e47fc190168ce18657c3bb9d420683f/patches/anime-version/v3-0-1/Pokemon%20Anime%20Version%20v3.0.1%20Portugues%20%28FireRed%29.bps"
+        },
+        {
+          "edition_id": "francais",
+          "version": "v3.0.1",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "6ce7f9147978081c6e8aa15a673f6d3decec6c46a6af99245c5f1e70ad44da8d",
+          "source_url": "https://tekcafe.vn/noi-bat/pokemon-anime-version/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA) Rev. 0",
+          "language": "fr",
+          "edition": "Français",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/92021e164e47fc190168ce18657c3bb9d420683f/patches/anime-version/v3-0-1/Pokemon%20Anime%20Version%20v3.0.1%20Francais%20%28FireRed%29.bps"
+        },
+        {
+          "edition_id": "italiano",
+          "version": "v3.0.1",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "8d0888c32384560b8e54c7d0c7f56f0c5f86d02bc905211bcfb8d793ce7b2a10",
+          "source_url": "https://tekcafe.vn/noi-bat/pokemon-anime-version/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA) Rev. 0",
+          "language": "it",
+          "edition": "Italiano",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/92021e164e47fc190168ce18657c3bb9d420683f/patches/anime-version/v3-0-1/Pokemon%20Anime%20Version%20v3.0.1%20Italiano%20%28FireRed%29.bps"
+        },
+        {
+          "edition_id": "espanol",
+          "version": "v3.0.1",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "7b0c4ccd9e2f1a5bcd6a0023c710f01250f21cd6eb96c6ea8a01d31dba2221ba",
+          "source_url": "https://tekcafe.vn/noi-bat/pokemon-anime-version/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA) Rev. 0",
+          "language": "es",
+          "edition": "Español",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/92021e164e47fc190168ce18657c3bb9d420683f/patches/anime-version/v3-0-1/Pokemon%20Anime%20Version%20v3.0.1%20Espanol%20%28FireRed%29.bps"
+        }
+      ]
     }
   }
 }
