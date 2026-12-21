@@ -252,6 +252,52 @@
       "slug": "emerald-seaglass",
       "version": "v3.0",
       "post_id": "staging",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/emerald-seaglass/v3-0/PKM_EMR_PTBR_GOLPES_PORTUGUES.bps",
+          "edition_id": "portugues-golpes-traduzidos",
+          "version": "v3.0",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "e007a21321c4f574860f743d4b90ff33c7ab41a9930fea8d26a22c2438f940c0",
+          "source_url": "https://ko-fi.com/s/4a1535f351",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "pt-BR",
+          "edition": "Português, golpes traduzidos"
+        },
+        {
+          "path": "patches/emerald-seaglass/v3-0/PKM_EMR_PTBR_GOLPES_INGLES.bps",
+          "edition_id": "portugues-golpes-ingles",
+          "version": "v3.0",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "2433d764e01ab5fc01d25c4bdea23318e006d5eee92b6b5d6b113f4dd065fc8b",
+          "source_url": "https://ko-fi.com/s/4a1535f351",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "pt-BR",
+          "edition": "Português, golpes em inglês"
+        }
+      ],
+      "pending": [],
+      "request_sha256": "e6b31a3d4a4fa1e967d03978708054dd33394976b01851fc0f73650da9c63c6a",
+      "asset_sha256": {
+        "patches/emerald-seaglass/v3-0/PKM_EMR_PTBR_GOLPES_PORTUGUES.bps": "e007a21321c4f574860f743d4b90ff33c7ab41a9930fea8d26a22c2438f940c0",
+        "patches/emerald-seaglass/v3-0/PKM_EMR_PTBR_GOLPES_INGLES.bps": "2433d764e01ab5fc01d25c4bdea23318e006d5eee92b6b5d6b113f4dd065fc8b"
+      }
+    },
+    {
+      "slug": "emerald-seaglass",
+      "version": "v3.0",
+      "post_id": "staging",
       "screenshots": [
         {
           "path": "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-1.webp",
