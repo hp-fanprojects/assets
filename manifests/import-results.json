@@ -2,6 +2,90 @@
   "schema": 1,
   "projects": [
     {
+      "slug": "advance-z",
+      "version": "v0.1.1",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/advance-z/v0-1-1/advance-z-gameplay-1.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Advance Z - rua de Lumiose City",
+          "source_url": "https://muse.ai/files/1502987699566961/1029412743558661/dqgre15ac5mypxcpq9it2c0z/advance-z-gameplay-1.webp"
+        },
+        {
+          "path": "screenshots/advance-z/v0-1-1/advance-z-gameplay-2.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Advance Z - capturando Pikachu com Fennekin",
+          "source_url": "https://muse.ai/files/1502987699566961/1493038396336332/beva7vmxpjk4gg6ekazfwu3e/advance-z-gameplay-2.webp"
+        },
+        {
+          "path": "screenshots/advance-z/v0-1-1/advance-z-gameplay-3.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Advance Z - mapa de Kalos em Santalune City",
+          "source_url": "https://muse.ai/files/1502987699566961/1527184589510964/ucab9ho1is8qe90t3mqy4el4/advance-z-gameplay-3.webp"
+        },
+        {
+          "path": "screenshots/advance-z/v0-1-1/advance-z-gameplay-4.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Advance Z - escolha do inicial Fennekin",
+          "source_url": "https://muse.ai/files/1502987699566961/1174273138724845/ook2cgo5mncagoil78yfq571/advance-z-gameplay-4.webp"
+        },
+        {
+          "path": "screenshots/advance-z/v0-1-1/advance-z-gameplay-5.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Advance Z - Vaniville Town",
+          "source_url": "https://muse.ai/files/1502987699566961/29348835494815633/g2ta99z7td3pd54jl93rwfjv/advance-z-gameplay-5.webp"
+        },
+        {
+          "path": "screenshots/advance-z/v0-1-1/advance-z-gameplay-6.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Advance Z - batalha contra Vivillon",
+          "source_url": "https://muse.ai/files/1502987699566961/1685161873338772/uj405fzp2ec64xi5udpc2eer/advance-z-gameplay-6.webp"
+        },
+        {
+          "path": "screenshots/advance-z/v0-1-1/advance-z-gameplay-7.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Advance Z - Pokémon-Amie com Pikachu",
+          "source_url": "https://muse.ai/files/1502987699566961/4665347933754015/7m8mtk28wwczpy3rklm8go3v/advance-z-gameplay-7.webp"
+        },
+        {
+          "path": "screenshots/advance-z/v0-1-1/advance-z-gameplay-8.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Advance Z - personalização do treinador",
+          "source_url": "https://muse.ai/files/1502987699566961/1168084719468580/jf6t99wf8q2tnvh895hxfvnj/advance-z-gameplay-8.webp"
+        },
+        {
+          "path": "screenshots/advance-z/v0-1-1/advance-z-gameplay-9.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Advance Z - iniciais de Kalos",
+          "source_url": "https://muse.ai/files/1502987699566961/2968645380170318/sadzp8asq9puf3xclnt7glzu/advance-z-gameplay-9.webp"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "d23251984a1ab97e742a97af092895442b40dcdad0c4737f20b086cf734fb33d",
+      "asset_sha256": {
+        "screenshots/advance-z/v0-1-1/advance-z-gameplay-1.webp": "fd48a28a566940559b36067ef510b2cc1d1f6f6074f8902628a34b5a91341492",
+        "screenshots/advance-z/v0-1-1/advance-z-gameplay-2.webp": "862323439999bc12b5b88394c24bdc92a124c70446f3d030377ea0152283aa25",
+        "screenshots/advance-z/v0-1-1/advance-z-gameplay-3.webp": "90a0967bb787faaca425768864994ebf0454362e8614ed89f0dfe8195c68b403",
+        "screenshots/advance-z/v0-1-1/advance-z-gameplay-4.webp": "d98e5569c7188e576dbf687c52e05a40b8273c6fe8d22340832ef860128dcb67",
+        "screenshots/advance-z/v0-1-1/advance-z-gameplay-5.webp": "0f0235170827a5312d206190fa951a95d53f30dd3ed7900cf40af54782b88782",
+        "screenshots/advance-z/v0-1-1/advance-z-gameplay-6.webp": "66a97991334a8b585385291680811b0bad57413f949aea9dbac059ae64d45ebe",
+        "screenshots/advance-z/v0-1-1/advance-z-gameplay-7.webp": "3d0ad3518efca494477dcad8f8a52b2f58208979730ae9eb8f5e575b0703366a",
+        "screenshots/advance-z/v0-1-1/advance-z-gameplay-8.webp": "e115250f1436ccdf3ff1f0e1614dbf74c6d2e4b67b6d71e2308596660d15f665",
+        "screenshots/advance-z/v0-1-1/advance-z-gameplay-9.webp": "185f69a312c81f4f881e7b3f06e84638a31e94eb37a0c36de50f4e2ccf0752b1"
+      }
+    },
+    {
       "slug": "anime-version",
       "version": "v3.0.1",
       "post_id": "staging",
