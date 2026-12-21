@@ -859,6 +859,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/d30a22c7d0faa4bae5317c6d7517acbcd69e1980/patches/prism/v0-95-254/pokeprism-v0.95.0254.bps"
         }
       ]
+    },
+    "ghost-grey": {
+      "editions": [
+        {
+          "edition_id": "padrao",
+          "version": "v1.0.5",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "f873f74c8db391383aa82a515a33520c3bc1bd30e4013d3883f5fe54fd1c3478",
+          "source_url": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed (USA) Rev. 0",
+          "language": "en",
+          "edition": "Inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/7540fea5b8c1e19576407a80d2f1a141c6b29598/patches/ghost-grey/v1-0-5/GhostGrey.bps"
+        }
+      ]
     }
   }
 }
