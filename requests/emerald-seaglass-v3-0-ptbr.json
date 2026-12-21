@@ -1,0 +1,42 @@
+{
+ "slug": "emerald-seaglass",
+ "version": "v3.0",
+ "platform": "GBA",
+ "screenshots": [],
+ "patches": [
+  {
+   "edition_id": "portugues-golpes-traduzidos",
+   "format": "bps",
+   "filename": "PKM_EMR_PTBR_GOLPES_PORTUGUES.bps",
+   "url": "https://muse.ai/files/1502987699566961/2412077782884118/wfseg8k9tw587yhqlhkb2fc6/PKM_EMR_PTBR_GOLPES_PORTUGUES.bps",
+   "expected_sha256": "e007a21321c4f574860f743d4b90ff33c7ab41a9930fea8d26a22c2438f940c0",
+   "expected_bytes": 7181392,
+   "edition_name": "Português, golpes traduzidos",
+   "base_crc32": "1f1c08fb",
+   "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+   "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+   "language": "pt-BR",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://ko-fi.com/s/4a1535f351",
+   "current": true
+  },
+  {
+   "edition_id": "portugues-golpes-ingles",
+   "format": "bps",
+   "filename": "PKM_EMR_PTBR_GOLPES_INGLES.bps",
+   "url": "https://muse.ai/files/1502987699566961/2085494048778706/s4vrw4xcek16jxpaf488uxxc/PKM_EMR_PTBR_GOLPES_INGLES.bps",
+   "expected_sha256": "2433d764e01ab5fc01d25c4bdea23318e006d5eee92b6b5d6b113f4dd065fc8b",
+   "expected_bytes": 7181443,
+   "edition_name": "Português, golpes em inglês",
+   "base_crc32": "1f1c08fb",
+   "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+   "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+   "language": "pt-BR",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://ko-fi.com/s/4a1535f351",
+   "current": true
+  }
+ ]
+}
