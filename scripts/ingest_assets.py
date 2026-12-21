@@ -286,8 +286,8 @@ def compose_cover(j, slug, version, r):
     if "screenshot_index" in c:
         n=c["screenshot_index"]
         check(type(n) is int and 1<=n<=len(j.get("screenshots",[])),"Invalid title screen index")
-        source=ROOT/"screenshots"/slug/version/f"{n:02d}.webp"
-        check(any(x["path"]==str(source.relative_to(ROOT)) for x in r["screenshots"]),"Title screen import failed")
+        check(n<=len(r["screenshots"]),"Title screen import failed")
+        source=ROOT/r["screenshots"][n-1]["path"]
     else:
         source=ROOT/c["local_path"]
         check(source.resolve().is_relative_to((ROOT/"screenshots"/slug/version).resolve()),"Title screen must belong to project/version")
@@ -337,7 +337,9 @@ def stage():
             if not public_screenshot(s):
                 r["pending"].append(f"screenshot-{n}: public source missing or restricted"); continue
             try:
-                dst=ROOT/"screenshots"/slug/version/f"{n:02d}.webp"
+                shot_name=s.get("filename") or f"{n:02d}.webp"
+                check(isinstance(shot_name,str) and re.fullmatch(r"[a-z0-9][a-z0-9-]*\.webp",shot_name),"Invalid screenshot filename")
+                dst=ROOT/"screenshots"/slug/version/shot_name
                 if dst.exists():
                     with Image.open(dst) as cached:
                         cached.load()
@@ -348,7 +350,6 @@ def stage():
                 im=Image.open(BytesIO(raw))
                 check(im.format in ("PNG","WEBP","JPEG") and im.width<=4096 and im.height<=4096,"Invalid image")
                 im.load()
-                dst=ROOT/"screenshots"/slug/version/f"{n:02d}.webp"
                 dst.parent.mkdir(parents=True,exist_ok=True)
                 im.save(dst,"WEBP",lossless=True)
                 r["screenshots"].append({"path":str(dst.relative_to(ROOT)),"width":im.width,"height":im.height,"alt":s["alt"],"source_url":s["url"]})
