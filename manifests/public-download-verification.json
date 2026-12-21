@@ -27,6 +27,14 @@
     "bytes": 26489729,
     "sha256": "9b321914cf4acc22f6ef842cfab837a42d5ca031b76b88cb6a9d05818c8c04fa"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/6a6ab9ccc51cb96b4b51011412b06643d696c4c7/patches/emerald-seaglass/v3-0/PKM_EMR_PTBR_GOLPES_INGLES.bps": {
+    "bytes": 7181443,
+    "sha256": "2433d764e01ab5fc01d25c4bdea23318e006d5eee92b6b5d6b113f4dd065fc8b"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/6a6ab9ccc51cb96b4b51011412b06643d696c4c7/patches/emerald-seaglass/v3-0/PKM_EMR_PTBR_GOLPES_PORTUGUES.bps": {
+    "bytes": 7181392,
+    "sha256": "e007a21321c4f574860f743d4b90ff33c7ab41a9930fea8d26a22c2438f940c0"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/7540fea5b8c1e19576407a80d2f1a141c6b29598/patches/ghost-grey/v1-0-5/GhostGrey.bps": {
     "bytes": 10960811,
     "sha256": "f873f74c8db391383aa82a515a33520c3bc1bd30e4013d3883f5fe54fd1c3478"
