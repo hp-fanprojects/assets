@@ -82,6 +82,34 @@
           "height": 160,
           "alt": "Pokémon Anime Version - episódio 270, Gary",
           "source_url": "https://muse.ai/files/1502987699566961/1900288951145457/jsqqygsynboqfws0gpgfwun3/11.webp"
+        },
+        {
+          "path": "screenshots/anime-version/v3-0-1/12.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Anime Version - episódio 82, balão da Equipe Rocket",
+          "source_url": "https://muse.ai/files/1502987699566961/1160719000005969/ab9b7g2wo4c97cumwwy7rcl2/12.webp"
+        },
+        {
+          "path": "screenshots/anime-version/v3-0-1/13.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Anime Version - episódio 86, Butch e Cassidy",
+          "source_url": "https://muse.ai/files/1502987699566961/1011372511637440/5c3msomuz6y6iv5vvkdb7mlj/13.webp"
+        },
+        {
+          "path": "screenshots/anime-version/v3-0-1/14.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Anime Version - episódio 87, Onix de cristal",
+          "source_url": "https://muse.ai/files/1502987699566961/1943217907050504/k8azhp78gvjgg8xd8rd2me62/14.webp"
+        },
+        {
+          "path": "screenshots/anime-version/v3-0-1/15.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Anime Version - episódio 92, Magikarp evoluindo para Gyarados",
+          "source_url": "https://muse.ai/files/1502987699566961/1647011300560416/rkk860nnfahyd5fg6int5ucu/15.webp"
         }
       ],
       "patches": [
@@ -183,7 +211,7 @@
         }
       ],
       "pending": [],
-      "request_sha256": "34759388b9a17488f8cc7f8e92a573e5ff943f4ed93bb03d4bb9ae950cd699e7",
+      "request_sha256": "f994ef0cf52f175e68b76c3aa5c1146e41be1237994797026f341062ca3b8223",
       "asset_sha256": {
         "patches/anime-version/v3-0-1/Pokemon Anime Version v3.0.1 English (FireRed).bps": "9fcf9dae7ea847a1538429f82ae418bc6d5c5f02d1f52231411075e6e393b8c6",
         "patches/anime-version/v3-0-1/Pokemon Anime Version v3.0.1 (FireRed).bps": "cba6321dbc42b112bb3dd7dc15673d86a27c435d715fe129cedc9d30239e1e4f",
@@ -201,7 +229,11 @@
         "screenshots/anime-version/v3-0-1/08.webp": "34fca1afff48026f0cfc9b62fd804830fdb8e9037d827c94207dfdd1c36a7d33",
         "screenshots/anime-version/v3-0-1/09.webp": "e8022153743d07c83603504657757656957717a2056b81ab7974d3f2fc56b7fc",
         "screenshots/anime-version/v3-0-1/10.webp": "948c5d99602a12537d00cbe9c98605cd5e5233cea0d55bb10e74d8ffa65fa431",
-        "screenshots/anime-version/v3-0-1/11.webp": "a259a2479caed9ec3ce31141f52bcd3e83df17215272218361d6d04755d1c7d5"
+        "screenshots/anime-version/v3-0-1/11.webp": "a259a2479caed9ec3ce31141f52bcd3e83df17215272218361d6d04755d1c7d5",
+        "screenshots/anime-version/v3-0-1/12.webp": "537be46793e38deaa80faa6645cb315395a78885f297192e3fa89dd0a4d25099",
+        "screenshots/anime-version/v3-0-1/13.webp": "ff730d5287c61c76644da38e79d300568b4a84285ec66e328b22a4a5d4684077",
+        "screenshots/anime-version/v3-0-1/14.webp": "daf6fa0586fe34d3248394bf858ef8a953e21dea938e81162a0967200b1c52b5",
+        "screenshots/anime-version/v3-0-1/15.webp": "a025322fa96637a42369efef74808989dac747e7b06216d10ecf050c6512873e"
       }
     },
     {
