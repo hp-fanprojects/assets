@@ -979,6 +979,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/92021e164e47fc190168ce18657c3bb9d420683f/patches/anime-version/v3-0-1/Pokemon%20Anime%20Version%20v3.0.1%20Espanol%20%28FireRed%29.bps"
         }
       ]
+    },
+    "emerald-seaglass": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v3.0",
+          "platform": "GBA",
+          "format": "ips",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "fd94e9494fa113dcd0163c25b5eb27f777914183802925d24357a7f4101549fe",
+          "source_url": "https://ko-fi.com/s/4a1535f351",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/246a7106d2810655a7e14455cd1597e1aef4c3fc/patches/emerald-seaglass/v3-0/EmeraldSeaglass_v3.0.ips"
+        }
+      ]
     }
   }
 }
