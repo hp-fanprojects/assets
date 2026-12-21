@@ -1,0 +1,80 @@
+{
+ "slug": "advance-z",
+ "version": "v0.1.1",
+ "platform": "GBA",
+ "screenshots": [
+  {
+   "url": "https://muse.ai/files/1502987699566961/1029412743558661/dqgre15ac5mypxcpq9it2c0z/advance-z-gameplay-1.webp",
+   "alt": "Pokémon Advance Z - rua de Lumiose City",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-advance-z",
+   "filename": "advance-z-gameplay-1.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1493038396336332/beva7vmxpjk4gg6ekazfwu3e/advance-z-gameplay-2.webp",
+   "alt": "Pokémon Advance Z - capturando Pikachu com Fennekin",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-advance-z",
+   "filename": "advance-z-gameplay-2.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1527184589510964/ucab9ho1is8qe90t3mqy4el4/advance-z-gameplay-3.webp",
+   "alt": "Pokémon Advance Z - mapa de Kalos em Santalune City",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-advance-z",
+   "filename": "advance-z-gameplay-3.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1174273138724845/ook2cgo5mncagoil78yfq571/advance-z-gameplay-4.webp",
+   "alt": "Pokémon Advance Z - escolha do inicial Fennekin",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-advance-z",
+   "filename": "advance-z-gameplay-4.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/29348835494815633/g2ta99z7td3pd54jl93rwfjv/advance-z-gameplay-5.webp",
+   "alt": "Pokémon Advance Z - Vaniville Town",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-advance-z",
+   "filename": "advance-z-gameplay-5.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1685161873338772/uj405fzp2ec64xi5udpc2eer/advance-z-gameplay-6.webp",
+   "alt": "Pokémon Advance Z - batalha contra Vivillon",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-advance-z",
+   "filename": "advance-z-gameplay-6.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/4665347933754015/7m8mtk28wwczpy3rklm8go3v/advance-z-gameplay-7.webp",
+   "alt": "Pokémon Advance Z - Pokémon-Amie com Pikachu",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-advance-z",
+   "filename": "advance-z-gameplay-7.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1168084719468580/jf6t99wf8q2tnvh895hxfvnj/advance-z-gameplay-8.webp",
+   "alt": "Pokémon Advance Z - personalização do treinador",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-advance-z",
+   "filename": "advance-z-gameplay-8.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/2968645380170318/sadzp8asq9puf3xclnt7glzu/advance-z-gameplay-9.webp",
+   "alt": "Pokémon Advance Z - iniciais de Kalos",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-advance-z",
+   "filename": "advance-z-gameplay-9.webp"
+  }
+ ],
+ "patches": []
+}
