@@ -2583,6 +2583,146 @@
     },
     {
       "slug": "prism",
+      "version": "v0.95-254",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/prism/v0-95-254/01.webp",
+          "width": 178,
+          "height": 163,
+          "alt": "Pokémon Prism - personalização do personagem",
+          "source_url": "https://muse.ai/files/1502987699566961/1919481146156287/ne28va752aca4ba4xgtpatgu/01.webp"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254/02.webp",
+          "width": 9,
+          "height": 163,
+          "alt": "Pokémon Prism - cidade nevada de Naljo",
+          "source_url": "https://muse.ai/files/1502987699566961/1466822485154185/d4coxm9w1epmow7bs9p19tvy/02.webp"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254/03.webp",
+          "width": 178,
+          "height": 163,
+          "alt": "Pokémon Prism - Magmortar selvagem usando Miasma",
+          "source_url": "https://muse.ai/files/1502987699566961/1516686087052730/ysq2psmicpxp1saskzu6njnv/03.webp"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254/04.webp",
+          "width": 178,
+          "height": 163,
+          "alt": "Pokémon Prism - trecho jogando como o Pokémon",
+          "source_url": "https://muse.ai/files/1502987699566961/1756346402588080/jbse8jg78wik8nesvtchglly/04.webp"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254/05.webp",
+          "width": 178,
+          "height": 163,
+          "alt": "Pokémon Prism - Espo Clearing",
+          "source_url": "https://muse.ai/files/1502987699566961/1105141149251013/epli3zkak8ziqje02l6j8sf8/05.webp"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254/06.webp",
+          "width": 9,
+          "height": 163,
+          "alt": "Pokémon Prism - Wailord selvagem apareceu",
+          "source_url": "https://muse.ai/files/1502987699566961/2441260859976586/8o4pdd4qblg5gm9l6et61mm1/06.webp"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254/07.webp",
+          "width": 178,
+          "height": 163,
+          "alt": "Pokémon Prism - tela de status com 20 insígnias",
+          "source_url": "https://muse.ai/files/1502987699566961/1172052095523506/p96j1fkjnw9ly86b1hjnnhm9/07.webp"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254/08.webp",
+          "width": 178,
+          "height": 94,
+          "alt": "Pokémon Prism - Misdreavus usando Noise Pulse",
+          "source_url": "https://muse.ai/files/1502987699566961/2503075440496835/hnn7m71cx0vv4w58ilqbrvgs/08.webp"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254/09.webp",
+          "width": 9,
+          "height": 94,
+          "alt": "Pokémon Prism - vila em Naljo",
+          "source_url": "https://muse.ai/files/1502987699566961/29949807144614355/denjqaewa1cegykvaytk9shf/09.webp"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254/10.webp",
+          "width": 178,
+          "height": 94,
+          "alt": "Pokémon Prism - estacionamento da cidade",
+          "source_url": "https://muse.ai/files/1502987699566961/1549891750326695/727ev69jzul8j1zpsv95z6mq/10.webp"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254/11.webp",
+          "width": 178,
+          "height": 163,
+          "alt": "Pokémon Prism - diálogo em caverna",
+          "source_url": "https://muse.ai/files/1502987699566961/1927780291867400/ir2ogzr92oc4jfi1tsszac3z/11.webp"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254/12.webp",
+          "width": 9,
+          "height": 163,
+          "alt": "Pokémon Prism - encontro com humanos na floresta",
+          "source_url": "https://muse.ai/files/1502987699566961/1080545251722608/8x9phw7is0lxtbvi827qzjcb/12.webp"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254/13.webp",
+          "width": 178,
+          "height": 163,
+          "alt": "Pokémon Prism - explorando área rochosa",
+          "source_url": "https://muse.ai/files/1502987699566961/1569929468497261/oepvzl5lrgc1pdzobu920v7m/13.webp"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254/14.webp",
+          "width": 178,
+          "height": 163,
+          "alt": "Pokémon Prism - Zapdos selvagem apareceu",
+          "source_url": "https://muse.ai/files/1502987699566961/2266580930616581/rh6wk9zvcdy03qk1g4kpz9g5/14.webp"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254/15.webp",
+          "width": 9,
+          "height": 163,
+          "alt": "Pokémon Prism - rota verde de Naljo",
+          "source_url": "https://muse.ai/files/1502987699566961/1482947780528600/cig5krdd5altpa83lqrsh73j/15.webp"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254/16.webp",
+          "width": 178,
+          "height": 163,
+          "alt": "Pokémon Prism - batalha contra Laura e seu Scizor",
+          "source_url": "https://muse.ai/files/1502987699566961/1704359451419130/u5mket8iebybvg2bn9gxbqwn/16.webp"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "601bbbdd9aa5bfa201eb1acd89be8a6465dec520b61d9ca04fa6ea755c94bd76",
+      "asset_sha256": {
+        "screenshots/prism/v0-95-254/01.webp": "ac2302ffcccd02a267f1b5dec209291e50cb6d673cdda0e1ffced90ff71a5aad",
+        "screenshots/prism/v0-95-254/02.webp": "6636f0fca46476c94bc8ba477aa036ddac80276cb20310fcaf683ac25210dc63",
+        "screenshots/prism/v0-95-254/03.webp": "98a3bf8dda417e0c1604031b0515da80d0f1746bd8b6d6e8a24b8317a322e2bc",
+        "screenshots/prism/v0-95-254/04.webp": "151a972c1394403a67992b82abe99eff86334ad0625c35eabbab23323b15d5c8",
+        "screenshots/prism/v0-95-254/05.webp": "378fb0c41687ba1df3bc5d7881c15540899c10e4b581df9ae622acfb0965789c",
+        "screenshots/prism/v0-95-254/06.webp": "29e6362c28f8328131d160b87a62a76dee7d9cfbb940f494cd678154e22f002a",
+        "screenshots/prism/v0-95-254/07.webp": "d7b5e870f42507023eb2a5f339626c35d942f36ad5754ead311171736550fa3d",
+        "screenshots/prism/v0-95-254/08.webp": "eeb0953b8aa1f9a510e3e4d4999533fbd09831d01d27300c86eb593d5886e5d7",
+        "screenshots/prism/v0-95-254/09.webp": "f8152c7769b4b8824f3fed58b5cddbff0401e0c7f278c0f934eaa572de374a1d",
+        "screenshots/prism/v0-95-254/10.webp": "5ce2094991ac57fd7161ffdb57f095621b4403851bbf1d1d5b7009558a0ff21f",
+        "screenshots/prism/v0-95-254/11.webp": "b07c0f339f0b9ed5f4628709b373c02a0b67cf5f323dc69b2a94b35dcdc9fcfc",
+        "screenshots/prism/v0-95-254/12.webp": "5faf79d57b1d7df70cde8d0bd43468920660d227b0eab9e7b0ce5d9ac5433298",
+        "screenshots/prism/v0-95-254/13.webp": "8da8575beb59f85459ac264ea7db8440aea92e10e5716c72eafff8926b0f8495",
+        "screenshots/prism/v0-95-254/14.webp": "b07c0f339f0b9ed5f4628709b373c02a0b67cf5f323dc69b2a94b35dcdc9fcfc",
+        "screenshots/prism/v0-95-254/15.webp": "5faf79d57b1d7df70cde8d0bd43468920660d227b0eab9e7b0ce5d9ac5433298",
+        "screenshots/prism/v0-95-254/16.webp": "8da8575beb59f85459ac264ea7db8440aea92e10e5716c72eafff8926b0f8495"
+      }
+    },
+    {
+      "slug": "prism",
       "version": "v0.95-254-galeria",
       "post_id": "staging",
       "screenshots": [
