@@ -39,6 +39,14 @@
     "bytes": 10960811,
     "sha256": "f873f74c8db391383aa82a515a33520c3bc1bd30e4013d3883f5fe54fd1c3478"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/86eacb09ae51ead6e38500da4c51002c6a1291d9/patches/advance-z/v0-1-1/pokemon-advance-z-v0.1.0-english.bps": {
+    "bytes": 18415273,
+    "sha256": "01671149354b820d60b2b913d2920ba93a19cab05dead5b7aac0c8411f38d6ac"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/86eacb09ae51ead6e38500da4c51002c6a1291d9/patches/advance-z/v0-1-1/pokemon-advance-z-v0.1.1-french.bps": {
+    "bytes": 18561490,
+    "sha256": "6b2b4a4c2d3d59dbbc50a41f2b9b0545eef38aefc8f2ba9c5f9e4e96baeb1d39"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/92021e164e47fc190168ce18657c3bb9d420683f/patches/anime-version/v3-0-1/Pokemon%20Anime%20Version%20v3.0.1%20%28FireRed%29.bps": {
     "bytes": 25509827,
     "sha256": "cba6321dbc42b112bb3dd7dc15673d86a27c435d715fe129cedc9d30239e1e4f"
