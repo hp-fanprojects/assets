@@ -1,0 +1,82 @@
+{
+  "slug": "ghost-grey",
+  "version": "v1.0.5",
+  "platform": "GBA",
+  "screenshots": [
+    {
+      "url": "https://muse.ai/files/1502987699566961/1163858033113784/ba2racz15zu2rj2x8u0aiyho/01.gif",
+      "alt": "Pokémon Ghost Grey Version - tela de título",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1494515712105312/s6rciak0o92av245m6du78q5/02.gif",
+      "alt": "Pokémon Ghost Grey Version - exploração em Kanto decadente",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1741607720635915/6ouv6xdrhjfhgslrcibos1ko/03.webp",
+      "alt": "Pokémon Ghost Grey Version - batalha contra Giratina",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1959520101677696/tmneb31revj0f35qeuqd6y6e/04.webp",
+      "alt": "Pokémon Ghost Grey Version - sala assombrada",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1505130384911005/15i05jl5w5acys67o2yvzo7s/05.webp",
+      "alt": "Pokémon Ghost Grey Version - Pokédex do Rhysaurus",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1158126666983064/wqrytrhl0zjw5hg6cit0lvbm/06.webp",
+      "alt": "Pokémon Ghost Grey Version - diálogo com Erika, líder de Celidon",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1173742972062496/eg30whmehnctkocfcposcq0c/07.gif",
+      "alt": "Pokémon Ghost Grey Version - exploração em área nevada",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1824181548672739/1fa7c5gmzjl7nl778thyt50u/08.gif",
+      "alt": "Pokémon Ghost Grey Version - cena misteriosa",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    }
+  ],
+  "patches": [
+    {
+      "edition_id": "padrao",
+      "format": "bps",
+      "filename": "GhostGrey.bps",
+      "url": "https://muse.ai/files/1502987699566961/1971007983871804/nowy2upbb0jhi5k3uegulqa7/GhostGrey.bps",
+      "expected_sha256": "f873f74c8db391383aa82a515a33520c3bc1bd30e4013d3883f5fe54fd1c3478",
+      "expected_bytes": 10960811,
+      "base_crc32": "dd88761c",
+      "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+      "base_name": "Pokémon FireRed (USA) Rev. 0",
+      "language": "en",
+      "edition_name": "Inglês",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/",
+      "current": true
+    }
+  ]
+}
