@@ -27,6 +27,30 @@
     "bytes": 10960811,
     "sha256": "f873f74c8db391383aa82a515a33520c3bc1bd30e4013d3883f5fe54fd1c3478"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/92021e164e47fc190168ce18657c3bb9d420683f/patches/anime-version/v3-0-1/Pokemon%20Anime%20Version%20v3.0.1%20%28FireRed%29.bps": {
+    "bytes": 25509827,
+    "sha256": "cba6321dbc42b112bb3dd7dc15673d86a27c435d715fe129cedc9d30239e1e4f"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/92021e164e47fc190168ce18657c3bb9d420683f/patches/anime-version/v3-0-1/Pokemon%20Anime%20Version%20v3.0.1%20English%20%28FireRed%29.bps": {
+    "bytes": 26292038,
+    "sha256": "9fcf9dae7ea847a1538429f82ae418bc6d5c5f02d1f52231411075e6e393b8c6"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/92021e164e47fc190168ce18657c3bb9d420683f/patches/anime-version/v3-0-1/Pokemon%20Anime%20Version%20v3.0.1%20Espanol%20%28FireRed%29.bps": {
+    "bytes": 26890065,
+    "sha256": "7b0c4ccd9e2f1a5bcd6a0023c710f01250f21cd6eb96c6ea8a01d31dba2221ba"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/92021e164e47fc190168ce18657c3bb9d420683f/patches/anime-version/v3-0-1/Pokemon%20Anime%20Version%20v3.0.1%20Francais%20%28FireRed%29.bps": {
+    "bytes": 27069171,
+    "sha256": "6ce7f9147978081c6e8aa15a673f6d3decec6c46a6af99245c5f1e70ad44da8d"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/92021e164e47fc190168ce18657c3bb9d420683f/patches/anime-version/v3-0-1/Pokemon%20Anime%20Version%20v3.0.1%20Italiano%20%28FireRed%29.bps": {
+    "bytes": 26897304,
+    "sha256": "8d0888c32384560b8e54c7d0c7f56f0c5f86d02bc905211bcfb8d793ce7b2a10"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/92021e164e47fc190168ce18657c3bb9d420683f/patches/anime-version/v3-0-1/Pokemon%20Anime%20Version%20v3.0.1%20Portugues%20%28FireRed%29.bps": {
+    "bytes": 26771752,
+    "sha256": "8339d620796f6ed1b1afad0cf29fa1cdab627a2d99029227d907338201794978"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/92b2fe6726b3e66482ab532f00b3ee65c03c28fb/patches/gaia/v3-2/pokemon_gaia_v3.2.ups": {
     "bytes": 25656435,
     "sha256": "237bf324b3897512c4c1726b37fd4c6db7c6698726a1dd5ea38eff5fb60290f9"
