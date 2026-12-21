@@ -2583,6 +2583,146 @@
     },
     {
       "slug": "prism",
+      "version": "v0.95-254-galeria",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/01.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - personalização do personagem",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,184,2&w=480&h=432&fit=fill&output=png"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/02.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - cidade nevada de Naljo",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,367,2&w=480&h=432&fit=fill&output=png"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/03.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - Magmortar selvagem usando Miasma",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,549,2&w=480&h=432&fit=fill&output=png"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/04.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - trecho jogando como o Pokémon",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,2,170&w=480&h=432&fit=fill&output=png"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/05.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - Espo Clearing",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,184,170&w=480&h=432&fit=fill&output=png"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/06.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - Wailord selvagem apareceu",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,367,170&w=480&h=432&fit=fill&output=png"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/07.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - tela de status com 20 insígnias",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,549,170&w=480&h=432&fit=fill&output=png"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/08.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - Misdreavus usando Noise Pulse",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,2,338&w=480&h=432&fit=fill&output=png"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/09.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - vila em Naljo",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,367,338&w=480&h=432&fit=fill&output=png"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/10.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - estacionamento da cidade",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,549,338&w=480&h=432&fit=fill&output=png"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/11.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - diálogo em caverna",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,2,505&w=480&h=432&fit=fill&output=png"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/12.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - encontro com humanos na floresta",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,367,505&w=480&h=432&fit=fill&output=png"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/13.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - explorando área rochosa",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,549,505&w=480&h=432&fit=fill&output=png"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/14.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - Zapdos selvagem apareceu",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,2,673&w=480&h=432&fit=fill&output=png"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/15.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - rota verde de Naljo",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,367,673&w=480&h=432&fit=fill&output=png"
+        },
+        {
+          "path": "screenshots/prism/v0-95-254-galeria/16.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Prism - batalha contra Laura e seu Scizor",
+          "source_url": "https://images.weserv.nl/?url=blogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgbb9mb_FKhBNxdLZGGmm0W0KMMTnLjsfsI1niT06zDZUusxaxcuSHgjfqP0ZbACrMfjUQBXieJdz7eJbtMOeeb-MrmouV89VaaiDxCj8jZn-4bMWNbzgpm0n_RjlzEzUAl6yApYyMSPACaEEyH2iXo2GIWH7thBLwRGutfzM3dpsJPNT0fq1HUSqgTeI_N%2Fs1600%2FBAIXAR-POKEMON-PRISM-2024-ROM-HACK-GBC-HACKROM-PREVIEW-GAMEPLAY.png&precrop=178,163,549,673&w=480&h=432&fit=fill&output=png"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "21e62cba7e8bc55080e90a1036297db0b751577dce41f876b4b59947d1e4bb75",
+      "asset_sha256": {
+        "screenshots/prism/v0-95-254-galeria/01.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb",
+        "screenshots/prism/v0-95-254-galeria/02.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb",
+        "screenshots/prism/v0-95-254-galeria/03.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb",
+        "screenshots/prism/v0-95-254-galeria/04.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb",
+        "screenshots/prism/v0-95-254-galeria/05.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb",
+        "screenshots/prism/v0-95-254-galeria/06.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb",
+        "screenshots/prism/v0-95-254-galeria/07.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb",
+        "screenshots/prism/v0-95-254-galeria/08.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb",
+        "screenshots/prism/v0-95-254-galeria/09.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb",
+        "screenshots/prism/v0-95-254-galeria/10.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb",
+        "screenshots/prism/v0-95-254-galeria/11.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb",
+        "screenshots/prism/v0-95-254-galeria/12.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb",
+        "screenshots/prism/v0-95-254-galeria/13.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb",
+        "screenshots/prism/v0-95-254-galeria/14.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb",
+        "screenshots/prism/v0-95-254-galeria/15.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb",
+        "screenshots/prism/v0-95-254-galeria/16.webp": "dc5992790487500f269dbe718351a9bfaefce47fba1c03cf9a2b26b1c8bd4acb"
+      }
+    },
+    {
+      "slug": "prism",
       "version": "v0.95-254",
       "post_id": "staging",
       "screenshots": [
