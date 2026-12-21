@@ -177,6 +177,96 @@
       "post_id": "staging",
       "screenshots": [
         {
+          "path": "screenshots/ghost-grey/v1-0-5/01.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Ghost Grey Version - tela de título",
+          "source_url": "https://muse.ai/files/1502987699566961/2310240542871569/03vkgqnoxkyii7798ycsk9ni/01.webp"
+        },
+        {
+          "path": "screenshots/ghost-grey/v1-0-5/02.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Ghost Grey Version - exploração em Kanto decadente",
+          "source_url": "https://muse.ai/files/1502987699566961/2232553094010659/b0cch29zqsz4rut45t2etlmf/02.webp"
+        },
+        {
+          "path": "screenshots/ghost-grey/v1-0-5/03.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Ghost Grey Version - batalha contra Giratina",
+          "source_url": "https://muse.ai/files/1502987699566961/1482364167430770/aobm2gknr5jh2cbnumhix4mp/03.webp"
+        },
+        {
+          "path": "screenshots/ghost-grey/v1-0-5/04.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Ghost Grey Version - sala assombrada",
+          "source_url": "https://muse.ai/files/1502987699566961/2235141020691173/2zbshc59wl45ae94bvbk6one/04.webp"
+        },
+        {
+          "path": "screenshots/ghost-grey/v1-0-5/05.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Ghost Grey Version - Pokédex do Rhysaurus",
+          "source_url": "https://muse.ai/files/1502987699566961/3784870028334740/gy3ik8mblvi2cwporh915n5h/05.webp"
+        },
+        {
+          "path": "screenshots/ghost-grey/v1-0-5/06.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Ghost Grey Version - diálogo com Erika, líder de Celidon",
+          "source_url": "https://muse.ai/files/1502987699566961/1907672163706436/dscg756jpt7gb1nkqdkxh93h/06.webp"
+        },
+        {
+          "path": "screenshots/ghost-grey/v1-0-5/07.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Ghost Grey Version - exploração em área nevada",
+          "source_url": "https://muse.ai/files/1502987699566961/4636466446599998/ffc83vkw4loaaqaegqt1uao1/07.webp"
+        },
+        {
+          "path": "screenshots/ghost-grey/v1-0-5/08.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Ghost Grey Version - cena misteriosa",
+          "source_url": "https://muse.ai/files/1502987699566961/1486319517036997/xp9mfm5uobh56qo2qiy9xm96/08.webp"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "9e127b1bc2aadaadf1ce4f39358df0226b759e537cf53661e5b40b80f608753b",
+      "asset_sha256": {
+        "screenshots/ghost-grey/v1-0-5/01.webp": "715b96ad2bfdbcd80a110c33fe5eca7b7d70afd47b8e2057248552a13b43b40e",
+        "screenshots/ghost-grey/v1-0-5/02.webp": "01f482e9624d341da011db810d1373f47ac3aaad2730cdb0b6771484613dfe22",
+        "screenshots/ghost-grey/v1-0-5/03.webp": "d7235d40a3c19c6bd2187d899768683a034c9ac98e143d76ec643a4c75abfff9",
+        "screenshots/ghost-grey/v1-0-5/04.webp": "a587add84f5f9003749d5f6c7bacbe3f6b56d5ed39e2fa508125b8784321ac0e",
+        "screenshots/ghost-grey/v1-0-5/05.webp": "8be15cb575d79d07a17d4a6abb498aeef5bea5e4eeab4afc7750ddaabc6b0766",
+        "screenshots/ghost-grey/v1-0-5/06.webp": "66adc5ea1512692a25a80530aadbbfa7585f3812b857167b830f889bea8b19bb",
+        "screenshots/ghost-grey/v1-0-5/07.webp": "7d07294da2ee080eee3ce3d3fa951ae6a489d360a358e70c722852da4ce32c9c",
+        "screenshots/ghost-grey/v1-0-5/08.webp": "4b9cf5dbddb105e84690c364332518929e824996eea954b305d534bb277702b2"
+      }
+    },
+    {
+      "slug": "ghost-grey",
+      "version": "v1.0.5",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/ghost-grey/v1-0-5/01.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Ghost Grey Version - tela de título",
+          "source_url": "https://muse.ai/files/1502987699566961/1163858033113784/ba2racz15zu2rj2x8u0aiyho/01.gif"
+        },
+        {
+          "path": "screenshots/ghost-grey/v1-0-5/02.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Ghost Grey Version - exploração em Kanto decadente",
+          "source_url": "https://muse.ai/files/1502987699566961/1494515712105312/s6rciak0o92av245m6du78q5/02.gif"
+        },
+        {
           "path": "screenshots/ghost-grey/v1-0-5/03.webp",
           "width": 240,
           "height": 160,
@@ -203,6 +293,20 @@
           "height": 160,
           "alt": "Pokémon Ghost Grey Version - diálogo com Erika, líder de Celidon",
           "source_url": "https://muse.ai/files/1502987699566961/1158126666983064/wqrytrhl0zjw5hg6cit0lvbm/06.webp"
+        },
+        {
+          "path": "screenshots/ghost-grey/v1-0-5/07.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Ghost Grey Version - exploração em área nevada",
+          "source_url": "https://muse.ai/files/1502987699566961/1173742972062496/eg30whmehnctkocfcposcq0c/07.gif"
+        },
+        {
+          "path": "screenshots/ghost-grey/v1-0-5/08.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Ghost Grey Version - cena misteriosa",
+          "source_url": "https://muse.ai/files/1502987699566961/1824181548672739/1fa7c5gmzjl7nl778thyt50u/08.gif"
         }
       ],
       "patches": [
@@ -223,19 +327,18 @@
           "edition": "Inglês"
         }
       ],
-      "pending": [
-        "screenshot-1: Invalid image",
-        "screenshot-2: Invalid image",
-        "screenshot-7: Invalid image",
-        "screenshot-8: Invalid image"
-      ],
+      "pending": [],
       "request_sha256": "6d0c65e2176e09cc7d012e757123d4482ef0d7ae136b6984a67116908a1cce65",
       "asset_sha256": {
         "patches/ghost-grey/v1-0-5/GhostGrey.bps": "f873f74c8db391383aa82a515a33520c3bc1bd30e4013d3883f5fe54fd1c3478",
+        "screenshots/ghost-grey/v1-0-5/01.webp": "715b96ad2bfdbcd80a110c33fe5eca7b7d70afd47b8e2057248552a13b43b40e",
+        "screenshots/ghost-grey/v1-0-5/02.webp": "01f482e9624d341da011db810d1373f47ac3aaad2730cdb0b6771484613dfe22",
         "screenshots/ghost-grey/v1-0-5/03.webp": "d7235d40a3c19c6bd2187d899768683a034c9ac98e143d76ec643a4c75abfff9",
         "screenshots/ghost-grey/v1-0-5/04.webp": "a587add84f5f9003749d5f6c7bacbe3f6b56d5ed39e2fa508125b8784321ac0e",
         "screenshots/ghost-grey/v1-0-5/05.webp": "8be15cb575d79d07a17d4a6abb498aeef5bea5e4eeab4afc7750ddaabc6b0766",
-        "screenshots/ghost-grey/v1-0-5/06.webp": "66adc5ea1512692a25a80530aadbbfa7585f3812b857167b830f889bea8b19bb"
+        "screenshots/ghost-grey/v1-0-5/06.webp": "66adc5ea1512692a25a80530aadbbfa7585f3812b857167b830f889bea8b19bb",
+        "screenshots/ghost-grey/v1-0-5/07.webp": "7d07294da2ee080eee3ce3d3fa951ae6a489d360a358e70c722852da4ce32c9c",
+        "screenshots/ghost-grey/v1-0-5/08.webp": "4b9cf5dbddb105e84690c364332518929e824996eea954b305d534bb277702b2"
       }
     },
     {
