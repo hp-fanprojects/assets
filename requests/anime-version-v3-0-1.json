@@ -1,0 +1,188 @@
+{
+  "slug": "anime-version",
+  "version": "v3.0.1",
+  "platform": "GBA",
+  "screenshots": [
+    {
+      "url": "https://muse.ai/files/1502987699566961/1725378039292702/ae6km6tvx3y8by4laq5jjxzp/01.webp",
+      "alt": "Pokémon Anime Version - menu inicial",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1540732431309446/92ee9p6eqqw2qgggxcv7kfxn/02.webp",
+      "alt": "Pokémon Anime Version - equipe de Ash",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/29916818667930116/wg2h8898zjdln05refuaeump/03.webp",
+      "alt": "Pokémon Anime Version - batalha contra Nidorina",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1546881865171264/32y7nba7l6c9f4pd4kpxktzx/04.webp",
+      "alt": "Pokémon Anime Version - golpes com dicas de efetividade",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/3498350447018110/mvg8672qybpnamfn99usa2or/05.webp",
+      "alt": "Pokémon Anime Version - montando em Rapidash",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1933728054464087/k9jvtp2gidwi2t8iadljv0ri/06.webp",
+      "alt": "Pokémon Anime Version - Journey Log do episódio 117",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1539908328026978/2j3f1wud2x8d7ezc83g6ak6p/07.webp",
+      "alt": "Pokémon Anime Version - episódio 46, Aerodactyl e Charizard",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1666702697788757/lf2vw2munik9c9degl0x31qf/08.webp",
+      "alt": "Pokémon Anime Version - episódio 84, Lapras",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1660340075419888/4p01bp9ednvdxcpt6j4gjh4p/09.webp",
+      "alt": "Pokémon Anime Version - episódio 117, Suicune",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1024377764078994/eno51wzz3ogtxqo8c9khe1fe/10.webp",
+      "alt": "Pokémon Anime Version - episódio 158, Whitney",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1900288951145457/jsqqygsynboqfws0gpgfwun3/11.webp",
+      "alt": "Pokémon Anime Version - episódio 270, Gary",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/"
+    }
+  ],
+  "patches": [
+    {
+      "edition_id": "english",
+      "format": "bps",
+      "filename": "Pokemon Anime Version v3.0.1 English (FireRed).bps",
+      "url": "https://muse.ai/files/1502987699566961/1184968030989850/5182nn4et1k6a7fkij6ymhb2/Pokemon_Anime_Version_v3.0.1_English__FireRed_.bps",
+      "expected_sha256": "9fcf9dae7ea847a1538429f82ae418bc6d5c5f02d1f52231411075e6e393b8c6",
+      "expected_bytes": 26292038,
+      "base_crc32": "dd88761c",
+      "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+      "base_name": "Pokémon FireRed (USA) Rev. 0",
+      "language": "en",
+      "edition_name": "Inglês",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/",
+      "current": true
+    },
+    {
+      "edition_id": "tieng-viet",
+      "format": "bps",
+      "filename": "Pokemon Anime Version v3.0.1 (FireRed).bps",
+      "url": "https://muse.ai/files/1502987699566961/4276049739359229/8ao6axty4hyxbhim7cyzxflx/Pokemon_Anime_Version_v3.0.1__FireRed_.bps",
+      "expected_sha256": "cba6321dbc42b112bb3dd7dc15673d86a27c435d715fe129cedc9d30239e1e4f",
+      "expected_bytes": 25509827,
+      "base_crc32": "dd88761c",
+      "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+      "base_name": "Pokémon FireRed (USA) Rev. 0",
+      "language": "vi",
+      "edition_name": "Tiếng Việt",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/",
+      "current": true
+    },
+    {
+      "edition_id": "portugues",
+      "format": "bps",
+      "filename": "Pokemon Anime Version v3.0.1 Portugues (FireRed).bps",
+      "url": "https://muse.ai/files/1502987699566961/1862887478289450/56bh28v79x05wq7xgmhbpr9z/Pokemon_Anime_Version_v3.0.1_Portugues__FireRed_.bps",
+      "expected_sha256": "8339d620796f6ed1b1afad0cf29fa1cdab627a2d99029227d907338201794978",
+      "expected_bytes": 26771752,
+      "base_crc32": "dd88761c",
+      "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+      "base_name": "Pokémon FireRed (USA) Rev. 0",
+      "language": "pt",
+      "edition_name": "Português",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/",
+      "current": true
+    },
+    {
+      "edition_id": "francais",
+      "format": "bps",
+      "filename": "Pokemon Anime Version v3.0.1 Francais (FireRed).bps",
+      "url": "https://muse.ai/files/1502987699566961/2180685669231721/d125wzs2nif4kcbklura8rfw/Pokemon_Anime_Version_v3.0.1_Francais__FireRed_.bps",
+      "expected_sha256": "6ce7f9147978081c6e8aa15a673f6d3decec6c46a6af99245c5f1e70ad44da8d",
+      "expected_bytes": 27069171,
+      "base_crc32": "dd88761c",
+      "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+      "base_name": "Pokémon FireRed (USA) Rev. 0",
+      "language": "fr",
+      "edition_name": "Français",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/",
+      "current": true
+    },
+    {
+      "edition_id": "italiano",
+      "format": "bps",
+      "filename": "Pokemon Anime Version v3.0.1 Italiano (FireRed).bps",
+      "url": "https://muse.ai/files/1502987699566961/4202312089900671/4rbey3vv7d5onwrc8k1pj494/Pokemon_Anime_Version_v3.0.1_Italiano__FireRed_.bps",
+      "expected_sha256": "8d0888c32384560b8e54c7d0c7f56f0c5f86d02bc905211bcfb8d793ce7b2a10",
+      "expected_bytes": 26897304,
+      "base_crc32": "dd88761c",
+      "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+      "base_name": "Pokémon FireRed (USA) Rev. 0",
+      "language": "it",
+      "edition_name": "Italiano",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/",
+      "current": true
+    },
+    {
+      "edition_id": "espanol",
+      "format": "bps",
+      "filename": "Pokemon Anime Version v3.0.1 Espanol (FireRed).bps",
+      "url": "https://muse.ai/files/1502987699566961/1149275934575227/im7k5716ver2oz9nooogt0fj/Pokemon_Anime_Version_v3.0.1_Espanol__FireRed_.bps",
+      "expected_sha256": "7b0c4ccd9e2f1a5bcd6a0023c710f01250f21cd6eb96c6ea8a01d31dba2221ba",
+      "expected_bytes": 26890065,
+      "base_crc32": "dd88761c",
+      "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+      "base_name": "Pokémon FireRed (USA) Rev. 0",
+      "language": "es",
+      "edition_name": "Español",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://tekcafe.vn/noi-bat/pokemon-anime-version/",
+      "current": true
+    }
+  ]
+}
