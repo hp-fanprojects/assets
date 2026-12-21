@@ -23,6 +23,10 @@
     "bytes": 26489729,
     "sha256": "9b321914cf4acc22f6ef842cfab837a42d5ca031b76b88cb6a9d05818c8c04fa"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/7540fea5b8c1e19576407a80d2f1a141c6b29598/patches/ghost-grey/v1-0-5/GhostGrey.bps": {
+    "bytes": 10960811,
+    "sha256": "f873f74c8db391383aa82a515a33520c3bc1bd30e4013d3883f5fe54fd1c3478"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/92b2fe6726b3e66482ab532f00b3ee65c03c28fb/patches/gaia/v3-2/pokemon_gaia_v3.2.ups": {
     "bytes": 25656435,
     "sha256": "237bf324b3897512c4c1726b37fd4c6db7c6698726a1dd5ea38eff5fb60290f9"
