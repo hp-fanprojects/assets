@@ -1031,6 +1031,42 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/6a6ab9ccc51cb96b4b51011412b06643d696c4c7/patches/emerald-seaglass/v3-0/PKM_EMR_PTBR_GOLPES_INGLES.bps"
         }
       ]
+    },
+    "advance-z": {
+      "editions": [
+        {
+          "edition_id": "francais",
+          "version": "v0.1.1",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "6b2b4a4c2d3d59dbbc50a41f2b9b0545eef38aefc8f2ba9c5f9e4e96baeb1d39",
+          "source_url": "https://www.hackdex.app/hack/pokemon-advance-z",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "fr",
+          "edition": "Français",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/86eacb09ae51ead6e38500da4c51002c6a1291d9/patches/advance-z/v0-1-1/pokemon-advance-z-v0.1.1-french.bps"
+        },
+        {
+          "edition_id": "english",
+          "version": "v0.1.1",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "01671149354b820d60b2b913d2920ba93a19cab05dead5b7aac0c8411f38d6ac",
+          "source_url": "https://www.hackdex.app/hack/pokemon-advance-z",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "English",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/86eacb09ae51ead6e38500da4c51002c6a1291d9/patches/advance-z/v0-1-1/pokemon-advance-z-v0.1.0-english.bps"
+        }
+      ]
     }
   }
 }
