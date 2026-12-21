@@ -839,6 +839,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/f0d40eb42728ad5ce7eded5b66b28db1604cfe54/patches/super-light-platinum-ultimate/v2-5/SLPUltimate-Ingles.bps"
         }
       ]
+    },
+    "prism": {
+      "editions": [
+        {
+          "edition_id": "standard",
+          "version": "v0.95-254",
+          "platform": "GBC",
+          "format": "bps",
+          "base_sha256": "fdcc3c8c43813cf8731fc037d2a6d191bac75439c34b24ba1c27526e6acdc8a2",
+          "patch_sha256": "6d16de6fe088cfa2226fc91e8ebf8a0fca594700bc5b8dff85423ce34e3926fb",
+          "source_url": "https://midias.heypikachu.com/2024/05/pokemon-prism.html",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Crystal (USA, Europe) Rev. 1",
+          "language": "en",
+          "edition": "Inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/d30a22c7d0faa4bae5317c6d7517acbcd69e1980/patches/prism/v0-95-254/pokeprism-v0.95.0254.bps"
+        }
+      ]
     }
   }
 }
