@@ -254,84 +254,84 @@
       "post_id": "staging",
       "screenshots": [
         {
-          "path": "screenshots/emerald-seaglass/v3-0/01.webp",
+          "path": "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-1.webp",
           "width": 240,
           "height": 160,
           "alt": "Pokémon Emerald Seaglass - Littleroot Town no visual novo",
           "source_url": "https://muse.ai/files/1502987699566961/1752921139501372/a95zph1mh4vvbsjba9k4jbtn/01.webp"
         },
         {
-          "path": "screenshots/emerald-seaglass/v3-0/02.webp",
+          "path": "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-2.webp",
           "width": 240,
           "height": 160,
           "alt": "Pokémon Emerald Seaglass - May em Littleroot",
           "source_url": "https://muse.ai/files/1502987699566961/1193239959924426/e8hi653yvs89dku1nlqzrypl/02.webp"
         },
         {
-          "path": "screenshots/emerald-seaglass/v3-0/03.webp",
+          "path": "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-3.webp",
           "width": 240,
           "height": 160,
           "alt": "Pokémon Emerald Seaglass - escolha do Treecko",
           "source_url": "https://muse.ai/files/1502987699566961/1922792092506548/x9bgsjsbltq3ojlozok7g0wa/03.webp"
         },
         {
-          "path": "screenshots/emerald-seaglass/v3-0/04.webp",
+          "path": "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-4.webp",
           "width": 240,
           "height": 160,
           "alt": "Pokémon Emerald Seaglass - mochila do Professor Birch",
           "source_url": "https://muse.ai/files/1502987699566961/1170658792032015/lgj6rdced3053m3k98l8b2pt/04.webp"
         },
         {
-          "path": "screenshots/emerald-seaglass/v3-0/05.webp",
+          "path": "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-5.webp",
           "width": 240,
           "height": 160,
           "alt": "Pokémon Emerald Seaglass - Sentret selvagem",
           "source_url": "https://muse.ai/files/1502987699566961/1493081362241713/tmawxpnzd3x3vn3ido5xqzj1/05.webp"
         },
         {
-          "path": "screenshots/emerald-seaglass/v3-0/06.webp",
+          "path": "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-6.webp",
           "width": 240,
           "height": 160,
           "alt": "Pokémon Emerald Seaglass - explorando com Pokémon acompanhante",
           "source_url": "https://muse.ai/files/1502987699566961/1209882738146784/7is6adnpov9fxq3ltg71s8xl/06.webp"
         },
         {
-          "path": "screenshots/emerald-seaglass/v3-0/07.webp",
+          "path": "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-7.webp",
           "width": 240,
           "height": 160,
           "alt": "Pokémon Emerald Seaglass - Pokédex de Hoenn",
           "source_url": "https://muse.ai/files/1502987699566961/1209826158297512/uacfiubrmev0x4f52zkudzrb/07.webp"
         },
         {
-          "path": "screenshots/emerald-seaglass/v3-0/08.webp",
+          "path": "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-8.webp",
           "width": 240,
           "height": 160,
           "alt": "Pokémon Emerald Seaglass - DexNav na Rota 101",
           "source_url": "https://muse.ai/files/1502987699566961/3027844050902776/ovpqqnp1zj7tnfupvj52k83u/08.webp"
         },
         {
-          "path": "screenshots/emerald-seaglass/v3-0/09.webp",
+          "path": "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-9.webp",
           "width": 240,
           "height": 160,
           "alt": "Pokémon Emerald Seaglass - batalha contra treinador",
           "source_url": "https://muse.ai/files/1502987699566961/2215628916007251/sw9lu902lw89ssg4o6ezwd51/09.webp"
         },
         {
-          "path": "screenshots/emerald-seaglass/v3-0/10.webp",
+          "path": "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-10.webp",
           "width": 240,
           "height": 160,
           "alt": "Pokémon Emerald Seaglass - Oldale Town",
           "source_url": "https://muse.ai/files/1502987699566961/1684277533148504/u3c6urorp9zhxxxhz56z4fq3/10.webp"
         },
         {
-          "path": "screenshots/emerald-seaglass/v3-0/11.webp",
+          "path": "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-11.webp",
           "width": 240,
           "height": 160,
           "alt": "Pokémon Emerald Seaglass - Spheal selvagem",
           "source_url": "https://muse.ai/files/1502987699566961/2776488662753759/5r2979uu14ssl4rxifrzptyh/11.webp"
         },
         {
-          "path": "screenshots/emerald-seaglass/v3-0/12.webp",
+          "path": "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-12.webp",
           "width": 240,
           "height": 160,
           "alt": "Pokémon Emerald Seaglass - Hall of Fame",
@@ -357,21 +357,21 @@
         }
       ],
       "pending": [],
-      "request_sha256": "e326ccf161e27f67fde0d7d7ee18298ec08daaae8473e6a205697b73e56d0d91",
+      "request_sha256": "9b5b08552e2377a1b4e58fe308ddf3f48952a7c11567c23906525b709a95c651",
       "asset_sha256": {
         "patches/emerald-seaglass/v3-0/EmeraldSeaglass_v3.0.ips": "fd94e9494fa113dcd0163c25b5eb27f777914183802925d24357a7f4101549fe",
-        "screenshots/emerald-seaglass/v3-0/01.webp": "72a9a40cfe10de59323bdf38dda156c28e850763fe7cdcfe036069c7097004fb",
-        "screenshots/emerald-seaglass/v3-0/02.webp": "6d4c326e87f12e756b8d816ebf56e3839fc21c433659fad7586e26c137c24ad0",
-        "screenshots/emerald-seaglass/v3-0/03.webp": "3f053eb107ae7ed09b44c97c07eb8d49395e85dd23c0d21b02db1cd3a27b3aa5",
-        "screenshots/emerald-seaglass/v3-0/04.webp": "9079f7ce6a6a5d21adc8b0c6247f54e9be6e831eed19982fc9715a1293de8204",
-        "screenshots/emerald-seaglass/v3-0/05.webp": "d5ed5a34e881d46f8538a1f783992891db6d8c1f85d913947642d6d0c9355ae7",
-        "screenshots/emerald-seaglass/v3-0/06.webp": "037605afeb6fa3f10113903aafdc49aa17d8ee10faed3f473bba1ec095400026",
-        "screenshots/emerald-seaglass/v3-0/07.webp": "fbcd4209ca6d62261b5c296a8d47353db04356e8369bbf88994bfc64990dfb56",
-        "screenshots/emerald-seaglass/v3-0/08.webp": "8d70878d643c20274039da6720d2b2adbaa43ce44d17f23082f2c6a52f98eae8",
-        "screenshots/emerald-seaglass/v3-0/09.webp": "187ea2a045240666d090df0e2c40e689ef7ec971b08835915b33f6f029bc6753",
-        "screenshots/emerald-seaglass/v3-0/10.webp": "dbf16079004fae717e61b884f5be04de5544005df76b8ffcc84ab0f2d2759427",
-        "screenshots/emerald-seaglass/v3-0/11.webp": "74940f9f8ffb7939a96097cacdf6b6661f9bb86f03463c6d95614cf5ead62020",
-        "screenshots/emerald-seaglass/v3-0/12.webp": "21830353b9e4704ab00a282ada804b009c11aa83382adee47bd57e229b68168f"
+        "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-1.webp": "72a9a40cfe10de59323bdf38dda156c28e850763fe7cdcfe036069c7097004fb",
+        "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-2.webp": "6d4c326e87f12e756b8d816ebf56e3839fc21c433659fad7586e26c137c24ad0",
+        "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-3.webp": "3f053eb107ae7ed09b44c97c07eb8d49395e85dd23c0d21b02db1cd3a27b3aa5",
+        "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-4.webp": "9079f7ce6a6a5d21adc8b0c6247f54e9be6e831eed19982fc9715a1293de8204",
+        "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-5.webp": "d5ed5a34e881d46f8538a1f783992891db6d8c1f85d913947642d6d0c9355ae7",
+        "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-6.webp": "037605afeb6fa3f10113903aafdc49aa17d8ee10faed3f473bba1ec095400026",
+        "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-7.webp": "fbcd4209ca6d62261b5c296a8d47353db04356e8369bbf88994bfc64990dfb56",
+        "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-8.webp": "8d70878d643c20274039da6720d2b2adbaa43ce44d17f23082f2c6a52f98eae8",
+        "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-9.webp": "187ea2a045240666d090df0e2c40e689ef7ec971b08835915b33f6f029bc6753",
+        "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-10.webp": "dbf16079004fae717e61b884f5be04de5544005df76b8ffcc84ab0f2d2759427",
+        "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-11.webp": "74940f9f8ffb7939a96097cacdf6b6661f9bb86f03463c6d95614cf5ead62020",
+        "screenshots/emerald-seaglass/v3-0/emerald-seaglass-gameplay-12.webp": "21830353b9e4704ab00a282ada804b009c11aa83382adee47bd57e229b68168f"
       }
     },
     {
