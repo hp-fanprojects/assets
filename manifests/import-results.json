@@ -2,6 +2,18 @@
   "schema": 1,
   "projects": [
     {
+      "slug": "boundless-black-2",
+      "version": "v1.1.0",
+      "post_id": "staging",
+      "screenshots": [],
+      "patches": [],
+      "pending": [
+        "padrao: Invalid file size"
+      ],
+      "request_sha256": "bf963381414e5ac19754f789dfea4e364b80ff1d593f9da3c235ba70794a15a2",
+      "asset_sha256": {}
+    },
+    {
       "slug": "gaia",
       "version": "v3.2",
       "post_id": "staging",
