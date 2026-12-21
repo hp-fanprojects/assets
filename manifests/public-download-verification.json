@@ -135,6 +135,10 @@
     "bytes": 33529518,
     "sha256": "c2dd3842964718211145f59d539a211de124af0a12f80f9e2385d8ca3bd4843a"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/bca5cb0857eb43c7edd4dcb77e1f9dbc317baca5/patches/advance-z/v0-1-0/pokemon-advance-z-v0.1.0-english.bps": {
+    "bytes": 18415273,
+    "sha256": "01671149354b820d60b2b913d2920ba93a19cab05dead5b7aac0c8411f38d6ac"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/ca06ffe808717ef604e233470c7d50b893f9b361/patches/glazed/v9-1/GLAZED-v9.1.bps": {
     "bytes": 4633083,
     "sha256": "20ab131283d143b45b2dfa17b29425bbbdfbdf0ffb4877783e327ef81214e6b8"
