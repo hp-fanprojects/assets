@@ -1,0 +1,64 @@
+{
+  "slug": "ghost-grey",
+  "version": "v1.0.5",
+  "platform": "GBA",
+  "screenshots": [
+    {
+      "url": "https://muse.ai/files/1502987699566961/2310240542871569/03vkgqnoxkyii7798ycsk9ni/01.webp",
+      "alt": "Pokémon Ghost Grey Version - tela de título",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2232553094010659/b0cch29zqsz4rut45t2etlmf/02.webp",
+      "alt": "Pokémon Ghost Grey Version - exploração em Kanto decadente",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1482364167430770/aobm2gknr5jh2cbnumhix4mp/03.webp",
+      "alt": "Pokémon Ghost Grey Version - batalha contra Giratina",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2235141020691173/2zbshc59wl45ae94bvbk6one/04.webp",
+      "alt": "Pokémon Ghost Grey Version - sala assombrada",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/3784870028334740/gy3ik8mblvi2cwporh915n5h/05.webp",
+      "alt": "Pokémon Ghost Grey Version - Pokédex do Rhysaurus",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1907672163706436/dscg756jpt7gb1nkqdkxh93h/06.webp",
+      "alt": "Pokémon Ghost Grey Version - diálogo com Erika, líder de Celidon",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/4636466446599998/ffc83vkw4loaaqaegqt1uao1/07.webp",
+      "alt": "Pokémon Ghost Grey Version - exploração em área nevada",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1486319517036997/xp9mfm5uobh56qo2qiy9xm96/08.webp",
+      "alt": "Pokémon Ghost Grey Version - cena misteriosa",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.pokecommunity.com/threads/pok%C3%A9mon-ghost-grey-version-trailer-overview.537330/"
+    }
+  ],
+  "patches": []
+}
