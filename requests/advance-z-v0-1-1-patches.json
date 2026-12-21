@@ -1,0 +1,42 @@
+{
+ "slug": "advance-z",
+ "version": "v0.1.1",
+ "platform": "GBA",
+ "screenshots": [],
+ "patches": [
+  {
+   "edition_id": "francais",
+   "format": "bps",
+   "filename": "pokemon-advance-z-v0.1.1-french.bps",
+   "url": "https://muse.ai/files/1502987699566961/1723387679408375/av89xc9gpl829g6pg07dwes9/pokemon-advance-z-v0.1.1-french.bps",
+   "expected_sha256": "6b2b4a4c2d3d59dbbc50a41f2b9b0545eef38aefc8f2ba9c5f9e4e96baeb1d39",
+   "expected_bytes": 18561490,
+   "edition_name": "Français",
+   "base_crc32": "1f1c08fb",
+   "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+   "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+   "language": "fr",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-advance-z",
+   "current": true
+  },
+  {
+   "edition_id": "english",
+   "format": "bps",
+   "filename": "pokemon-advance-z-v0.1.0-english.bps",
+   "url": "https://muse.ai/files/1502987699566961/1747394983480025/1ebk8c6tgumvf8zy758ap44t/pokemon-advance-z-v0.1.0-english.bps",
+   "expected_sha256": "01671149354b820d60b2b913d2920ba93a19cab05dead5b7aac0c8411f38d6ac",
+   "expected_bytes": 18415273,
+   "edition_name": "English",
+   "base_crc32": "1f1c08fb",
+   "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+   "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+   "language": "en",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-advance-z",
+   "current": true
+  }
+ ]
+}
