@@ -1,0 +1,98 @@
+{
+  "slug": "rougerogue",
+  "version": "v1.0.2",
+  "platform": "GBA",
+  "screenshots": [
+    {
+      "url": "https://muse.ai/files/1502987699566961/1490766546498643/2ww2wgnhcg0hhjnauk23tjqe/rougerogue-gameplay-2.webp",
+      "filename": "rougerogue-gameplay-2.webp",
+      "alt": "Pokémon RougeRogue - escolha de personagem masculino",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-rouge-rogue"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2116857772306798/8po26zmz1439c7gqhcwofevv/rougerogue-gameplay-3.webp",
+      "filename": "rougerogue-gameplay-3.webp",
+      "alt": "Pokémon RougeRogue - escolha de personagem feminino",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-rouge-rogue"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2743865016074550/j7jg6yz1058yunk4she7yrhh/rougerogue-gameplay-6.webp",
+      "filename": "rougerogue-gameplay-6.webp",
+      "alt": "Pokémon RougeRogue - batalha em dupla no templo",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-rouge-rogue"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2780989452315489/izx402qty7lor7bz1bb9n3dq/rougerogue-gameplay-7.webp",
+      "filename": "rougerogue-gameplay-7.webp",
+      "alt": "Pokémon RougeRogue - batalha na floresta nevada",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-rouge-rogue"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1052023897181857/meizruq33hrt9l7ox0rgriqj/rougerogue-gameplay-8.webp",
+      "filename": "rougerogue-gameplay-8.webp",
+      "alt": "Pokémon RougeRogue - desafio da líder Elesa",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-rouge-rogue"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1132117066329620/u29wcp1pyussq3wqygx7vur0/rougerogue-gameplay-9.webp",
+      "filename": "rougerogue-gameplay-9.webp",
+      "alt": "Pokémon RougeRogue - desafio do treinador Beet",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-rouge-rogue"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2213983242812004/r6cgr8vb7ws9pf6g3dsl1a5c/rougerogue-gameplay-10.webp",
+      "filename": "rougerogue-gameplay-10.webp",
+      "alt": "Pokémon RougeRogue - batalha nas ruínas contra Dragonite",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-rouge-rogue"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1579490480668702/1xrl7kyn1ndc33nee3pfnr6p/rougerogue-gameplay-11.webp",
+      "filename": "rougerogue-gameplay-11.webp",
+      "alt": "Pokémon RougeRogue - batalha no espaço contra Rayquaza",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-rouge-rogue"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1199259685889606/nizygriumu4abw4qmv722vh5/rougerogue-gameplay-12.webp",
+      "filename": "rougerogue-gameplay-12.webp",
+      "alt": "Pokémon RougeRogue - desafio de Jessie e James",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-rouge-rogue"
+    }
+  ],
+  "patches": [
+    {
+      "edition_id": "padrao",
+      "format": "bps",
+      "filename": "RougeRogue-v1.0.2.bps",
+      "url": "https://muse.ai/files/1502987699566961/1674480783521484/hhsd0gvme3a2wz43sui0p4re/RougeRogue-v1.0.2.bps",
+      "expected_sha256": "bfc9eb873e910824ee9e823a97a4ca40f73f51ed59781bde2ba88b27c7b40638",
+      "expected_bytes": 26174096,
+      "base_crc32": "1f1c08fb",
+      "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+      "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+      "language": "en",
+      "edition_name": "Inglês",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://www.hackdex.app/hack/pokemon-rouge-rogue",
+      "current": true
+    }
+  ]
+}
