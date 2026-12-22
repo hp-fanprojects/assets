@@ -1083,6 +1083,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/bca5cb0857eb43c7edd4dcb77e1f9dbc317baca5/patches/advance-z/v0-1-0/pokemon-advance-z-v0.1.0-english.bps"
         }
       ]
+    },
+    "monomyth": {
+      "editions": [
+        {
+          "edition_id": "padrao",
+          "version": "v1.2",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "336ae3581e55a35ef7122b08f1a628c45579206aac57fb8ad4a4e527deddea78",
+          "source_url": "https://monomyth.jp/download",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a8415ae9b377e470558bd041ffed5307e4f32da7/patches/monomyth/v1-2/monomyth_v1_2.bps"
+        }
+      ]
     }
   }
 }
