@@ -1,0 +1,154 @@
+{
+  "slug": "monomyth",
+  "version": "v1.2",
+  "platform": "GBA",
+  "screenshots": [
+    {
+      "url": "https://muse.ai/files/1502987699566961/1170777195345942/kwgim1fdsqeda0egqwzftif8/monomyth-gameplay-1.webp",
+      "filename": "monomyth-gameplay-1.webp",
+      "alt": "Pokémon Monomyth - tela de título",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2195677004410824/05qorlt88mznn6ncqvedps89/monomyth-gameplay-2.webp",
+      "filename": "monomyth-gameplay-2.webp",
+      "alt": "Pokémon Monomyth - escolha de personagem",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2413717416051150/fqt8eb4di6utev41kso389ca/monomyth-gameplay-3.webp",
+      "filename": "monomyth-gameplay-3.webp",
+      "alt": "Pokémon Monomyth - mapa de Athanto",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1516217847146848/zkib8p5q4ql90ox7x8yb9maa/monomyth-gameplay-4.webp",
+      "filename": "monomyth-gameplay-4.webp",
+      "alt": "Pokémon Monomyth - diálogo na floresta",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1734534384941038/u5q4bp9lrptzq7zq8ntjbrb3/monomyth-gameplay-5.webp",
+      "filename": "monomyth-gameplay-5.webp",
+      "alt": "Pokémon Monomyth - encontro com rival",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2643419922833047/cs2qluu8g0mtwhg536vzg9b0/monomyth-gameplay-6.webp",
+      "filename": "monomyth-gameplay-6.webp",
+      "alt": "Pokémon Monomyth - escolha do inicial",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1173900432174487/yufy8nz9bj4itz4h2aphjbzj/monomyth-gameplay-7.webp",
+      "filename": "monomyth-gameplay-7.webp",
+      "alt": "Pokémon Monomyth - rua da cidade",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1927467115077304/1mduwvxc4eanfhu26wu8j3ix/monomyth-gameplay-8.webp",
+      "filename": "monomyth-gameplay-8.webp",
+      "alt": "Pokémon Monomyth - cena de história",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/961721400238432/9ltwv28mrfny7f8qxzwm6ikk/monomyth-gameplay-9.webp",
+      "filename": "monomyth-gameplay-9.webp",
+      "alt": "Pokémon Monomyth - vilarejo no deserto",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1190187476836649/qyfg74iy64lb5k55f7qpgs7z/monomyth-gameplay-10.webp",
+      "filename": "monomyth-gameplay-10.webp",
+      "alt": "Pokémon Monomyth - cidade à noite",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1181998981470592/en9f40xaebscox8qwhvy8ypx/monomyth-gameplay-11.webp",
+      "filename": "monomyth-gameplay-11.webp",
+      "alt": "Pokémon Monomyth - batalha em dupla",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1887189418951375/6attubfw69km87c62bozlg3t/monomyth-gameplay-12.webp",
+      "filename": "monomyth-gameplay-12.webp",
+      "alt": "Pokémon Monomyth - rua com loja",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1196719652861380/bhubud6nhs27m6e0t0vaol30/monomyth-gameplay-13.webp",
+      "filename": "monomyth-gameplay-13.webp",
+      "alt": "Pokémon Monomyth - diálogo com treinadora",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1529945409014343/wogk6epijkh6rirpb5r6l6ul/monomyth-gameplay-14.webp",
+      "filename": "monomyth-gameplay-14.webp",
+      "alt": "Pokémon Monomyth - casa de banho termal",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1197826702736969/kq98lowurxun4qaiu3we5jh5/monomyth-gameplay-15.webp",
+      "filename": "monomyth-gameplay-15.webp",
+      "alt": "Pokémon Monomyth - castelo na neve",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1643477977025566/g7rn13uwfz5i0wducukm3rdt/monomyth-gameplay-16.webp",
+      "filename": "monomyth-gameplay-16.webp",
+      "alt": "Pokémon Monomyth - batalha contra casal",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://monomyth.jp/"
+    }
+  ],
+  "patches": [
+    {
+      "edition_id": "padrao",
+      "format": "bps",
+      "filename": "monomyth_v1_2.bps",
+      "url": "https://muse.ai/files/1502987699566961/2411873712684783/yk2k9nnww40ia7snfia3h9w3/monomyth_v1_2.bps",
+      "expected_sha256": "336ae3581e55a35ef7122b08f1a628c45579206aac57fb8ad4a4e527deddea78",
+      "expected_bytes": 24200001,
+      "base_crc32": "1f1c08fb",
+      "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+      "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+      "language": "en",
+      "edition_name": "Inglês",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://monomyth.jp/download",
+      "current": true
+    }
+  ]
+}
