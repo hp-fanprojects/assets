@@ -1123,6 +1123,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/540d2ac1c45be18233c82b5b1039d6c569131bf0/patches/rougerogue/v1-0-2/RougeRogue-v1.0.2.bps"
         }
       ]
+    },
+    "kindred-gold": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v1.1.6",
+          "platform": "NDS",
+          "format": "bps",
+          "base_sha256": "65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105",
+          "patch_sha256": "16dbeed022a1a72639c6517d343b42545dc4f9a0417f84762848d84170feadf9",
+          "source_url": "https://kindredgold.net/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon HeartGold Version (USA) Rev. 0",
+          "language": "en",
+          "edition": "English",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/7847c0cbd6b84b672da819faa1ad611902cc7ca8/patches/kindred-gold/v1-1-6/KindredGold-1.1.6_0_4un3.bps"
+        }
+      ]
     }
   }
 }
