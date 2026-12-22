@@ -1,0 +1,29 @@
+{
+  "slug": "rougerogue",
+  "version": "v1.0.2",
+  "platform": "GBA",
+  "screenshots": [
+    {
+      "url": "https://muse.ai/files/1502987699566961/1104864562604807/ikyfvwin08l2hvon0f21pihw/rougerogue-gameplay-1.webp",
+      "filename": "rougerogue-gameplay-1.webp",
+      "alt": "Pokémon RougeRogue - tela de título",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1758119942548826/ehnnw6kjwl74kis9flwghyvf/rougerogue-gameplay-4.webp",
+      "filename": "rougerogue-gameplay-4.webp",
+      "alt": "Pokémon RougeRogue - batalha contra Campeão",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1099956853057772/ue4szbn3u6vidseqmk6zmn52/rougerogue-gameplay-5.webp",
+      "filename": "rougerogue-gameplay-5.webp",
+      "alt": "Pokémon RougeRogue - batalha com Jolteon",
+      "source_verified": true,
+      "public_project_screenshot": true
+    }
+  ],
+  "patches": []
+}
