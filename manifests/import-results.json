@@ -1249,6 +1249,165 @@
       }
     },
     {
+      "slug": "monomyth",
+      "version": "v1.2",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-1.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - tela de título",
+          "source_url": "https://muse.ai/files/1502987699566961/1170777195345942/kwgim1fdsqeda0egqwzftif8/monomyth-gameplay-1.webp"
+        },
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-2.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - escolha de personagem",
+          "source_url": "https://muse.ai/files/1502987699566961/2195677004410824/05qorlt88mznn6ncqvedps89/monomyth-gameplay-2.webp"
+        },
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-3.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - mapa de Athanto",
+          "source_url": "https://muse.ai/files/1502987699566961/2413717416051150/fqt8eb4di6utev41kso389ca/monomyth-gameplay-3.webp"
+        },
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-4.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - diálogo na floresta",
+          "source_url": "https://muse.ai/files/1502987699566961/1516217847146848/zkib8p5q4ql90ox7x8yb9maa/monomyth-gameplay-4.webp"
+        },
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-5.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - encontro com rival",
+          "source_url": "https://muse.ai/files/1502987699566961/1734534384941038/u5q4bp9lrptzq7zq8ntjbrb3/monomyth-gameplay-5.webp"
+        },
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-6.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - escolha do inicial",
+          "source_url": "https://muse.ai/files/1502987699566961/2643419922833047/cs2qluu8g0mtwhg536vzg9b0/monomyth-gameplay-6.webp"
+        },
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-7.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - rua da cidade",
+          "source_url": "https://muse.ai/files/1502987699566961/1173900432174487/yufy8nz9bj4itz4h2aphjbzj/monomyth-gameplay-7.webp"
+        },
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-8.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - cena de história",
+          "source_url": "https://muse.ai/files/1502987699566961/1927467115077304/1mduwvxc4eanfhu26wu8j3ix/monomyth-gameplay-8.webp"
+        },
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-9.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - vilarejo no deserto",
+          "source_url": "https://muse.ai/files/1502987699566961/961721400238432/9ltwv28mrfny7f8qxzwm6ikk/monomyth-gameplay-9.webp"
+        },
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-10.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - cidade à noite",
+          "source_url": "https://muse.ai/files/1502987699566961/1190187476836649/qyfg74iy64lb5k55f7qpgs7z/monomyth-gameplay-10.webp"
+        },
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-11.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - batalha em dupla",
+          "source_url": "https://muse.ai/files/1502987699566961/1181998981470592/en9f40xaebscox8qwhvy8ypx/monomyth-gameplay-11.webp"
+        },
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-12.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - rua com loja",
+          "source_url": "https://muse.ai/files/1502987699566961/1887189418951375/6attubfw69km87c62bozlg3t/monomyth-gameplay-12.webp"
+        },
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-13.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - diálogo com treinadora",
+          "source_url": "https://muse.ai/files/1502987699566961/1196719652861380/bhubud6nhs27m6e0t0vaol30/monomyth-gameplay-13.webp"
+        },
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-14.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - casa de banho termal",
+          "source_url": "https://muse.ai/files/1502987699566961/1529945409014343/wogk6epijkh6rirpb5r6l6ul/monomyth-gameplay-14.webp"
+        },
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-15.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - castelo na neve",
+          "source_url": "https://muse.ai/files/1502987699566961/1197826702736969/kq98lowurxun4qaiu3we5jh5/monomyth-gameplay-15.webp"
+        },
+        {
+          "path": "screenshots/monomyth/v1-2/monomyth-gameplay-16.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Monomyth - batalha contra casal",
+          "source_url": "https://muse.ai/files/1502987699566961/1643477977025566/g7rn13uwfz5i0wducukm3rdt/monomyth-gameplay-16.webp"
+        }
+      ],
+      "patches": [
+        {
+          "path": "patches/monomyth/v1-2/monomyth_v1_2.bps",
+          "edition_id": "padrao",
+          "version": "v1.2",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "336ae3581e55a35ef7122b08f1a628c45579206aac57fb8ad4a4e527deddea78",
+          "source_url": "https://monomyth.jp/download",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês"
+        }
+      ],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "074d96113c527f77b19211b9c5d9b3f8c695463e7c6b0ab841a2acf89d7d142f",
+      "asset_sha256": {
+        "patches/monomyth/v1-2/monomyth_v1_2.bps": "336ae3581e55a35ef7122b08f1a628c45579206aac57fb8ad4a4e527deddea78",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-1.webp": "6073df83b03be687b1c7cbcdde3782dc5db567e0390a1b65a32c0418b4cd1ea2",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-2.webp": "d3cc8b54d954ba077913ef76323653e9009fb2538998fb53539328af54677acb",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-3.webp": "5bf8f22cfee437d8a0aa18a7fc994c2b808cdee905697f9b4f86b0bf68c37971",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-4.webp": "a70018ab7db8560f00b9bdb71fa7f454aeab8b2030c3a102161aef9cbddd6147",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-5.webp": "ad5ae4956ab03a689efc7242290d79694effb75fb85a3ae81f1937087a454bc7",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-6.webp": "e3c97f21eb3eb073c281f376ef9aea1539f52d6ba6253f80a2372f3bbef35363",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-7.webp": "cbb543f09817adb5147c91e837464c618e620e931f98a12dc603239ce825316e",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-8.webp": "9379c206cc9582d4f5fc40f479d0b3f6b3a4a4ca65599d14ae4ff4daa3f6bbfa",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-9.webp": "87c11726ebf8a929ff1276947450586f975511e1166886f2b44816de448fe4b6",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-10.webp": "4c774c5934312bbab247e910d183a14e5b2c9859962f2adffdb2cc06eefd4447",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-11.webp": "7285b1cb852d09d29e9abb250157c17db144242edee7b5eaef41bb545ed3ad62",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-12.webp": "687ca1457c8a231867db82783720b9af023749adbe8217bc2d59ab20ade0cb18",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-13.webp": "a8e4408217d384022ab30c606fae785b43ed686668f38a9a7f63a57af9322fba",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-14.webp": "7f622c03e1f191a624af95beff4d37d0504887d6d250f02ee84086bad56c0617",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-15.webp": "94c098e9918fb06ac23f0f3a772f9bee351b1f8fa95d7fb4bba9f60f62ccaa9b",
+        "screenshots/monomyth/v1-2/monomyth-gameplay-16.webp": "067c20fcf68449f95fdf96760caf382efb39de99048b0c370908e92d830ae750"
+      }
+    },
+    {
       "slug": "platinum-emerald",
       "version": "v0.54.9",
       "post_id": "staging",
