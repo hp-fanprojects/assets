@@ -1594,6 +1594,35 @@
       "post_id": "staging",
       "screenshots": [
         {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-2.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - grama alta em Sinnoh",
+          "source_url": "https://muse.ai/files/1502987699566961/1873815230334593/i5joyoqowhp8ik0loxbf2ez7/platinum-reforged-gameplay-2.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-18.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - batalha da quinta geração",
+          "source_url": "https://muse.ai/files/1502987699566961/1932170804876513/ide4y9d212yxijg7ioq8wyu5/platinum-reforged-gameplay-18.webp"
+        }
+      ],
+      "patches": [],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "b8d1ad7e7fc52aa21f1dcb036d299866e7b47e89cc8ac4af74f934e19f0f8609",
+      "asset_sha256": {
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-2.webp": "faac576501ae7c46dd067108e381961b2852f359cdddfa929a43ba7b0ad93f85",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-18.webp": "c3811012b2e889f54404afd885f581d9a710c382ecb182e7975249a3ecb1800d"
+      }
+    },
+    {
+      "slug": "platinum-reforged",
+      "version": "v0.7.4-beta",
+      "post_id": "staging",
+      "screenshots": [
+        {
           "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-1.webp",
           "width": 512,
           "height": 384,
