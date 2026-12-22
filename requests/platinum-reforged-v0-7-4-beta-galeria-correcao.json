@@ -1,0 +1,10 @@
+{
+  "slug": "platinum-reforged",
+  "version": "v0.7.4-beta",
+  "platform": "NDS",
+  "screenshots": [
+    {"url": "https://muse.ai/files/1502987699566961/1873815230334593/i5joyoqowhp8ik0loxbf2ez7/platinum-reforged-gameplay-2.webp", "filename": "platinum-reforged-gameplay-2.webp", "alt": "Pokémon Platinum Reforged - grama alta em Sinnoh", "source_verified": true, "public_project_screenshot": true},
+    {"url": "https://muse.ai/files/1502987699566961/1932170804876513/ide4y9d212yxijg7ioq8wyu5/platinum-reforged-gameplay-18.webp", "filename": "platinum-reforged-gameplay-18.webp", "alt": "Pokémon Platinum Reforged - batalha da quinta geração", "source_verified": true, "public_project_screenshot": true}
+  ],
+  "patches": []
+}
