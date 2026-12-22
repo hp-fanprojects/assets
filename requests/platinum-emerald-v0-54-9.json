@@ -1,0 +1,136 @@
+{
+ "slug": "platinum-emerald",
+ "version": "v0.54.9",
+ "platform": "GBA",
+ "screenshots": [
+  {
+   "url": "https://muse.ai/files/1502987699566961/2826821167749414/hdt6lbspkbhqbrhpm6ukgwoq/platinum-emerald-gameplay-1.webp",
+   "alt": "Pokémon Platinum Emerald - Mauville City em Hoenn",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-1.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1167265839621453/gfgzr439f2ycr8u68adtzttx/platinum-emerald-gameplay-2.webp",
+   "alt": "Pokémon Platinum Emerald - Celadon City em Kanto",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-2.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1071712549285782/iujfrrauxrdc2x7o0a5l8wip/platinum-emerald-gameplay-3.webp",
+   "alt": "Pokémon Platinum Emerald - Hearthome City em Sinnoh",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-3.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1027063996617788/y2t74gy9iz96i5f6a0pbxkpn/platinum-emerald-gameplay-4.webp",
+   "alt": "Pokémon Platinum Emerald - Violet City em Johto",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-4.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/2317169015796208/05q75e6aysir2ysuxoy8wntz/platinum-emerald-gameplay-5.webp",
+   "alt": "Pokémon Platinum Emerald - Poochyena selvagem na Route 104",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-5.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1053770917770062/dbpy0d2ffyyv0jze9a3sv4j3/platinum-emerald-gameplay-6.webp",
+   "alt": "Pokémon Platinum Emerald - Articuno nas Seafoam Islands",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-6.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/27354913040872978/bj990aznk66eusv6srxjaooe/platinum-emerald-gameplay-7.webp",
+   "alt": "Pokémon Platinum Emerald - Sentret selvagem na Route 29",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-7.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1826257745147176/anuo7dtoa8g388lrlyl6usih/platinum-emerald-gameplay-8.webp",
+   "alt": "Pokémon Platinum Emerald - Giratina no Hall of Origin",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-8.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1219613291008754/fyaw1saei06nle9erabz4j2d/platinum-emerald-gameplay-9.webp",
+   "alt": "Pokémon Platinum Emerald - Littleroot Town em Hoenn",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-9.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1246909497776380/xxxtq958zbmahkzqs5s40kdt/platinum-emerald-gameplay-10.webp",
+   "alt": "Pokémon Platinum Emerald - Meteor Falls em Hoenn",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-10.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1834880461062668/tewyskv8lqhytmap00ncgmdm/platinum-emerald-gameplay-11.webp",
+   "alt": "Pokémon Platinum Emerald - Regirock no Desert Ruins",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-11.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1174148345600879/sd4xesifsycb3ifz7mveenyk/platinum-emerald-gameplay-12.webp",
+   "alt": "Pokémon Platinum Emerald - ginásio de Goldenrod City",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-12.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/29352584034435915/gjhnzn2sr5wbniwn90pbveew/platinum-emerald-gameplay-13.webp",
+   "alt": "Pokémon Platinum Emerald - Stark Mountain em Sinnoh",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-13.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1842885260093864/ber0yvpe669unieigaql76a1/platinum-emerald-gameplay-14.webp",
+   "alt": "Pokémon Platinum Emerald - Darkrai na Newmoon Island",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-14.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1211631501199823/1n592bqkmk9fr1z7rky7m5pw/platinum-emerald-gameplay-15.webp",
+   "alt": "Pokémon Platinum Emerald - menu ASSIST de ajudas",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-15.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1203175735383104/r2e85w269rxz80ebpuliku0t/platinum-emerald-gameplay-16.webp",
+   "alt": "Pokémon Platinum Emerald - mochila com itens chave de Kanto",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://platinumemerald.com/",
+   "filename": "platinum-emerald-gameplay-16.webp"
+  }
+ ],
+ "patches": []
+}
