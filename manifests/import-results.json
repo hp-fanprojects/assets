@@ -807,14 +807,14 @@
       "pending": [],
       "request_sha256": "9e127b1bc2aadaadf1ce4f39358df0226b759e537cf53661e5b40b80f608753b",
       "asset_sha256": {
-        "screenshots/ghost-grey/v1-0-5/01.webp": "715b96ad2bfdbcd80a110c33fe5eca7b7d70afd47b8e2057248552a13b43b40e",
-        "screenshots/ghost-grey/v1-0-5/02.webp": "01f482e9624d341da011db810d1373f47ac3aaad2730cdb0b6771484613dfe22",
+        "screenshots/ghost-grey/v1-0-5/01.webp": "22c27378abb012402488a93343903062328d07c2f638fd760f18d184bd57038c",
+        "screenshots/ghost-grey/v1-0-5/02.webp": "7698d44f23ce4e52757c2fb53070568a8e9dbe124ce897b55726bcece0048867",
         "screenshots/ghost-grey/v1-0-5/03.webp": "d7235d40a3c19c6bd2187d899768683a034c9ac98e143d76ec643a4c75abfff9",
         "screenshots/ghost-grey/v1-0-5/04.webp": "a587add84f5f9003749d5f6c7bacbe3f6b56d5ed39e2fa508125b8784321ac0e",
         "screenshots/ghost-grey/v1-0-5/05.webp": "8be15cb575d79d07a17d4a6abb498aeef5bea5e4eeab4afc7750ddaabc6b0766",
         "screenshots/ghost-grey/v1-0-5/06.webp": "66adc5ea1512692a25a80530aadbbfa7585f3812b857167b830f889bea8b19bb",
-        "screenshots/ghost-grey/v1-0-5/07.webp": "7d07294da2ee080eee3ce3d3fa951ae6a489d360a358e70c722852da4ce32c9c",
-        "screenshots/ghost-grey/v1-0-5/08.webp": "4b9cf5dbddb105e84690c364332518929e824996eea954b305d534bb277702b2"
+        "screenshots/ghost-grey/v1-0-5/07.webp": "e439c64e03730ddb1dd4860bfb06b5141f0758752afaf1d32b22a001fad70ab5",
+        "screenshots/ghost-grey/v1-0-5/08.webp": "e86a05024fec8dd14be2f700f8de5480ac65fd6d94db499ce5d861d8d44382af"
       }
     },
     {
@@ -835,7 +835,7 @@
       "pending": [],
       "request_sha256": "71ec2921202200f85db0a2c420a740993d0b98f792c7971cbf04b38df6b989ce",
       "asset_sha256": {
-        "screenshots/ghost-grey/v1-0-5/ghost-grey-gameplay-8-animado.webp": "f43190603598b9e9c20d3e8e4a0838a40750e5fb26fc7ef46dcc1ca3e7dde0dc"
+        "screenshots/ghost-grey/v1-0-5/ghost-grey-gameplay-8-animado.webp": "b9f36a10e3c32c3692262d50c1d0ec36dbd202ba24abc80da9962cc6bcb27608"
       }
     },
     {
@@ -918,18 +918,19 @@
           "edition": "Inglês"
         }
       ],
+      "tool_files": [],
       "pending": [],
       "request_sha256": "6d0c65e2176e09cc7d012e757123d4482ef0d7ae136b6984a67116908a1cce65",
       "asset_sha256": {
         "patches/ghost-grey/v1-0-5/GhostGrey.bps": "f873f74c8db391383aa82a515a33520c3bc1bd30e4013d3883f5fe54fd1c3478",
-        "screenshots/ghost-grey/v1-0-5/01.webp": "715b96ad2bfdbcd80a110c33fe5eca7b7d70afd47b8e2057248552a13b43b40e",
-        "screenshots/ghost-grey/v1-0-5/02.webp": "01f482e9624d341da011db810d1373f47ac3aaad2730cdb0b6771484613dfe22",
+        "screenshots/ghost-grey/v1-0-5/01.webp": "22c27378abb012402488a93343903062328d07c2f638fd760f18d184bd57038c",
+        "screenshots/ghost-grey/v1-0-5/02.webp": "7698d44f23ce4e52757c2fb53070568a8e9dbe124ce897b55726bcece0048867",
         "screenshots/ghost-grey/v1-0-5/03.webp": "d7235d40a3c19c6bd2187d899768683a034c9ac98e143d76ec643a4c75abfff9",
         "screenshots/ghost-grey/v1-0-5/04.webp": "a587add84f5f9003749d5f6c7bacbe3f6b56d5ed39e2fa508125b8784321ac0e",
         "screenshots/ghost-grey/v1-0-5/05.webp": "8be15cb575d79d07a17d4a6abb498aeef5bea5e4eeab4afc7750ddaabc6b0766",
         "screenshots/ghost-grey/v1-0-5/06.webp": "66adc5ea1512692a25a80530aadbbfa7585f3812b857167b830f889bea8b19bb",
-        "screenshots/ghost-grey/v1-0-5/07.webp": "7d07294da2ee080eee3ce3d3fa951ae6a489d360a358e70c722852da4ce32c9c",
-        "screenshots/ghost-grey/v1-0-5/08.webp": "4b9cf5dbddb105e84690c364332518929e824996eea954b305d534bb277702b2"
+        "screenshots/ghost-grey/v1-0-5/07.webp": "e439c64e03730ddb1dd4860bfb06b5141f0758752afaf1d32b22a001fad70ab5",
+        "screenshots/ghost-grey/v1-0-5/08.webp": "e86a05024fec8dd14be2f700f8de5480ac65fd6d94db499ce5d861d8d44382af"
       }
     },
     {
@@ -1267,6 +1268,36 @@
       "asset_sha256": {
         "patches/inclement-emerald/v1-13/Inclement_Emerald.xdelta": "37aef691cb448bbe1fff777e19c5dd3c35a63e8ffd0ebd89f97e0a0daa0853e7",
         "patches/inclement-emerald/v1-13/Inclement-Emerald-Custom-UI.bps": "26621337fdee0fdd691a1f4f7845bb761eb5394479b167cd34070518537a6761"
+      }
+    },
+    {
+      "slug": "kindred-gold",
+      "version": "v1.1.6",
+      "post_id": "staging",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/kindred-gold/v1-1-6/KindredGold-1.1.6_0_4un3.bps",
+          "edition_id": "english",
+          "version": "v1.1.6",
+          "platform": "NDS",
+          "format": "bps",
+          "base_sha256": "65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105",
+          "patch_sha256": "16dbeed022a1a72639c6517d343b42545dc4f9a0417f84762848d84170feadf9",
+          "source_url": "https://kindredgold.net/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon HeartGold Version (USA) Rev. 0",
+          "language": "en",
+          "edition": "English"
+        }
+      ],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "847c8d55ede8ab4901ac5ee120ebfaf3f7bb6adf433ce5dcf1ed93c80ed8f909",
+      "asset_sha256": {
+        "patches/kindred-gold/v1-1-6/KindredGold-1.1.6_0_4un3.bps": "16dbeed022a1a72639c6517d343b42545dc4f9a0417f84762848d84170feadf9"
       }
     },
     {
@@ -1634,8 +1665,8 @@
       "pending": [],
       "request_sha256": "b8d1ad7e7fc52aa21f1dcb036d299866e7b47e89cc8ac4af74f934e19f0f8609",
       "asset_sha256": {
-        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-2.webp": "faac576501ae7c46dd067108e381961b2852f359cdddfa929a43ba7b0ad93f85",
-        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-18.webp": "c3811012b2e889f54404afd885f581d9a710c382ecb182e7975249a3ecb1800d"
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-2.webp": "2870c59ccf942e54a3dd55c2aed3cc834eaae284455818dec577ea1c7bfee806",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-18.webp": "dbdaab92172cd0906e5d07a77165068e2e7da6f0d5f2c01d141daae306354d69"
       }
     },
     {
@@ -4609,9 +4640,9 @@
       "pending": [],
       "request_sha256": "b0fdade3754336c74eb29fb3b118cb3c2701d39baa13e5b7fbe610fff5f9110e",
       "asset_sha256": {
-        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-1.webp": "1bcf1b16ada7e6417c02b0f26c3bd387dc6515c0486a52389b3865dbdfafb193",
-        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-4.webp": "d664d48dadf062530f8344657270defc39cc16a0487c6f837f6ffbbf05c4d4e5",
-        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-5.webp": "1827f6aaae9843d339794281ea5e671b3163d23bf067a813fac4cb9b018c2515"
+        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-1.webp": "7f761a029d4cb1a3b14f7cf8cdc60f87f17bd916bd53c79d56bb1f8b0fd7297b",
+        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-4.webp": "64347cf24523ffcb8313e3be03c58cc57b6eb923bb84d508890be8febb31673b",
+        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-5.webp": "721597524bf2e579707b8ab31209f2d6d4d810d8ee43ca90c3500842b8c10829"
       }
     },
     {
