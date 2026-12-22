@@ -1,0 +1,136 @@
+{
+ "slug": "platinum-reforged",
+ "version": "v0.7.4-beta",
+ "platform": "NDS",
+ "screenshots": [
+  {
+   "url": "https://muse.ai/files/1502987699566961/2594219457742346/p7k3opg0frtaztkt6t6yw5dr/platinum-reforged-gameplay-1.webp",
+   "alt": "Pokémon Platinum Reforged - tela de titulo",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-1.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1963753208121909/escccodvyyzq0qlp7v1q97c5/platinum-reforged-gameplay-3.webp",
+   "alt": "Pokémon Platinum Reforged - Hidden Grotto",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-3.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1519566156944891/glzn5zaogcffr06m1ykt5jv4/platinum-reforged-gameplay-4.webp",
+   "alt": "Pokémon Platinum Reforged - caverna com Pokemon seguidor",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-4.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1978286656488114/3jjtseob4zollocvzqb46plw/platinum-reforged-gameplay-5.webp",
+   "alt": "Pokémon Platinum Reforged - rota com agua em Sinnoh",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-5.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1861559334846339/60fo6q84fselbozsrq4sc3sv/platinum-reforged-gameplay-6.webp",
+   "alt": "Pokémon Platinum Reforged - menu de atalhos de itens",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-6.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1875569060251335/ke24okys6nmu90v7qyh0u51q/platinum-reforged-gameplay-7.webp",
+   "alt": "Pokémon Platinum Reforged - batalha contra Rotom",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-7.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/2330634680812119/cfjdeob9gir9l4xnitrr9vg7/platinum-reforged-gameplay-8.webp",
+   "alt": "Pokémon Platinum Reforged - Habitat List da Eterna Forest",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-8.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1373941081435449/ar0n5tpvalnpd8sfe77435y3/platinum-reforged-gameplay-9.webp",
+   "alt": "Pokémon Platinum Reforged - personalizacao do treinador",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-9.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1494908655945796/n4qksqiq2xrkm9m2hh9qbl4z/platinum-reforged-gameplay-10.webp",
+   "alt": "Pokémon Platinum Reforged - personalizacao da treinadora",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-10.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1033317173186382/spbjm9j0wnhrg5rvhl4xv0vq/platinum-reforged-gameplay-11.webp",
+   "alt": "Pokémon Platinum Reforged - sala de batalha da escola",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-11.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1881264582880517/7h7akpy2cqke4qc0hapvykqi/platinum-reforged-gameplay-12.webp",
+   "alt": "Pokémon Platinum Reforged - sala de batalha com Gengar",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-12.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/3229010140637308/zqgvrac84ml7nbeldcfvindx/platinum-reforged-gameplay-13.webp",
+   "alt": "Pokémon Platinum Reforged - sala de batalha com Grotle",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-13.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/2202954836960586/cdol2a53rvin18sixc7suhjv/platinum-reforged-gameplay-14.webp",
+   "alt": "Pokémon Platinum Reforged - sala de batalha com Garchomp",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-14.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1231574815861443/n40kpx9geqol14ov6p1rylhc/platinum-reforged-gameplay-15.webp",
+   "alt": "Pokémon Platinum Reforged - sala da Elite Four",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-15.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1706459144525708/sy8hj6cktr6r2w18khcsgnuf/platinum-reforged-gameplay-16.webp",
+   "alt": "Pokémon Platinum Reforged - sala da campea Cynthia",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-16.webp"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1698701454942348/4yy8tn6ia14kowk89rfqowff/platinum-reforged-gameplay-17.webp",
+   "alt": "Pokémon Platinum Reforged - batalha em dupla por link",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://www.hackdex.app/hack/pokemon-platinum-reforged",
+   "filename": "platinum-reforged-gameplay-17.webp"
+  }
+ ],
+ "patches": []
+}
