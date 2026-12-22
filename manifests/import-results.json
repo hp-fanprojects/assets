@@ -1244,6 +1244,146 @@
       }
     },
     {
+      "slug": "platinum-reforged",
+      "version": "v0.7.4-beta",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-1.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - tela de titulo",
+          "source_url": "https://muse.ai/files/1502987699566961/2594219457742346/p7k3opg0frtaztkt6t6yw5dr/platinum-reforged-gameplay-1.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-3.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - Hidden Grotto",
+          "source_url": "https://muse.ai/files/1502987699566961/1963753208121909/escccodvyyzq0qlp7v1q97c5/platinum-reforged-gameplay-3.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-4.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - caverna com Pokemon seguidor",
+          "source_url": "https://muse.ai/files/1502987699566961/1519566156944891/glzn5zaogcffr06m1ykt5jv4/platinum-reforged-gameplay-4.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-5.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - rota com agua em Sinnoh",
+          "source_url": "https://muse.ai/files/1502987699566961/1978286656488114/3jjtseob4zollocvzqb46plw/platinum-reforged-gameplay-5.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-6.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - menu de atalhos de itens",
+          "source_url": "https://muse.ai/files/1502987699566961/1861559334846339/60fo6q84fselbozsrq4sc3sv/platinum-reforged-gameplay-6.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-7.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - batalha contra Rotom",
+          "source_url": "https://muse.ai/files/1502987699566961/1875569060251335/ke24okys6nmu90v7qyh0u51q/platinum-reforged-gameplay-7.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-8.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - Habitat List da Eterna Forest",
+          "source_url": "https://muse.ai/files/1502987699566961/2330634680812119/cfjdeob9gir9l4xnitrr9vg7/platinum-reforged-gameplay-8.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-9.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - personalizacao do treinador",
+          "source_url": "https://muse.ai/files/1502987699566961/1373941081435449/ar0n5tpvalnpd8sfe77435y3/platinum-reforged-gameplay-9.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-10.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - personalizacao da treinadora",
+          "source_url": "https://muse.ai/files/1502987699566961/1494908655945796/n4qksqiq2xrkm9m2hh9qbl4z/platinum-reforged-gameplay-10.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-11.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - sala de batalha da escola",
+          "source_url": "https://muse.ai/files/1502987699566961/1033317173186382/spbjm9j0wnhrg5rvhl4xv0vq/platinum-reforged-gameplay-11.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-12.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - sala de batalha com Gengar",
+          "source_url": "https://muse.ai/files/1502987699566961/1881264582880517/7h7akpy2cqke4qc0hapvykqi/platinum-reforged-gameplay-12.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-13.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - sala de batalha com Grotle",
+          "source_url": "https://muse.ai/files/1502987699566961/3229010140637308/zqgvrac84ml7nbeldcfvindx/platinum-reforged-gameplay-13.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-14.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - sala de batalha com Garchomp",
+          "source_url": "https://muse.ai/files/1502987699566961/2202954836960586/cdol2a53rvin18sixc7suhjv/platinum-reforged-gameplay-14.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-15.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - sala da Elite Four",
+          "source_url": "https://muse.ai/files/1502987699566961/1231574815861443/n40kpx9geqol14ov6p1rylhc/platinum-reforged-gameplay-15.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-16.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - sala da campea Cynthia",
+          "source_url": "https://muse.ai/files/1502987699566961/1706459144525708/sy8hj6cktr6r2w18khcsgnuf/platinum-reforged-gameplay-16.webp"
+        },
+        {
+          "path": "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-17.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Platinum Reforged - batalha em dupla por link",
+          "source_url": "https://muse.ai/files/1502987699566961/1698701454942348/4yy8tn6ia14kowk89rfqowff/platinum-reforged-gameplay-17.webp"
+        }
+      ],
+      "patches": [],
+      "pending": [],
+      "request_sha256": "46eaedd01bd5b8c29bcf0cd80dee49ce3bec706553a2d1ad3dcc2b7cc788d004",
+      "asset_sha256": {
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-1.webp": "cc5358e4ce92d66358137296ecc648794df0eb9966887c277ad90c624b67503a",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-3.webp": "ad5601c9befac41d8e142eec52abf6e0a273e2bfb5a605e7bce2111e3ab022ef",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-4.webp": "3ffabf9d9511e1c131dfb8637f2fa4e6eb64f94e35fb9b0e9680c7496c37f780",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-5.webp": "d25c488a59f59a468b7294f10778bf48ca740f95988fb437facac49ada471805",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-6.webp": "8b7ef61c122392cb688430b1545720acd2749c03826701a967515834bc2bb65f",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-7.webp": "52f37833b3b61a00c97681d6ac4cb3211554b5b06f33be785ca6856ba40d4954",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-8.webp": "8fbb0caa3dba02699972a70ee952e95f1a5243144e1f6bd43a8ec26629b6c4c1",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-9.webp": "35accdc7a8bd7aae49d8b4f1c7779dbbc221914d84e81723eb125bde9ae5c72a",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-10.webp": "fab674a9bd80e856f02290ee8b1b8f66ec8554fc58b03741ecfb9a3a7da0447e",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-11.webp": "feb85425b30b260c0847bc7bcce539ba62b35f127bcacc1a13a82b072513e7d8",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-12.webp": "5e513f684a7cfc36b7c72429fce13b76bd29c1f731342466578d73a00a4f7d91",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-13.webp": "68fa50f48b2b2c6c0e5f5b1d618b2b939f389bd2939240ea6c9a76beec5f306e",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-14.webp": "9444df9fedfc269e4c6e8a140f55fde267d1c4a300bc0fb034ad4d887bf1f3f9",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-15.webp": "e47837b72a268c876c01a25b9b3d522f8a4c29e4b8d9e3edae3418c3cba6776c",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-16.webp": "0de503282fc700da2220f222bc86eece943a6703499498c25aa51d7b2465f6d4",
+        "screenshots/platinum-reforged/v0-7-4-beta/platinum-reforged-gameplay-17.webp": "3ce53ed5043a6d886a15ee2a531915001a848aaefd51b15c360d3916c903469d"
+      }
+    },
+    {
       "slug": "pokemon-boundless-black-2",
       "version": "v1.0.10",
       "post_id": "staging",
