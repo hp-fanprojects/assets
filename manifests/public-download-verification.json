@@ -135,6 +135,10 @@
     "bytes": 33529518,
     "sha256": "c2dd3842964718211145f59d539a211de124af0a12f80f9e2385d8ca3bd4843a"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/a8415ae9b377e470558bd041ffed5307e4f32da7/patches/monomyth/v1-2/monomyth_v1_2.bps": {
+    "bytes": 24200001,
+    "sha256": "336ae3581e55a35ef7122b08f1a628c45579206aac57fb8ad4a4e527deddea78"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/bca5cb0857eb43c7edd4dcb77e1f9dbc317baca5/patches/advance-z/v0-1-0/pokemon-advance-z-v0.1.0-english.bps": {
     "bytes": 18415273,
     "sha256": "01671149354b820d60b2b913d2920ba93a19cab05dead5b7aac0c8411f38d6ac"
