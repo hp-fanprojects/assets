@@ -1,0 +1,57 @@
+{
+  "slug": "platinum-emerald",
+  "version": "v0.54.9",
+  "platform": "GBA",
+  "screenshots": [],
+  "patches": [],
+  "tool_files": [
+    {
+      "path": "tools/platinum-emerald/v0-54-9/dados-principal.bps.gz",
+      "url": "https://platinumemerald.com/patch/files/pe_68224e67/platinum_emerald.bps.lzma",
+      "expected_bytes": 15188747,
+      "expected_sha256": "1c8032e5f8e3a5bbe77a911c2b698c0a9feeb2ce82babf45b5df28bd2c2798fc",
+      "expected_output_bytes": 17053493,
+      "expected_output_sha256": "b02d17748ab03cc4123f783082c08a864d7eeb48f7bd9ea2da8e6e82d1952c54",
+      "transform": "lzma-bps-to-gzip",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://platinumemerald.com/patch/"
+    },
+    {
+      "path": "tools/platinum-emerald/v0-54-9/dados-platinum-eu.bps.gz",
+      "url": "https://platinumemerald.com/patch/files/pe_68224e67/platinum_emerald_platinum_eu.bps.lzma",
+      "expected_bytes": 15189083,
+      "expected_sha256": "38d49356b263df0ac9d587f5a09395d5feaa90bbf8628a12d8868a1cb1fb2a5a",
+      "expected_output_bytes": 17053507,
+      "expected_output_sha256": "cca591a22e64469b5d628d6ab6a67544b7a48ed9c5157834e19780b5f849710f",
+      "transform": "lzma-bps-to-gzip",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://platinumemerald.com/patch/"
+    },
+    {
+      "path": "tools/platinum-emerald/v0-54-9/dados-firered-rev1.bps.gz",
+      "url": "https://platinumemerald.com/patch/files/pe_68224e67/platinum_emerald_firered_rev1.bps.lzma",
+      "expected_bytes": 15189311,
+      "expected_sha256": "24cbd5ee15613a06486d1fde1b06a6dab58815d649734540ee91f2df250ce6dc",
+      "expected_output_bytes": 17053485,
+      "expected_output_sha256": "f223099b7f1bd5d39670866cee0d28d1d7ba06b23a4d272b943c17cae430a7e9",
+      "transform": "lzma-bps-to-gzip",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://platinumemerald.com/patch/"
+    },
+    {
+      "path": "tools/platinum-emerald/v0-54-9/dados-firered-rev1-platinum-eu.bps.gz",
+      "url": "https://platinumemerald.com/patch/files/pe_68224e67/platinum_emerald_firered_rev1_platinum_eu.bps.lzma",
+      "expected_bytes": 15188667,
+      "expected_sha256": "e20ffc2c266b087cf55e566616ead7d3f6b88b5a07c00625372c988cf9afd9d5",
+      "expected_output_bytes": 17053493,
+      "expected_output_sha256": "48a0388c6a53c99318244b152b2785bf18acc50ef327de80eab8c480e9bf0975",
+      "transform": "lzma-bps-to-gzip",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://platinumemerald.com/patch/"
+    }
+  ]
+}

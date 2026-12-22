@@ -1,7 +1,7 @@
 """Import publicly distributed project screenshots and verified standalone BPS, UPS and IPS patches.
 Run in a checkout of hp-fanprojects/assets. No ROM files, no hidden endpoints.
 """
-import hashlib, json, os, re, struct, sys, zlib
+import gzip, hashlib, json, lzma, os, re, struct, sys, zlib
 from io import BytesIO
 from pathlib import Path
 from urllib.parse import urlparse, quote
@@ -326,13 +326,13 @@ def stage():
         fingerprint=hashlib.sha256(request_bytes).hexdigest()
         old=previous.get((slug,j["version"],str(j.get("post_id","staging"))))
         if old and not j.get("cover") and not any(x.get("auto_upload") for x in j.get("patches",[])) and not old.get("pending") and old.get("request_sha256")==fingerprint:
-            files=old.get("patches",[])+old.get("screenshots",[])
+            files=old.get("patches",[])+old.get("screenshots",[])+old.get("tool_files",[])
             hashes=old.get("asset_sha256",{})
             if all((ROOT/x["path"]).is_file() and not (ROOT/x["path"]).is_symlink() and hashes.get(x["path"])==hashlib.sha256((ROOT/x["path"]).read_bytes()).hexdigest() for x in files):
                 results.append(old)
                 print("UNCHANGED:",slug,j["version"],flush=True)
                 continue
-        r={"slug":slug,"version":j["version"],"post_id":str(j.get("post_id","staging")),"screenshots":[],"patches":[],"pending":[],"request_sha256":fingerprint}
+        r={"slug":slug,"version":j["version"],"post_id":str(j.get("post_id","staging")),"screenshots":[],"patches":[],"tool_files":[],"pending":[],"request_sha256":fingerprint}
         for n,s in enumerate(j.get("screenshots",[]),1):
             if not public_screenshot(s):
                 r["pending"].append(f"screenshot-{n}: public source missing or restricted"); continue
@@ -385,10 +385,45 @@ def stage():
                 if not dst.exists(): write(dst,data)
                 r["patches"].append({"path":str(dst.relative_to(ROOT)),"edition_id":edition,"version":j["version"],"platform":j["platform"],"format":s["format"],"base_sha256":(s.get("base_sha256") or "").lower(),"patch_sha256":digest,"source_url":s.get("release_page") or s.get("url") or s.get("permission_reference"),"source_verified":True,"redistribution_approved":True,"current":s.get("current",True),"base_name":s.get("base_name"),"language":s.get("language"),"edition":s.get("edition_name")})
             except Exception as e: r["pending"].append(f"{edition}: {e}")
+
+        for s in j.get("tool_files",[]):
+            # Arquivos de dados de ferramentas do site (ex.: criador que usa
+            # varias ROMs do leitor). Baixa da fonte, confere os hashes e,
+            # quando pedido, converte BPS em LZMA para BPS em gzip, formato
+            # que o navegador abre sem biblioteca externa.
+            nome=s.get("path","")
+            if not approved(s):
+                r["pending"].append(f"tool:{nome}: approval/source pending"); continue
+            try:
+                check(isinstance(nome,str) and re.fullmatch(r"tools/[a-z0-9][a-z0-9/_.-]*",nome) and ".." not in nome,"Invalid tool file path")
+                dst=ROOT/nome
+                check(dst.resolve().is_relative_to((ROOT/"tools").resolve()),"Invalid tool file path")
+                if dst.exists():
+                    data=dst.read_bytes()
+                    check(hashlib.sha256(data).hexdigest()==s["expected_output_sha256"],"Existing tool file hash mismatch")
+                    check(len(data)==s["expected_output_bytes"],"Existing tool file size mismatch")
+                    r["tool_files"].append({"path":nome,"bytes":len(data),"sha256":s["expected_output_sha256"],"source_url":s.get("release_page") or s.get("url")})
+                    continue
+                raw=read_file(s,LIMIT)
+                check(len(raw)==s["expected_bytes"],"Unexpected tool file size")
+                check(hashlib.sha256(raw).hexdigest()==s["expected_sha256"],"Tool file SHA-256 mismatch")
+                if s.get("transform")=="lzma-bps-to-gzip":
+                    bps=lzma.decompress(raw,format=lzma.FORMAT_ALONE)
+                    check(len(bps)>=16 and bps[:4]==b"BPS1","Not a standalone BPS patch")
+                    check(zlib.crc32(bps[:-4])&0xffffffff==struct.unpack("<I",bps[-4:])[0],"Invalid patch CRC")
+                    data=gzip.compress(bps,compresslevel=9,mtime=0)
+                else:
+                    check(not s.get("transform"),"Unsupported tool file transform")
+                    data=raw
+                check(len(data)==s["expected_output_bytes"],"Unexpected tool output size")
+                check(hashlib.sha256(data).hexdigest()==s["expected_output_sha256"],"Tool output SHA-256 mismatch")
+                write(dst,data)
+                r["tool_files"].append({"path":nome,"bytes":len(data),"sha256":s["expected_output_sha256"],"source_url":s.get("release_page") or s.get("url")})
+            except Exception as e: r["pending"].append(f"tool:{nome}: {e}")
         if j.get("cover"):
             try: r["cover"]=compose_cover(j,slug,version,r)
             except Exception as e: r["pending"].append(f"cover: {e}")
-        r["asset_sha256"]={x["path"]:hashlib.sha256((ROOT/x["path"]).read_bytes()).hexdigest() for x in r["patches"]+r["screenshots"]+([r["cover"]] if r.get("cover") else [])}
+        r["asset_sha256"]={x["path"]:hashlib.sha256((ROOT/x["path"]).read_bytes()).hexdigest() for x in r["patches"]+r["screenshots"]+r["tool_files"]+([r["cover"]] if r.get("cover") else [])}
         results.append(r)
     write_json(OUT,{"schema":1,"projects":results})
 def register(commit):
