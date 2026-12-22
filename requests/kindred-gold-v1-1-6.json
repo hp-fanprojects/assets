@@ -1,0 +1,24 @@
+{
+  "slug": "kindred-gold",
+  "version": "v1.1.6",
+  "platform": "NDS",
+  "patches": [
+    {
+      "edition_id": "english",
+      "format": "bps",
+      "filename": "KindredGold-1.1.6_0_4un3.bps",
+      "url": "https://muse.ai/files/1502987699566961/1777598530368432/xsh9387vq2l87apnulwydyu9/KindredGold-1.1.6_0_4un3.bps",
+      "expected_sha256": "16dbeed022a1a72639c6517d343b42545dc4f9a0417f84762848d84170feadf9",
+      "expected_bytes": 26197219,
+      "edition_name": "English",
+      "base_crc32": "c180a0e9",
+      "base_sha256": "65f02a56842b75aa92d775d56d657a56fe3fa993550b04dc20704ab82d760105",
+      "base_name": "Pokémon HeartGold Version (USA) Rev. 0",
+      "language": "en",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://kindredgold.net/",
+      "current": true
+    }
+  ]
+}
