@@ -69,6 +69,7 @@
           "edition": "English"
         }
       ],
+      "tool_files": [],
       "pending": [],
       "request_sha256": "65fa6bc81bcc9d023d10d3bb9584f267456eb45e7ecbea258038e2cfac44f5c4",
       "asset_sha256": {
@@ -401,6 +402,7 @@
       "post_id": "staging",
       "screenshots": [],
       "patches": [],
+      "tool_files": [],
       "pending": [
         "padrao: Invalid file size"
       ],
@@ -446,6 +448,7 @@
           "edition": "Português, golpes em inglês"
         }
       ],
+      "tool_files": [],
       "pending": [],
       "request_sha256": "e6b31a3d4a4fa1e967d03978708054dd33394976b01851fc0f73650da9c63c6a",
       "asset_sha256": {
@@ -800,6 +803,7 @@
         }
       ],
       "patches": [],
+      "tool_files": [],
       "pending": [],
       "request_sha256": "9e127b1bc2aadaadf1ce4f39358df0226b759e537cf53661e5b40b80f608753b",
       "asset_sha256": {
@@ -1177,6 +1181,7 @@
         }
       ],
       "patches": [],
+      "tool_files": [],
       "pending": [],
       "request_sha256": "c21be922e056dfad14b288f56bbbda71e4c808653bfaf0b4b59453ac9083d48d",
       "asset_sha256": {
@@ -1241,6 +1246,47 @@
       "asset_sha256": {
         "patches/inclement-emerald/v1-13/Inclement_Emerald.xdelta": "37aef691cb448bbe1fff777e19c5dd3c35a63e8ffd0ebd89f97e0a0daa0853e7",
         "patches/inclement-emerald/v1-13/Inclement-Emerald-Custom-UI.bps": "26621337fdee0fdd691a1f4f7845bb761eb5394479b167cd34070518537a6761"
+      }
+    },
+    {
+      "slug": "platinum-emerald",
+      "version": "v0.54.9",
+      "post_id": "staging",
+      "screenshots": [],
+      "patches": [],
+      "tool_files": [
+        {
+          "path": "tools/platinum-emerald/v0-54-9/dados-principal.bps.gz",
+          "bytes": 17053493,
+          "sha256": "b02d17748ab03cc4123f783082c08a864d7eeb48f7bd9ea2da8e6e82d1952c54",
+          "source_url": "https://platinumemerald.com/patch/"
+        },
+        {
+          "path": "tools/platinum-emerald/v0-54-9/dados-platinum-eu.bps.gz",
+          "bytes": 17053507,
+          "sha256": "cca591a22e64469b5d628d6ab6a67544b7a48ed9c5157834e19780b5f849710f",
+          "source_url": "https://platinumemerald.com/patch/"
+        },
+        {
+          "path": "tools/platinum-emerald/v0-54-9/dados-firered-rev1.bps.gz",
+          "bytes": 17053485,
+          "sha256": "f223099b7f1bd5d39670866cee0d28d1d7ba06b23a4d272b943c17cae430a7e9",
+          "source_url": "https://platinumemerald.com/patch/"
+        },
+        {
+          "path": "tools/platinum-emerald/v0-54-9/dados-firered-rev1-platinum-eu.bps.gz",
+          "bytes": 17053493,
+          "sha256": "48a0388c6a53c99318244b152b2785bf18acc50ef327de80eab8c480e9bf0975",
+          "source_url": "https://platinumemerald.com/patch/"
+        }
+      ],
+      "pending": [],
+      "request_sha256": "3553f54f11abd669cd91a467267917cc103b69f80c7279b0bd1933a057c2698a",
+      "asset_sha256": {
+        "tools/platinum-emerald/v0-54-9/dados-principal.bps.gz": "b02d17748ab03cc4123f783082c08a864d7eeb48f7bd9ea2da8e6e82d1952c54",
+        "tools/platinum-emerald/v0-54-9/dados-platinum-eu.bps.gz": "cca591a22e64469b5d628d6ab6a67544b7a48ed9c5157834e19780b5f849710f",
+        "tools/platinum-emerald/v0-54-9/dados-firered-rev1.bps.gz": "f223099b7f1bd5d39670866cee0d28d1d7ba06b23a4d272b943c17cae430a7e9",
+        "tools/platinum-emerald/v0-54-9/dados-firered-rev1-platinum-eu.bps.gz": "48a0388c6a53c99318244b152b2785bf18acc50ef327de80eab8c480e9bf0975"
       }
     },
     {
@@ -1669,6 +1715,7 @@
       "post_id": "staging",
       "screenshots": [],
       "patches": [],
+      "tool_files": [],
       "pending": [],
       "request_sha256": "95cc1d433808efde8065554d0d7b023424d106e8d6fec3b325fa6af8f99e39b8",
       "cover": {
@@ -2428,6 +2475,7 @@
           "edition": "Edição em inglês"
         }
       ],
+      "tool_files": [],
       "pending": [],
       "request_sha256": "27352200040b4a0ab427ea3fb83bb5104fa66caa419f7e63b2fc6ba9ab4d6b66",
       "asset_sha256": {
@@ -2850,6 +2898,7 @@
           "edition": "Edição em inglês"
         }
       ],
+      "tool_files": [],
       "pending": [
         "spanish: UPS base CRC mismatch"
       ],
@@ -2864,6 +2913,7 @@
       "post_id": "3231989132470257199",
       "screenshots": [],
       "patches": [],
+      "tool_files": [],
       "pending": [
         "english: UPS base CRC mismatch"
       ],
@@ -3095,6 +3145,7 @@
         }
       ],
       "patches": [],
+      "tool_files": [],
       "pending": [],
       "request_sha256": "b0aa7c1c0b390f508883cf5008ad44447132eecf1cd978e6dddcd5232da0deb7",
       "cover": {
@@ -3146,6 +3197,7 @@
           "edition": "Edição em inglês"
         }
       ],
+      "tool_files": [],
       "pending": [],
       "request_sha256": "68dede93d5a9dd11a0ff867868c57be3450c5310ebb4a47fe895ff53ae1fb541",
       "asset_sha256": {
@@ -3856,6 +3908,7 @@
         }
       ],
       "patches": [],
+      "tool_files": [],
       "pending": [],
       "request_sha256": "601bbbdd9aa5bfa201eb1acd89be8a6465dec520b61d9ca04fa6ea755c94bd76",
       "asset_sha256": {
