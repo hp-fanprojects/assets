@@ -4531,6 +4531,43 @@
       "slug": "rougerogue",
       "version": "v1.0.2",
       "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-1.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon RougeRogue - tela de título",
+          "source_url": "https://muse.ai/files/1502987699566961/1104864562604807/ikyfvwin08l2hvon0f21pihw/rougerogue-gameplay-1.webp"
+        },
+        {
+          "path": "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-4.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon RougeRogue - batalha contra Campeão",
+          "source_url": "https://muse.ai/files/1502987699566961/1758119942548826/ehnnw6kjwl74kis9flwghyvf/rougerogue-gameplay-4.webp"
+        },
+        {
+          "path": "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-5.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon RougeRogue - batalha com Jolteon",
+          "source_url": "https://muse.ai/files/1502987699566961/1099956853057772/ue4szbn3u6vidseqmk6zmn52/rougerogue-gameplay-5.webp"
+        }
+      ],
+      "patches": [],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "b0fdade3754336c74eb29fb3b118cb3c2701d39baa13e5b7fbe610fff5f9110e",
+      "asset_sha256": {
+        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-1.webp": "1bcf1b16ada7e6417c02b0f26c3bd387dc6515c0486a52389b3865dbdfafb193",
+        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-4.webp": "d664d48dadf062530f8344657270defc39cc16a0487c6f837f6ffbbf05c4d4e5",
+        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-5.webp": "1827f6aaae9843d339794281ea5e671b3163d23bf067a813fac4cb9b018c2515"
+      }
+    },
+    {
+      "slug": "rougerogue",
+      "version": "v1.0.2",
+      "post_id": "staging",
       "screenshots": [],
       "patches": [],
       "tool_files": [],
