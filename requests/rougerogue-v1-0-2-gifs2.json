@@ -1,0 +1,39 @@
+{
+  "slug": "rougerogue",
+  "version": "v1.0.2",
+  "platform": "GBA",
+  "screenshots": [],
+  "patches": [],
+  "tool_files": [
+    {
+      "path": "tools/rougerogue/v1-0-2/rougerogue-gameplay-1.gif",
+      "url": "https://muse.ai/files/1502987699566961/1948934462756388/h36qsjnpm7ppk3bg49wmou7l/rougerogue-gameplay-1.gif",
+      "expected_bytes": 45397,
+      "expected_sha256": "6c6e75f5be8af692a5566853ceda474a729e9ba7514ff3876b11a9e3f05b5246",
+      "expected_output_bytes": 45397,
+      "expected_output_sha256": "6c6e75f5be8af692a5566853ceda474a729e9ba7514ff3876b11a9e3f05b5246",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "path": "tools/rougerogue/v1-0-2/rougerogue-gameplay-4.gif",
+      "url": "https://muse.ai/files/1502987699566961/1892554895100648/cthaomijnovz7bwrd0zy19md/rougerogue-gameplay-4.gif",
+      "expected_bytes": 1268556,
+      "expected_sha256": "8c2c21a046c4bcd3827cdab6ed2d5786b65fa6e372a4ddbdf70d321526948fcb",
+      "expected_output_bytes": 1268556,
+      "expected_output_sha256": "8c2c21a046c4bcd3827cdab6ed2d5786b65fa6e372a4ddbdf70d321526948fcb",
+      "source_verified": true,
+      "public_project_screenshot": true
+    },
+    {
+      "path": "tools/rougerogue/v1-0-2/rougerogue-gameplay-5.gif",
+      "url": "https://muse.ai/files/1502987699566961/937027836166249/vly2w1z72u2lz6nw67wgcgdq/rougerogue-gameplay-5.gif",
+      "expected_bytes": 952158,
+      "expected_sha256": "cd3efeda650b615b7aa9e86996cba9216745a0e651667103e0a1dd2448b32341",
+      "expected_output_bytes": 952158,
+      "expected_output_sha256": "cd3efeda650b615b7aa9e86996cba9216745a0e651667103e0a1dd2448b32341",
+      "source_verified": true,
+      "public_project_screenshot": true
+    }
+  ]
+}
