@@ -823,6 +823,27 @@
       "post_id": "staging",
       "screenshots": [
         {
+          "path": "screenshots/ghost-grey/v1-0-5/ghost-grey-gameplay-8-animado.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Ghost Grey Version - cena misteriosa animada",
+          "source_url": "https://muse.ai/files/1502987699566961/41604640769126713/g7xu5h80ftzxmk6bba4j7wo8/ghost-grey-gameplay-8-animado.webp"
+        }
+      ],
+      "patches": [],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "71ec2921202200f85db0a2c420a740993d0b98f792c7971cbf04b38df6b989ce",
+      "asset_sha256": {
+        "screenshots/ghost-grey/v1-0-5/ghost-grey-gameplay-8-animado.webp": "b9f36a10e3c32c3692262d50c1d0ec36dbd202ba24abc80da9962cc6bcb27608"
+      }
+    },
+    {
+      "slug": "ghost-grey",
+      "version": "v1.0.5",
+      "post_id": "staging",
+      "screenshots": [
+        {
           "path": "screenshots/ghost-grey/v1-0-5/01.webp",
           "width": 240,
           "height": 160,
