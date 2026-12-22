@@ -4369,6 +4369,123 @@
       }
     },
     {
+      "slug": "sacred-gold-reforged",
+      "version": "alpha-5a",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-1.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Sacred Gold Reforged - batalha contra Falkner com visual da quinta geração",
+          "source_url": "https://muse.ai/files/1502987699566961/1716873546737547/bd52ckbmeei41c2j3pluqa8j/sacred-gold-reforged-gameplay-1.webp"
+        },
+        {
+          "path": "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-2.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Sacred Gold Reforged - Quilava enfrentando Butterfree",
+          "source_url": "https://muse.ai/files/1502987699566961/41414938184771116/26w9vzl2x4rt80msw8hmdmc1/sacred-gold-reforged-gameplay-2.webp"
+        },
+        {
+          "path": "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-3.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Sacred Gold Reforged - batalha contra Morty",
+          "source_url": "https://muse.ai/files/1502987699566961/1231242839583466/3ymk3z04yx1npcqhcntx8u4x/sacred-gold-reforged-gameplay-3.webp"
+        },
+        {
+          "path": "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-4.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Sacred Gold Reforged - desafio do líder Chuck",
+          "source_url": "https://muse.ai/files/1502987699566961/1130924953266875/ihua7lwasxdhyxc0puo6a6kc/sacred-gold-reforged-gameplay-4.webp"
+        },
+        {
+          "path": "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-5.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Sacred Gold Reforged - batalha na caverna de gelo",
+          "source_url": "https://muse.ai/files/1502987699566961/1641699377762069/hssl6pcwyrmf6ho3wlno9hcp/sacred-gold-reforged-gameplay-5.webp"
+        },
+        {
+          "path": "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-6.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Sacred Gold Reforged - desafio da líder Clair",
+          "source_url": "https://muse.ai/files/1502987699566961/1144902115252602/n837id6jf0i00l3i93q7q85r/sacred-gold-reforged-gameplay-6.webp"
+        },
+        {
+          "path": "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-7.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Sacred Gold Reforged - batalha com Pokémon da quinta geração",
+          "source_url": "https://muse.ai/files/1502987699566961/1484246580586853/oan3v4uh7m78nbn83w5widrm/sacred-gold-reforged-gameplay-7.webp"
+        },
+        {
+          "path": "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-8.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Sacred Gold Reforged - batalha contra Koga",
+          "source_url": "https://muse.ai/files/1502987699566961/1009663561827678/96pv3ywwgbykwgquwzf5vt3x/sacred-gold-reforged-gameplay-8.webp"
+        },
+        {
+          "path": "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-9.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Sacred Gold Reforged - Heracross enfrentando Hitmontop",
+          "source_url": "https://muse.ai/files/1502987699566961/1005294365663216/bv9ru4gi46ye1dtituc3jrif/sacred-gold-reforged-gameplay-9.webp"
+        },
+        {
+          "path": "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-10.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Sacred Gold Reforged - batalha contra Lance",
+          "source_url": "https://muse.ai/files/1502987699566961/4493631520890032/gbyqlsbdaf6zu3dtzbsunz84/sacred-gold-reforged-gameplay-10.webp"
+        },
+        {
+          "path": "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-11.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Sacred Gold Reforged - Meganium enfrentando Omastar",
+          "source_url": "https://muse.ai/files/1502987699566961/2908584716195417/mxkom55q2qxo3qnwpowv4bnk/sacred-gold-reforged-gameplay-11.webp"
+        },
+        {
+          "path": "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-12.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Sacred Gold Reforged - desafio da líder Erika",
+          "source_url": "https://muse.ai/files/1502987699566961/1325843949734893/i269jw9ro28emep6ft953qit/sacred-gold-reforged-gameplay-12.webp"
+        }
+      ],
+      "patches": [],
+      "tool_files": [
+        {
+          "path": "tools/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-alpha5a.xdelta",
+          "bytes": 8819646,
+          "sha256": "04e80e153d7ce02b9b2959d23c2dd8e390d8489c3ebf5ad6c77d68247866a8c1",
+          "source_url": "https://oliverdesa.github.io/Sacred-Gold-Reforged/"
+        }
+      ],
+      "pending": [],
+      "request_sha256": "b3d633bbe8d266705da16326a168bc75600255842c92beeeac6f0134ff5135f8",
+      "asset_sha256": {
+        "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-1.webp": "234900c2dd8a4a7c4401ccedb09ee0851eef751c80b5637f6ed9bdf199a3ab59",
+        "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-2.webp": "b4e25806be79aea4cdf6ba303e1b0f662d437307e1b129fcf2ea40bed5a833d5",
+        "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-3.webp": "aeaa3961fd25ed63f46dacc9f9adf9498f67644712a1029f41956cb624ea2908",
+        "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-4.webp": "5e69533938ef3612417e5ee90856ab2cb89fd45b68a88d207e4ded15297434b2",
+        "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-5.webp": "94269f04b867b22a346914bf5022571ef2531ec69724dad78021db78d8ccec5f",
+        "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-6.webp": "dd6f65e0b78913e479fa36a8fd7bcb8fbf88d8085b0b5eee8004a54d0dedf8e5",
+        "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-7.webp": "7e44d50094be50b0341663fe54b61c7874dc65b690072c788f0d9b29cddfbb9a",
+        "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-8.webp": "6502ade48fd7c620759585bc9d5fc2d3f3de410261a07ea8642bebe4f793dac9",
+        "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-9.webp": "2ef084c0529f26ea2172fdd6cc6eaaa765c7b2e7e69f632ad9282088dac38735",
+        "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-10.webp": "e485da7900845caf648dfecd1639458fea631e2b405442a111f5342c98f4148b",
+        "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-11.webp": "d9d8cbe5b4336d7b1c638a2064c01563032b8404b72cd533f61bd810bf736be0",
+        "screenshots/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-gameplay-12.webp": "89de45c7686e0c4789cc9b5c901c664040a079fada6bfdfb0fd31861f3a2ea4c",
+        "tools/sacred-gold-reforged/alpha-5a/sacred-gold-reforged-alpha5a.xdelta": "04e80e153d7ce02b9b2959d23c2dd8e390d8489c3ebf5ad6c77d68247866a8c1"
+      }
+    },
+    {
       "slug": "super-light-platinum-ultimate",
       "version": "v2.5",
       "post_id": "staging",
