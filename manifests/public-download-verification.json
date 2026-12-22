@@ -43,6 +43,10 @@
     "bytes": 10960811,
     "sha256": "f873f74c8db391383aa82a515a33520c3bc1bd30e4013d3883f5fe54fd1c3478"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/7847c0cbd6b84b672da819faa1ad611902cc7ca8/patches/kindred-gold/v1-1-6/KindredGold-1.1.6_0_4un3.bps": {
+    "bytes": 26197219,
+    "sha256": "16dbeed022a1a72639c6517d343b42545dc4f9a0417f84762848d84170feadf9"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/86eacb09ae51ead6e38500da4c51002c6a1291d9/patches/advance-z/v0-1-1/pokemon-advance-z-v0.1.0-english.bps": {
     "bytes": 18415273,
     "sha256": "01671149354b820d60b2b913d2920ba93a19cab05dead5b7aac0c8411f38d6ac"
