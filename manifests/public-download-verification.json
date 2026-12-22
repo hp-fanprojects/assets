@@ -23,6 +23,10 @@
     "bytes": 26107384,
     "sha256": "415be5932e602779b746708ccb77314337bff7fd75336408beebb09c2c96ab30"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/540d2ac1c45be18233c82b5b1039d6c569131bf0/patches/rougerogue/v1-0-2/RougeRogue-v1.0.2.bps": {
+    "bytes": 26174096,
+    "sha256": "bfc9eb873e910824ee9e823a97a4ca40f73f51ed59781bde2ba88b27c7b40638"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/639b589738b92282f5811c5656292c08028fa33e/patches/unbound/v2-1-1-1/Unbound-2-1-1-1.ups": {
     "bytes": 26489729,
     "sha256": "9b321914cf4acc22f6ef842cfab837a42d5ca031b76b88cb6a9d05818c8c04fa"
