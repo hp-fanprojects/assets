@@ -4531,6 +4531,21 @@
       "slug": "rougerogue",
       "version": "v1.0.2",
       "post_id": "staging",
+      "screenshots": [],
+      "patches": [],
+      "tool_files": [],
+      "pending": [
+        "tool:screenshots/rougerogue/v1-0-2/rougerogue-gameplay-1.gif: approval/source pending",
+        "tool:screenshots/rougerogue/v1-0-2/rougerogue-gameplay-4.gif: approval/source pending",
+        "tool:screenshots/rougerogue/v1-0-2/rougerogue-gameplay-5.gif: approval/source pending"
+      ],
+      "request_sha256": "1d6385cd24b661591be93c0cfaaaffd5c466f8618b2bf9c8a9edee742b6863f9",
+      "asset_sha256": {}
+    },
+    {
+      "slug": "rougerogue",
+      "version": "v1.0.2",
+      "post_id": "staging",
       "screenshots": [
         {
           "path": "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-2.webp",
