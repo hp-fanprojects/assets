@@ -4528,6 +4528,109 @@
       }
     },
     {
+      "slug": "rougerogue",
+      "version": "v1.0.2",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-2.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon RougeRogue - escolha de personagem masculino",
+          "source_url": "https://muse.ai/files/1502987699566961/1490766546498643/2ww2wgnhcg0hhjnauk23tjqe/rougerogue-gameplay-2.webp"
+        },
+        {
+          "path": "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-3.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon RougeRogue - escolha de personagem feminino",
+          "source_url": "https://muse.ai/files/1502987699566961/2116857772306798/8po26zmz1439c7gqhcwofevv/rougerogue-gameplay-3.webp"
+        },
+        {
+          "path": "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-6.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon RougeRogue - batalha em dupla no templo",
+          "source_url": "https://muse.ai/files/1502987699566961/2743865016074550/j7jg6yz1058yunk4she7yrhh/rougerogue-gameplay-6.webp"
+        },
+        {
+          "path": "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-7.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon RougeRogue - batalha na floresta nevada",
+          "source_url": "https://muse.ai/files/1502987699566961/2780989452315489/izx402qty7lor7bz1bb9n3dq/rougerogue-gameplay-7.webp"
+        },
+        {
+          "path": "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-8.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon RougeRogue - desafio da líder Elesa",
+          "source_url": "https://muse.ai/files/1502987699566961/1052023897181857/meizruq33hrt9l7ox0rgriqj/rougerogue-gameplay-8.webp"
+        },
+        {
+          "path": "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-9.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon RougeRogue - desafio do treinador Beet",
+          "source_url": "https://muse.ai/files/1502987699566961/1132117066329620/u29wcp1pyussq3wqygx7vur0/rougerogue-gameplay-9.webp"
+        },
+        {
+          "path": "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-10.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon RougeRogue - batalha nas ruínas contra Dragonite",
+          "source_url": "https://muse.ai/files/1502987699566961/2213983242812004/r6cgr8vb7ws9pf6g3dsl1a5c/rougerogue-gameplay-10.webp"
+        },
+        {
+          "path": "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-11.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon RougeRogue - batalha no espaço contra Rayquaza",
+          "source_url": "https://muse.ai/files/1502987699566961/1579490480668702/1xrl7kyn1ndc33nee3pfnr6p/rougerogue-gameplay-11.webp"
+        },
+        {
+          "path": "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-12.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon RougeRogue - desafio de Jessie e James",
+          "source_url": "https://muse.ai/files/1502987699566961/1199259685889606/nizygriumu4abw4qmv722vh5/rougerogue-gameplay-12.webp"
+        }
+      ],
+      "patches": [
+        {
+          "path": "patches/rougerogue/v1-0-2/RougeRogue-v1.0.2.bps",
+          "edition_id": "padrao",
+          "version": "v1.0.2",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "bfc9eb873e910824ee9e823a97a4ca40f73f51ed59781bde2ba88b27c7b40638",
+          "source_url": "https://www.hackdex.app/hack/pokemon-rouge-rogue",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês"
+        }
+      ],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "fc459a0f9c7a30a34288f9feb161cbf95f7497d6ffa0594598c968e79449172b",
+      "asset_sha256": {
+        "patches/rougerogue/v1-0-2/RougeRogue-v1.0.2.bps": "bfc9eb873e910824ee9e823a97a4ca40f73f51ed59781bde2ba88b27c7b40638",
+        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-2.webp": "cf11c75ce24837fecdadedccb41a1581f8ba9554b535ea3686d7c4c5cdb99dfd",
+        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-3.webp": "429626c68426ef258f1e6c5fb034e35c68beeef6b4e0e9408ed2e211f834a2c2",
+        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-6.webp": "a5b73cf32e6ac68da41b8de5353cf67ea4b88cc49d4fcf1f54a354d794d79600",
+        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-7.webp": "add703193ebf4abdd558350206affa3e03465ec7f9a22c71b2bdf70dd48c8348",
+        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-8.webp": "5521612e55546ad31f51a23266773a42ea02a1e1fec741cb09879d0017a38ce6",
+        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-9.webp": "6b774d480d6475c74861ce7ea3396e87cb8f4385fb05d1c2fd765450d177448a",
+        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-10.webp": "34fcd921f5ebf9bd5a86baaa84be1706a889a8ec362fc1fdb330b31fd5574d9d",
+        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-11.webp": "a89ba105a1cf2295cef6d02c7e4305565fbd4154e0b12b6aaa8c6a5ce7c8863e",
+        "screenshots/rougerogue/v1-0-2/rougerogue-gameplay-12.webp": "c4508631d70749575ef0d88bf295233554f5466c602c4a6947113107ff2bd812"
+      }
+    },
+    {
       "slug": "sacred-gold-reforged",
       "version": "alpha-5a",
       "post_id": "staging",
