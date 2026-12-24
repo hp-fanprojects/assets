@@ -15,6 +15,22 @@
     "bytes": 14752314,
     "sha256": "fd94e9494fa113dcd0163c25b5eb27f777914183802925d24357a7f4101549fe"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/3c35d51235b0931259d8442c4136b97e040bf8ff/patches/crystal-clear/v2-6-1/2_6_1_ColorFilter_1_0.bps": {
+    "bytes": 1231772,
+    "sha256": "16a862f64bb0aa1fa9b1af6e88b4efa3ba6daaf62cc71ef510cdb8101616a2f6"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/3c35d51235b0931259d8442c4136b97e040bf8ff/patches/crystal-clear/v2-6-1/2_6_1_ColorFilter_1_1.bps": {
+    "bytes": 1231769,
+    "sha256": "a4b1df764d90acf6adc10a756a376d60dfdc789e0c15565f5ef955f844d6e2d1"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/3c35d51235b0931259d8442c4136b97e040bf8ff/patches/crystal-clear/v2-6-1/2_6_1_Standard_1_0.bps": {
+    "bytes": 1227865,
+    "sha256": "4a4627a6ba98e93bfafa55670be1dc8ae46ea8c539be02756750197845bcb924"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/3c35d51235b0931259d8442c4136b97e040bf8ff/patches/crystal-clear/v2-6-1/2_6_1_Standard_1_1.bps": {
+    "bytes": 1227862,
+    "sha256": "08c6ac26b70e8414961353da5ad6dd6ce4813b61f4f9f2e02ca86e1c3dd3d631"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/3d7ec31178065063df4e708262a99d88f28011d4/patches/pokemon-radical-red/v4-1/4.1.ups": {
     "bytes": 18629021,
     "sha256": "cc9279e126540f8f43088d4678bf72479da44e9e8c8c466372d5a1a0e0a5a223"
