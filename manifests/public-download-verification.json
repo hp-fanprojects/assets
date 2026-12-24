@@ -15,6 +15,18 @@
     "bytes": 14752314,
     "sha256": "fd94e9494fa113dcd0163c25b5eb27f777914183802925d24357a7f4101549fe"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/27cb77664145d9275659ea71475b748e56c82188/patches/adamant-lustrous-griseous/v1-1-1/Pokemon_Adamant_Diamond_v1.1.1.bps": {
+    "bytes": 55601438,
+    "sha256": "b97a7e465953b7ca8c54f9568c42d5c74f8ac850738df1fa110169d284685f54"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/27cb77664145d9275659ea71475b748e56c82188/patches/adamant-lustrous-griseous/v1-1-1/Pokemon_Griseous_Platinum_v1.1.1.bps": {
+    "bytes": 60671389,
+    "sha256": "66fcae2c0f41ae06ba43f15e0119dc9bd73198387fb121e67c0e162a8ce5ce3e"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/27cb77664145d9275659ea71475b748e56c82188/patches/adamant-lustrous-griseous/v1-1-1/Pokemon_Lustrous_Pearl_v1.1.1.bps": {
+    "bytes": 55157149,
+    "sha256": "b7abfda1e4014e7f976b4793fc55bffd06694cb612f5aca0ead245b291769056"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/3c35d51235b0931259d8442c4136b97e040bf8ff/patches/crystal-clear/v2-6-1/2_6_1_ColorFilter_1_0.bps": {
     "bytes": 1231772,
     "sha256": "16a862f64bb0aa1fa9b1af6e88b4efa3ba6daaf62cc71ef510cdb8101616a2f6"
