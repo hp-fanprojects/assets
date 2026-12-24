@@ -1,0 +1,173 @@
+{
+  "slug": "crystal-clear",
+  "version": "v2.6.1",
+  "platform": "GBC",
+  "patches": [
+    {
+      "edition_id": "standard-rev0",
+      "format": "bps",
+      "filename": "2_6_1_Standard_1_0.bps",
+      "url": "https://muse.ai/files/1502987699566961/1411568507554228/gds68x1fi08qfy6ao9q9s1e0/2_6_1_Standard_1_0.bps",
+      "expected_sha256": "4a4627a6ba98e93bfafa55670be1dc8ae46ea8c539be02756750197845bcb924",
+      "expected_bytes": 1227865,
+      "edition_name": "Standard Rev. 0",
+      "base_crc32": "ee6f5188",
+      "base_sha256": "d6702e353dcbe2d2c69183046c878ef13a0dae4006e8cdff521cca83dd1582fe",
+      "base_name": "Pokémon Crystal (USA, Europe) Rev. 0",
+      "language": "en",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://shockslayer.com/",
+      "current": true
+    },
+    {
+      "edition_id": "standard-rev1",
+      "format": "bps",
+      "filename": "2_6_1_Standard_1_1.bps",
+      "url": "https://muse.ai/files/1502987699566961/1517578956921828/gdld79yr1npqckx24uog7k2c/2_6_1_Standard_1_1.bps",
+      "expected_sha256": "08c6ac26b70e8414961353da5ad6dd6ce4813b61f4f9f2e02ca86e1c3dd3d631",
+      "expected_bytes": 1227862,
+      "edition_name": "Standard Rev. 1",
+      "base_crc32": "3358e30a",
+      "base_sha256": "fdcc3c8c43813cf8731fc037d2a6d191bac75439c34b24ba1c27526e6acdc8a2",
+      "base_name": "Pokémon Crystal (USA, Europe) Rev. 1",
+      "language": "en",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://shockslayer.com/",
+      "current": true
+    },
+    {
+      "edition_id": "colorfilter-rev0",
+      "format": "bps",
+      "filename": "2_6_1_ColorFilter_1_0.bps",
+      "url": "https://muse.ai/files/1502987699566961/1147288278072909/p3g5n5eb9laloptojzbawmfp/2_6_1_ColorFilter_1_0.bps",
+      "expected_sha256": "16a862f64bb0aa1fa9b1af6e88b4efa3ba6daaf62cc71ef510cdb8101616a2f6",
+      "expected_bytes": 1231772,
+      "edition_name": "Color Filter Rev. 0",
+      "base_crc32": "ee6f5188",
+      "base_sha256": "d6702e353dcbe2d2c69183046c878ef13a0dae4006e8cdff521cca83dd1582fe",
+      "base_name": "Pokémon Crystal (USA, Europe) Rev. 0",
+      "language": "en",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://shockslayer.com/",
+      "current": true
+    },
+    {
+      "edition_id": "colorfilter-rev1",
+      "format": "bps",
+      "filename": "2_6_1_ColorFilter_1_1.bps",
+      "url": "https://muse.ai/files/1502987699566961/1488862009344012/h00ddrxd40t0lrruyxsuzpc9/2_6_1_ColorFilter_1_1.bps",
+      "expected_sha256": "a4b1df764d90acf6adc10a756a376d60dfdc789e0c15565f5ef955f844d6e2d1",
+      "expected_bytes": 1231769,
+      "edition_name": "Color Filter Rev. 1",
+      "base_crc32": "3358e30a",
+      "base_sha256": "fdcc3c8c43813cf8731fc037d2a6d191bac75439c34b24ba1c27526e6acdc8a2",
+      "base_name": "Pokémon Crystal (USA, Europe) Rev. 1",
+      "language": "en",
+      "source_verified": true,
+      "public_creator_release": true,
+      "release_page": "https://shockslayer.com/",
+      "current": true
+    }
+  ],
+  "screenshots": [
+    {
+      "url": "https://muse.ai/files/1502987699566961/2115681155793060/mhqs0kb2ee7et0cawzxjjrc4/crystal-clear-gameplay-1.webp",
+      "filename": "crystal-clear-gameplay-1.webp",
+      "alt": "Pokémon Crystal Clear - personalização do personagem",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://shockslayer.com/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1717270636717454/1pbc821zsl63snzzh9gdw498/crystal-clear-gameplay-2.webp",
+      "filename": "crystal-clear-gameplay-2.webp",
+      "alt": "Pokémon Crystal Clear - menu do jogo",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://shockslayer.com/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1490838076579968/y46kyrvm538y11syzimibiye/crystal-clear-gameplay-3.webp",
+      "filename": "crystal-clear-gameplay-3.webp",
+      "alt": "Pokémon Crystal Clear - Pokédex",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://shockslayer.com/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1173522998788504/90na6shoz7ea6r20a4557nml/crystal-clear-gameplay-4.webp",
+      "filename": "crystal-clear-gameplay-4.webp",
+      "alt": "Pokémon Crystal Clear - resumo do Pokémon",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://shockslayer.com/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1058468230630969/4ijjcef6y6kllh0qpo4j1ru1/crystal-clear-gameplay-5.webp",
+      "filename": "crystal-clear-gameplay-5.webp",
+      "alt": "Pokémon Crystal Clear - mapa de Johto",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://shockslayer.com/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1488580842705371/mkj8z4r58yy2l0nyoqcly1b2/crystal-clear-gameplay-6.webp",
+      "filename": "crystal-clear-gameplay-6.webp",
+      "alt": "Pokémon Crystal Clear - Pokémon seguindo o treinador",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://shockslayer.com/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1490983602417616/5sqvxcr5trhg5lso3y8hpbdl/crystal-clear-gameplay-7.webp",
+      "filename": "crystal-clear-gameplay-7.webp",
+      "alt": "Pokémon Crystal Clear - equipe",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://shockslayer.com/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1203447628813620/m6fxii5upfvrc8a1pg7ld7cz/crystal-clear-gameplay-8.webp",
+      "filename": "crystal-clear-gameplay-8.webp",
+      "alt": "Pokémon Crystal Clear - cidade de Johto",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://shockslayer.com/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1680786643797547/zovthue28i79myznlk8kd1gj/crystal-clear-gameplay-9.webp",
+      "filename": "crystal-clear-gameplay-9.webp",
+      "alt": "Pokémon Crystal Clear - rota de grama",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://shockslayer.com/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/3081515882202749/xcnyr8e2xsefw9x1s8iilf8m/crystal-clear-gameplay-10.webp",
+      "filename": "crystal-clear-gameplay-10.webp",
+      "alt": "Pokémon Crystal Clear - caça-níqueis",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://shockslayer.com/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1852499232568681/eyxn7z4ri12h255553qx8bde/crystal-clear-gameplay-11.webp",
+      "filename": "crystal-clear-gameplay-11.webp",
+      "alt": "Pokémon Crystal Clear - batalha contra a Elite Four",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://shockslayer.com/"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1492855342447036/rna3xt1mhld0fvyr65lxshqp/crystal-clear-gameplay-12.webp",
+      "filename": "crystal-clear-gameplay-12.webp",
+      "alt": "Pokémon Crystal Clear - batalha",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://shockslayer.com/"
+    }
+  ]
+}
