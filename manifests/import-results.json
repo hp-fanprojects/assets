@@ -761,6 +761,131 @@
       }
     },
     {
+      "slug": "fr-definitivo",
+      "version": "v2.0.4",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-1.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon FireRed Definitivo - tela de título",
+          "source_url": "https://muse.ai/files/1502987699566961/1524897506263864/0vgg371yb9ps317jg3c41zxm/firered-definitivo-gameplay-1.webp"
+        },
+        {
+          "path": "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-2.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon FireRed Definitivo - Professor Carvalho",
+          "source_url": "https://muse.ai/files/1502987699566961/1164065273298831/0cx92tb7mqmqczvf3c8fcvm4/firered-definitivo-gameplay-2.webp"
+        },
+        {
+          "path": "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-3.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon FireRed Definitivo - início da jornada",
+          "source_url": "https://muse.ai/files/1502987699566961/4775462236018182/x716imtxtt2jtg317cfde401/firered-definitivo-gameplay-3.webp"
+        },
+        {
+          "path": "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-4.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon FireRed Definitivo - escolha de personagem",
+          "source_url": "https://muse.ai/files/1502987699566961/1934207957572569/2g4gnie0a23cjgw1b73bx9v8/firered-definitivo-gameplay-4.webp"
+        },
+        {
+          "path": "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-5.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon FireRed Definitivo - laboratório do Carvalho",
+          "source_url": "https://muse.ai/files/1502987699566961/29469952182656111/k5k35jzgdtswfiokix86gae8/firered-definitivo-gameplay-5.webp"
+        },
+        {
+          "path": "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-6.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon FireRed Definitivo - escolha do Bulbasaur",
+          "source_url": "https://muse.ai/files/1502987699566961/1184757313937762/ukqiuto2uxrbmq24bmv0wwsg/firered-definitivo-gameplay-6.webp"
+        },
+        {
+          "path": "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-7.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon FireRed Definitivo - escolha do Squirtle",
+          "source_url": "https://muse.ai/files/1502987699566961/1556647552950330/hfbtzhpl6dq9xvbaqd5in9xb/firered-definitivo-gameplay-7.webp"
+        },
+        {
+          "path": "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-8.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon FireRed Definitivo - batalha contra o rival Green",
+          "source_url": "https://muse.ai/files/1502987699566961/30432624226338787/14k5u46reliqouqm78lbsyux/firered-definitivo-gameplay-8.webp"
+        },
+        {
+          "path": "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-9.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon FireRed Definitivo - batalha contra Charmander",
+          "source_url": "https://muse.ai/files/1502987699566961/1409227074471711/36qif1ir277hyoi85ixbx3c6/firered-definitivo-gameplay-9.webp"
+        },
+        {
+          "path": "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-10.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon FireRed Definitivo - rota inicial",
+          "source_url": "https://muse.ai/files/1502987699566961/1193442259789933/q0gbdyuw7hkgcoqdie3y5ufb/firered-definitivo-gameplay-10.webp"
+        },
+        {
+          "path": "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-11.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon FireRed Definitivo - batalha contra Rattata",
+          "source_url": "https://muse.ai/files/1502987699566961/2262195161064669/tw5h1fttlc5gtq4e71vffh07/firered-definitivo-gameplay-11.webp"
+        },
+        {
+          "path": "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-12.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon FireRed Definitivo - batalha contra Seedot",
+          "source_url": "https://muse.ai/files/1502987699566961/2029455748015026/omssu3796nnp5pyyuux2kfcq/firered-definitivo-gameplay-12.webp"
+        },
+        {
+          "path": "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-13.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon FireRed Definitivo - batalha contra Poochyena",
+          "source_url": "https://muse.ai/files/1502987699566961/2381162466001958/y106wlajage2frsibxgz2qvr/firered-definitivo-gameplay-13.webp"
+        },
+        {
+          "path": "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-14.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon FireRed Definitivo - Centro Pokémon",
+          "source_url": "https://muse.ai/files/1502987699566961/2362266264617900/mk31oqrki0krvruco9ypd088/firered-definitivo-gameplay-14.webp"
+        }
+      ],
+      "patches": [],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "112fde88e3b36c03c2ad7c11c5b3f9ee4f869036f7eb7be3f7ffd8453b2ac8bb",
+      "asset_sha256": {
+        "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-1.webp": "e7d011af5b39e23a728be1e9bf06915f45601c7d641f4b8dd6d040ffad39c954",
+        "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-2.webp": "40ec89f285bc6960a70b390ed8a6502ed74c676b1bfe0d68b0f77b68e5ef8c28",
+        "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-3.webp": "ab5e24b16e7975653c9ea20200efc43015f57f5f6a5fe9623da727b47df8a52d",
+        "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-4.webp": "2af87816d36d994bb0a98ce9d26c49a80c957cdaebfb06e274daa7063e7e52c7",
+        "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-5.webp": "5fda5c4a5cc88a8b79f45009439b75cb638450898a9aa063c04969f6cc0751f0",
+        "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-6.webp": "1c17775f8bea22e663fcc9e7352961a679ef06d9d3d6e572563617884b78a9af",
+        "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-7.webp": "e54cb7946f77e5aff15a4671d3b4d8d6cb1589bbbf8e01ce4a29f51f5496d93d",
+        "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-8.webp": "abf7b055e9752022019edbce789ff6b0ddf76d322d9a6d23d7a4bcb5415a5cc4",
+        "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-9.webp": "0f08a926d9323bbed233459c0017c0189e0be47073b5906bc5fe980192b34f7a",
+        "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-10.webp": "498934b11da85b624b5793e2707480932d848f0df7580273ac4efa35aafa28a9",
+        "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-11.webp": "5a354a4d22aefda6fbe33635b14be603f96a5981dbbd551482217195afe38053",
+        "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-12.webp": "2235c4644910937c022f31d1dfc3002f549edc1655d8d95ffc6a7bcabe189f0c",
+        "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-13.webp": "5334060e226072379a2b959c405c27a52e9081e8d67880c07b49a5d38ee111b6",
+        "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-14.webp": "c88da44af35d67cbcdb004a958417ea278d270bdec382f27d3e81a80407bd63e"
+      }
+    },
+    {
       "slug": "gaia",
       "version": "v3.2",
       "post_id": "staging",
