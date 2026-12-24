@@ -2,6 +2,199 @@
   "schema": 1,
   "projects": [
     {
+      "slug": "adamant-lustrous-griseous",
+      "version": "v1.1.1",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-1.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - Pokémon seguindo o treinador na Rota 201",
+          "source_url": "https://muse.ai/files/1502987699566961/1494812420387999/in8r1zrabum2pl692pylo13x/adamant-lustrous-griseous-gameplay-1.webp"
+        },
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-2.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - mar animado da Rota 219",
+          "source_url": "https://muse.ai/files/1502987699566961/1655059375692911/18j6z9utsk7nthlovk6eimwa/adamant-lustrous-griseous-gameplay-2.webp"
+        },
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-3.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - Snowpoint City no inverno",
+          "source_url": "https://muse.ai/files/1502987699566961/2250986722122267/hanrokr1y56861nh0nwjr2nu/adamant-lustrous-griseous-gameplay-3.webp"
+        },
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-4.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - Dialga no Spear Pillar em Adamant Diamond",
+          "source_url": "https://muse.ai/files/1502987699566961/1087526977708573/jiy2l7edakxb28ukz28rcaem/adamant-lustrous-griseous-gameplay-4.webp"
+        },
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-5.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - Palkia no Spear Pillar em Lustrous Pearl",
+          "source_url": "https://muse.ai/files/1502987699566961/1895423334823512/7qazasdf5xre0ioiwp8q3l16/adamant-lustrous-griseous-gameplay-5.webp"
+        },
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-6.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - andando na parede do Distortion World em Griseous Platinum",
+          "source_url": "https://muse.ai/files/1502987699566961/2175901919683584/u0m1pvcr8c6edikryr38hyl9/adamant-lustrous-griseous-gameplay-6.webp"
+        },
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-7.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - de cabeça para baixo no teto do Distortion World",
+          "source_url": "https://muse.ai/files/1502987699566961/1950167192837107/o21i396h2vk5byljd3ybb8c8/adamant-lustrous-griseous-gameplay-7.webp"
+        },
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-8.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - Battle Frontier de Griseous Platinum",
+          "source_url": "https://muse.ai/files/1502987699566961/1188706183550435/afnvadpzrxd7yq08k2l94fh2/adamant-lustrous-griseous-gameplay-8.webp"
+        },
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-9.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - Pokémon vagando em um Hideaway do Grand Underground",
+          "source_url": "https://muse.ai/files/1502987699566961/1054242634403584/p8s98ry7p9ywpupdbwxi5ae7/adamant-lustrous-griseous-gameplay-9.webp"
+        },
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-10.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - Secret Base decorada",
+          "source_url": "https://muse.ai/files/1502987699566961/1188956320770897/98jsfcwkkiveh9aorbs3werw/adamant-lustrous-griseous-gameplay-10.webp"
+        },
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-11.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - Raikou na sala de Johto do Ramanas Park",
+          "source_url": "https://muse.ai/files/1502987699566961/1162684996805909/j9wruqswn8wvq8dq75zzyse4/adamant-lustrous-griseous-gameplay-11.webp"
+        },
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-12.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - neblina da Rota 210 antes do Defog",
+          "source_url": "https://muse.ai/files/1502987699566961/3659436697556761/vcw7t98vhhxu4i3z705n9d5e/adamant-lustrous-griseous-gameplay-12.webp"
+        },
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-13.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - Rota 210 depois do Defog",
+          "source_url": "https://muse.ai/files/1502987699566961/1053734024453514/kpdk9bw75ucgln5mrd1ix6m4/adamant-lustrous-griseous-gameplay-13.webp"
+        },
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-14.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - Rota 201 no verão",
+          "source_url": "https://muse.ai/files/1502987699566961/1630200625546986/9r97m9c3fwzawshlq72igpmm/adamant-lustrous-griseous-gameplay-14.webp"
+        },
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-15.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - Rota 201 no outono",
+          "source_url": "https://muse.ai/files/1502987699566961/3737840053023413/jl90mvl4df5w62uggt395f2q/adamant-lustrous-griseous-gameplay-15.webp"
+        },
+        {
+          "path": "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-16.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Adamant Diamond, Lustrous Pearl e Griseous Platinum - placa de chegada em Sandgem Town",
+          "source_url": "https://muse.ai/files/1502987699566961/1131071696658163/ujor4g4cnkpqh4t6p50kqm5l/adamant-lustrous-griseous-gameplay-16.webp"
+        }
+      ],
+      "patches": [
+        {
+          "path": "patches/adamant-lustrous-griseous/v1-1-1/Pokemon_Adamant_Diamond_v1.1.1.bps",
+          "edition_id": "adamant-diamond",
+          "version": "v1.1.1",
+          "platform": "NDS",
+          "format": "bps",
+          "base_sha256": "2e6b2415354aa41471bc7617068dce059a59931bf5c4348a264f8043f297683a",
+          "patch_sha256": "b97a7e465953b7ca8c54f9568c42d5c74f8ac850738df1fa110169d284685f54",
+          "source_url": "https://github.com/logdog2325/AdamantDiamond-LustrousPearl/releases/tag/v1.1.1",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Black Version 2 (USA, Europe) (NDSi Enhanced)",
+          "language": "en",
+          "edition": "Adamant Diamond"
+        },
+        {
+          "path": "patches/adamant-lustrous-griseous/v1-1-1/Pokemon_Lustrous_Pearl_v1.1.1.bps",
+          "edition_id": "lustrous-pearl",
+          "version": "v1.1.1",
+          "platform": "NDS",
+          "format": "bps",
+          "base_sha256": "2e6b2415354aa41471bc7617068dce059a59931bf5c4348a264f8043f297683a",
+          "patch_sha256": "b7abfda1e4014e7f976b4793fc55bffd06694cb612f5aca0ead245b291769056",
+          "source_url": "https://github.com/logdog2325/AdamantDiamond-LustrousPearl/releases/tag/v1.1.1",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Black Version 2 (USA, Europe) (NDSi Enhanced)",
+          "language": "en",
+          "edition": "Lustrous Pearl"
+        },
+        {
+          "path": "patches/adamant-lustrous-griseous/v1-1-1/Pokemon_Griseous_Platinum_v1.1.1.bps",
+          "edition_id": "griseous-platinum",
+          "version": "v1.1.1",
+          "platform": "NDS",
+          "format": "bps",
+          "base_sha256": "2e6b2415354aa41471bc7617068dce059a59931bf5c4348a264f8043f297683a",
+          "patch_sha256": "66fcae2c0f41ae06ba43f15e0119dc9bd73198387fb121e67c0e162a8ce5ce3e",
+          "source_url": "https://github.com/logdog2325/AdamantDiamond-LustrousPearl/releases/tag/griseous-platinum-v1.1.1",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Black Version 2 (USA, Europe) (NDSi Enhanced)",
+          "language": "en",
+          "edition": "Griseous Platinum"
+        }
+      ],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "65da24eb8753bbf2059cde0cfb641da071ffdf567a0e8d18a5637a31a57fba4b",
+      "asset_sha256": {
+        "patches/adamant-lustrous-griseous/v1-1-1/Pokemon_Adamant_Diamond_v1.1.1.bps": "b97a7e465953b7ca8c54f9568c42d5c74f8ac850738df1fa110169d284685f54",
+        "patches/adamant-lustrous-griseous/v1-1-1/Pokemon_Lustrous_Pearl_v1.1.1.bps": "b7abfda1e4014e7f976b4793fc55bffd06694cb612f5aca0ead245b291769056",
+        "patches/adamant-lustrous-griseous/v1-1-1/Pokemon_Griseous_Platinum_v1.1.1.bps": "66fcae2c0f41ae06ba43f15e0119dc9bd73198387fb121e67c0e162a8ce5ce3e",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-1.webp": "8243237322f6d5b38768a8a024124fd5b6fa12ab7acb4454b29bbc28d70f8269",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-2.webp": "a6889dfdb08fdbf03953feaf307a4973bb6c7d7410f2cd43148efc6bd3b5990d",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-3.webp": "f1dba953228d05f5c1e566a4f2001da088b5ace9fccc156da56e5eb591dc2467",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-4.webp": "9ac28d1b5ef237955d0be68677788f6e0042eb1f7bb85ec3b9422f38e7a45a52",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-5.webp": "9f2221da4ae7ce92d3877e6878bb4e349f9a7c09c5333f4785446c01f1538f71",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-6.webp": "9dd3936f1f23ea86b78f87cbdc4fabfd716b05e0c4800fcefb8b84a385e5cbdc",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-7.webp": "4224256be5001fea98b6ace4d4a01514247fef7010a7d3baf70a01442d467b2b",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-8.webp": "a1546038b1c3ba86b8c59e1d1e117214cb4c143324036282ce9380c5cc212661",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-9.webp": "cdab68106fecaa7021edf98bb46b4ebcd6a44ed738105f65037c0bb681f38256",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-10.webp": "dd11742449014bf2dc604a7df94f2c12d5a5edabb10bdd46c84baffcd4f71dc0",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-11.webp": "40bc1f6926fe060cf64ec1303898e4913e510b0890d8ea5e5d7df7244c3e0042",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-12.webp": "4a8e9d6725eea3d3036affc68551be20f9e7216056f3960d3fbd2a54b7efcd87",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-13.webp": "da74417d1e6b39502770d71c79c49fa8feb5f8f5b314085e3e76ef8724016fa7",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-14.webp": "737ca0825d92132075bf9107074a70b7e2b3cd892449bcc22f28b642818cec7c",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-15.webp": "3c300c288a97fd947206d5e9425f5efafa3c11bc1f6d04e6cbf58346a9c7f7e3",
+        "screenshots/adamant-lustrous-griseous/v1-1-1/adamant-lustrous-griseous-gameplay-16.webp": "136f5941654cb788bfa9d224600cabb0faf7ea72f7f49d7de506535e12329ca6"
+      }
+    },
+    {
       "slug": "advance-z",
       "version": "v0.1.0",
       "post_id": "staging",
