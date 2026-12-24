@@ -1211,6 +1211,58 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/3c35d51235b0931259d8442c4136b97e040bf8ff/patches/crystal-clear/v2-6-1/2_6_1_ColorFilter_1_1.bps"
         }
       ]
+    },
+    "adamant-lustrous-griseous": {
+      "editions": [
+        {
+          "edition_id": "adamant-diamond",
+          "version": "v1.1.1",
+          "platform": "NDS",
+          "format": "bps",
+          "base_sha256": "2e6b2415354aa41471bc7617068dce059a59931bf5c4348a264f8043f297683a",
+          "patch_sha256": "b97a7e465953b7ca8c54f9568c42d5c74f8ac850738df1fa110169d284685f54",
+          "source_url": "https://github.com/logdog2325/AdamantDiamond-LustrousPearl/releases/tag/v1.1.1",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Black Version 2 (USA, Europe) (NDSi Enhanced)",
+          "language": "en",
+          "edition": "Adamant Diamond",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/27cb77664145d9275659ea71475b748e56c82188/patches/adamant-lustrous-griseous/v1-1-1/Pokemon_Adamant_Diamond_v1.1.1.bps"
+        },
+        {
+          "edition_id": "lustrous-pearl",
+          "version": "v1.1.1",
+          "platform": "NDS",
+          "format": "bps",
+          "base_sha256": "2e6b2415354aa41471bc7617068dce059a59931bf5c4348a264f8043f297683a",
+          "patch_sha256": "b7abfda1e4014e7f976b4793fc55bffd06694cb612f5aca0ead245b291769056",
+          "source_url": "https://github.com/logdog2325/AdamantDiamond-LustrousPearl/releases/tag/v1.1.1",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Black Version 2 (USA, Europe) (NDSi Enhanced)",
+          "language": "en",
+          "edition": "Lustrous Pearl",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/27cb77664145d9275659ea71475b748e56c82188/patches/adamant-lustrous-griseous/v1-1-1/Pokemon_Lustrous_Pearl_v1.1.1.bps"
+        },
+        {
+          "edition_id": "griseous-platinum",
+          "version": "v1.1.1",
+          "platform": "NDS",
+          "format": "bps",
+          "base_sha256": "2e6b2415354aa41471bc7617068dce059a59931bf5c4348a264f8043f297683a",
+          "patch_sha256": "66fcae2c0f41ae06ba43f15e0119dc9bd73198387fb121e67c0e162a8ce5ce3e",
+          "source_url": "https://github.com/logdog2325/AdamantDiamond-LustrousPearl/releases/tag/griseous-platinum-v1.1.1",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Black Version 2 (USA, Europe) (NDSi Enhanced)",
+          "language": "en",
+          "edition": "Griseous Platinum",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/27cb77664145d9275659ea71475b748e56c82188/patches/adamant-lustrous-griseous/v1-1-1/Pokemon_Griseous_Platinum_v1.1.1.bps"
+        }
+      ]
     }
   }
 }
