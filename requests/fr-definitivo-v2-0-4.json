@@ -1,0 +1,120 @@
+{
+ "slug": "fr-definitivo",
+ "version": "v2.0.4",
+ "platform": "GBA",
+ "patches": [],
+ "screenshots": [
+  {
+   "url": "https://muse.ai/files/1502987699566961/1524897506263864/0vgg371yb9ps317jg3c41zxm/firered-definitivo-gameplay-1.webp",
+   "filename": "firered-definitivo-gameplay-1.webp",
+   "alt": "Pokémon FireRed Definitivo - tela de título",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-firered-definitivo"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1164065273298831/0cx92tb7mqmqczvf3c8fcvm4/firered-definitivo-gameplay-2.webp",
+   "filename": "firered-definitivo-gameplay-2.webp",
+   "alt": "Pokémon FireRed Definitivo - Professor Carvalho",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-firered-definitivo"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/4775462236018182/x716imtxtt2jtg317cfde401/firered-definitivo-gameplay-3.webp",
+   "filename": "firered-definitivo-gameplay-3.webp",
+   "alt": "Pokémon FireRed Definitivo - início da jornada",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-firered-definitivo"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1934207957572569/2g4gnie0a23cjgw1b73bx9v8/firered-definitivo-gameplay-4.webp",
+   "filename": "firered-definitivo-gameplay-4.webp",
+   "alt": "Pokémon FireRed Definitivo - escolha de personagem",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-firered-definitivo"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/29469952182656111/k5k35jzgdtswfiokix86gae8/firered-definitivo-gameplay-5.webp",
+   "filename": "firered-definitivo-gameplay-5.webp",
+   "alt": "Pokémon FireRed Definitivo - laboratório do Carvalho",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-firered-definitivo"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1184757313937762/ukqiuto2uxrbmq24bmv0wwsg/firered-definitivo-gameplay-6.webp",
+   "filename": "firered-definitivo-gameplay-6.webp",
+   "alt": "Pokémon FireRed Definitivo - escolha do Bulbasaur",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-firered-definitivo"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1556647552950330/hfbtzhpl6dq9xvbaqd5in9xb/firered-definitivo-gameplay-7.webp",
+   "filename": "firered-definitivo-gameplay-7.webp",
+   "alt": "Pokémon FireRed Definitivo - escolha do Squirtle",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-firered-definitivo"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/30432624226338787/14k5u46reliqouqm78lbsyux/firered-definitivo-gameplay-8.webp",
+   "filename": "firered-definitivo-gameplay-8.webp",
+   "alt": "Pokémon FireRed Definitivo - batalha contra o rival Green",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-firered-definitivo"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1409227074471711/36qif1ir277hyoi85ixbx3c6/firered-definitivo-gameplay-9.webp",
+   "filename": "firered-definitivo-gameplay-9.webp",
+   "alt": "Pokémon FireRed Definitivo - batalha contra Charmander",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-firered-definitivo"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1193442259789933/q0gbdyuw7hkgcoqdie3y5ufb/firered-definitivo-gameplay-10.webp",
+   "filename": "firered-definitivo-gameplay-10.webp",
+   "alt": "Pokémon FireRed Definitivo - rota inicial",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-firered-definitivo"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/2262195161064669/tw5h1fttlc5gtq4e71vffh07/firered-definitivo-gameplay-11.webp",
+   "filename": "firered-definitivo-gameplay-11.webp",
+   "alt": "Pokémon FireRed Definitivo - batalha contra Rattata",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-firered-definitivo"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/2029455748015026/omssu3796nnp5pyyuux2kfcq/firered-definitivo-gameplay-12.webp",
+   "filename": "firered-definitivo-gameplay-12.webp",
+   "alt": "Pokémon FireRed Definitivo - batalha contra Seedot",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-firered-definitivo"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/2381162466001958/y106wlajage2frsibxgz2qvr/firered-definitivo-gameplay-13.webp",
+   "filename": "firered-definitivo-gameplay-13.webp",
+   "alt": "Pokémon FireRed Definitivo - batalha contra Poochyena",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-firered-definitivo"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/2362266264617900/mk31oqrki0krvruco9ypd088/firered-definitivo-gameplay-14.webp",
+   "filename": "firered-definitivo-gameplay-14.webp",
+   "alt": "Pokémon FireRed Definitivo - Centro Pokémon",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-firered-definitivo"
+  }
+ ]
+}
