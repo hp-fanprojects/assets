@@ -183,6 +183,14 @@
     "bytes": 4633083,
     "sha256": "20ab131283d143b45b2dfa17b29425bbbdfbdf0ffb4877783e327ef81214e6b8"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/cfd5cc9d891a346f64ead28ad06433ab092b21c3/patches/recharged/v3-0-0/re_rebalanced_version_3.0.0.bps": {
+    "bytes": 6665194,
+    "sha256": "7902886ff7e83a3acc33bbce4b885120e0ee13a3cac18478dcd0d2f7c6cea4ea"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/cfd5cc9d891a346f64ead28ad06433ab092b21c3/patches/recharged/v3-0-0/recharged_emerald_version_3.0.0.bps": {
+    "bytes": 6660479,
+    "sha256": "928ee488fdb623a9a520ab8378a9f8e5b57b04592e2ae9a371867bf811a4a8eb"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/d30a22c7d0faa4bae5317c6d7517acbcd69e1980/patches/prism/v0-95-254/pokeprism-v0.95.0254.bps": {
     "bytes": 1500741,
     "sha256": "6d16de6fe088cfa2226fc91e8ebf8a0fca594700bc5b8dff85423ce34e3926fb"
