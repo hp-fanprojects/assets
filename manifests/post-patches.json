@@ -1143,6 +1143,74 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/7847c0cbd6b84b672da819faa1ad611902cc7ca8/patches/kindred-gold/v1-1-6/KindredGold-1.1.6_0_4un3.bps"
         }
       ]
+    },
+    "crystal-clear": {
+      "editions": [
+        {
+          "edition_id": "standard-rev0",
+          "version": "v2.6.1",
+          "platform": "GBC",
+          "format": "bps",
+          "base_sha256": "d6702e353dcbe2d2c69183046c878ef13a0dae4006e8cdff521cca83dd1582fe",
+          "patch_sha256": "4a4627a6ba98e93bfafa55670be1dc8ae46ea8c539be02756750197845bcb924",
+          "source_url": "https://shockslayer.com/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Crystal (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Standard Rev. 0",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/3c35d51235b0931259d8442c4136b97e040bf8ff/patches/crystal-clear/v2-6-1/2_6_1_Standard_1_0.bps"
+        },
+        {
+          "edition_id": "standard-rev1",
+          "version": "v2.6.1",
+          "platform": "GBC",
+          "format": "bps",
+          "base_sha256": "fdcc3c8c43813cf8731fc037d2a6d191bac75439c34b24ba1c27526e6acdc8a2",
+          "patch_sha256": "08c6ac26b70e8414961353da5ad6dd6ce4813b61f4f9f2e02ca86e1c3dd3d631",
+          "source_url": "https://shockslayer.com/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Crystal (USA, Europe) Rev. 1",
+          "language": "en",
+          "edition": "Standard Rev. 1",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/3c35d51235b0931259d8442c4136b97e040bf8ff/patches/crystal-clear/v2-6-1/2_6_1_Standard_1_1.bps"
+        },
+        {
+          "edition_id": "colorfilter-rev0",
+          "version": "v2.6.1",
+          "platform": "GBC",
+          "format": "bps",
+          "base_sha256": "d6702e353dcbe2d2c69183046c878ef13a0dae4006e8cdff521cca83dd1582fe",
+          "patch_sha256": "16a862f64bb0aa1fa9b1af6e88b4efa3ba6daaf62cc71ef510cdb8101616a2f6",
+          "source_url": "https://shockslayer.com/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Crystal (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Color Filter Rev. 0",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/3c35d51235b0931259d8442c4136b97e040bf8ff/patches/crystal-clear/v2-6-1/2_6_1_ColorFilter_1_0.bps"
+        },
+        {
+          "edition_id": "colorfilter-rev1",
+          "version": "v2.6.1",
+          "platform": "GBC",
+          "format": "bps",
+          "base_sha256": "fdcc3c8c43813cf8731fc037d2a6d191bac75439c34b24ba1c27526e6acdc8a2",
+          "patch_sha256": "a4b1df764d90acf6adc10a756a376d60dfdc789e0c15565f5ef955f844d6e2d1",
+          "source_url": "https://shockslayer.com/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Crystal (USA, Europe) Rev. 1",
+          "language": "en",
+          "edition": "Color Filter Rev. 1",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/3c35d51235b0931259d8442c4136b97e040bf8ff/patches/crystal-clear/v2-6-1/2_6_1_ColorFilter_1_1.bps"
+        }
+      ]
     }
   }
 }
