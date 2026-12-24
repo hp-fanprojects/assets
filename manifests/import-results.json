@@ -5105,6 +5105,238 @@
       }
     },
     {
+      "slug": "recharged",
+      "version": "v3.0.0",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-1.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - tela de título da versão 3.0.0",
+          "source_url": "https://muse.ai/files/1502987699566961/968494719680033/iuz3fms3m9dvcbzizj6foazk/recharged-emerald-gameplay-1.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-2.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - menu do save com eventos",
+          "source_url": "https://muse.ai/files/1502987699566961/1501874518677990/5g0aq4et2src45dzxebkptzy/recharged-emerald-gameplay-2.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-3.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - opções com RNG original restaurável",
+          "source_url": "https://muse.ai/files/1502987699566961/1201639332393637/uhrg6qyh9i3wj8mx8p7y7t5e/recharged-emerald-gameplay-3.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-4.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - Battle Frontier",
+          "source_url": "https://muse.ai/files/1502987699566961/1692620405651664/r8xa00ncwvd8n8dunbgjntbu/recharged-emerald-gameplay-4.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-5.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - Pokémon seguidor olhando o céu estrelado",
+          "source_url": "https://muse.ai/files/1502987699566961/1521427143419956/z4bps8laeay2bsk243wbbusk/recharged-emerald-gameplay-5.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-6.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - evento do Jirachi",
+          "source_url": "https://muse.ai/files/1502987699566961/1873043260503791/z3ro8s5ldmfsnxn7drnxaux6/recharged-emerald-gameplay-6.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-7.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - bolsa de itens-chave",
+          "source_url": "https://muse.ai/files/1502987699566961/1623239569668982/e39udyqmxm0qz4d71j79p13f/recharged-emerald-gameplay-7.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-8.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - seletor de idiomas",
+          "source_url": "https://muse.ai/files/1502987699566961/1916347239359574/yddwmays53sy85y621i7mey5/recharged-emerald-gameplay-8.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-9.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - regras do modo Nuzlocke",
+          "source_url": "https://muse.ai/files/1502987699566961/1886724895975563/jm0bibgshe9m3sgew34ai39p/recharged-emerald-gameplay-9.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-10.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - menu de modos de dificuldade e desafios",
+          "source_url": "https://muse.ai/files/1502987699566961/1441127634494549/29vnphy92xrvyomqjxpy22ko/recharged-emerald-gameplay-10.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-11.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - menu de desafios com Nuzlocke e limite de nível",
+          "source_url": "https://muse.ai/files/1502987699566961/1517436340320588/6szkppuuvplqm5r7ud21ga6r/recharged-emerald-gameplay-11.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-12.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - batalha com Treecko contra Wurmple",
+          "source_url": "https://muse.ai/files/1502987699566961/1928236328209777/wbpgpdlpcjq7woskeod5xoun/recharged-emerald-gameplay-12.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-13.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - descrição detalhada do golpe Pound",
+          "source_url": "https://muse.ai/files/1502987699566961/1371316178394639/5h56w04byww6cj4xw1vv7zqn/recharged-emerald-gameplay-13.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-14.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - Littleroot Town com Pokémon seguidor",
+          "source_url": "https://muse.ai/files/1502987699566961/2229486510980567/7hw4gj2f7yj0xf4dgivmficu/recharged-emerald-gameplay-14.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-15.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - loja de Mints de Natureza",
+          "source_url": "https://muse.ai/files/1502987699566961/1436461501896175/s8s5fe8sz3xrneaduvk3pmsl/recharged-emerald-gameplay-15.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-16.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - mapa de Hoenn atualizado",
+          "source_url": "https://muse.ai/files/1502987699566961/4242506375885149/5au347mwmipbp7a4mtyfgdn0/recharged-emerald-gameplay-16.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-17.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - tela de treino de EVs",
+          "source_url": "https://muse.ai/files/1502987699566961/2082414699137919/gs70fxw99pz2azvugdbo9rj5/recharged-emerald-gameplay-17.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-18.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - NPC falando das Bottle Caps",
+          "source_url": "https://muse.ai/files/1502987699566961/1678033667399102/wg01k3984tqj4oqmupfvwnq2/recharged-emerald-gameplay-18.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-19.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - tela de resumo do Lotad",
+          "source_url": "https://muse.ai/files/1502987699566961/1959264438838968/b65ap8ea7lp7wo0832udl0sl/recharged-emerald-gameplay-19.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-20.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - bolsa de medicamentos",
+          "source_url": "https://muse.ai/files/1502987699566961/2322664945324241/g8trcmdw5ra512x2ef3oyh11/recharged-emerald-gameplay-20.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-21.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - caixa de Pokémon com Milotic",
+          "source_url": "https://muse.ai/files/1502987699566961/1190155270278476/qihn5n73ur1r1hhgx2ah3b93/recharged-emerald-gameplay-21.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-22.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - cartão do treinador em Littleroot Town",
+          "source_url": "https://muse.ai/files/1502987699566961/1994987218145572/rdepy4em4fo9vn2emp75u1oa/recharged-emerald-gameplay-22.webp"
+        },
+        {
+          "path": "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-23.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Recharged Emerald - DexNav com lista de encontros",
+          "source_url": "https://muse.ai/files/1502987699566961/3619889738185908/73bcn8nupchqkcd5iwnjpw2v/recharged-emerald-gameplay-23.webp"
+        }
+      ],
+      "patches": [
+        {
+          "path": "patches/recharged/v3-0-0/recharged_emerald_version_3.0.0.bps",
+          "edition_id": "normal",
+          "version": "v3.0.0",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "928ee488fdb623a9a520ab8378a9f8e5b57b04592e2ae9a371867bf811a4a8eb",
+          "source_url": "https://jaizu.moe/games/recharged-emerald/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Normal"
+        },
+        {
+          "path": "patches/recharged/v3-0-0/re_rebalanced_version_3.0.0.bps",
+          "edition_id": "rebalanced",
+          "version": "v3.0.0",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "7902886ff7e83a3acc33bbce4b885120e0ee13a3cac18478dcd0d2f7c6cea4ea",
+          "source_url": "https://jaizu.moe/games/recharged-emerald/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Rebalanced"
+        }
+      ],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "bade237fa711252420dd0438d79a6cb98927b334116a6261ba3f20d7b830d040",
+      "asset_sha256": {
+        "patches/recharged/v3-0-0/recharged_emerald_version_3.0.0.bps": "928ee488fdb623a9a520ab8378a9f8e5b57b04592e2ae9a371867bf811a4a8eb",
+        "patches/recharged/v3-0-0/re_rebalanced_version_3.0.0.bps": "7902886ff7e83a3acc33bbce4b885120e0ee13a3cac18478dcd0d2f7c6cea4ea",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-1.webp": "de36e815b710db527a082fada2d9b2bb827c24246fb720a00987ecf99abeb55d",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-2.webp": "ca728708b889087de054bfa0e29d97031c3fcee31d1181a90847d34fb55d2c42",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-3.webp": "1327e072c39d56e6582ed8e3f7fbd6ad34918fe5a418c43f2a2ca928fc0f1f2f",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-4.webp": "fe6a6a6367630a1a6d777c2b5fb4629b278275612bdcc34982dfc072728897ec",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-5.webp": "aeba0faef66126ebd252dd0523dc6c42d39497525aa24df0e89c077992d208b1",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-6.webp": "a69158555f26f130e7fc366b07d84d91d67ce96ea45ceb6f2227f25b7a71cebe",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-7.webp": "50046aa70d0323bc114cb722056c9e862dda33a3c711dfca9affe853eedd397e",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-8.webp": "4c1ad6e652b2290a5b9ac9dbfce79314e9d99219510672580e2b9c193908e486",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-9.webp": "22a852110937b5c80c252bae22017084cd0c4faec1ae18591cc53866df0b8b33",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-10.webp": "5dad1f195e64a43fb3a03928a84ef99d56ee4b750a7c7eac265a852106655ef2",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-11.webp": "ac4dd6db1d2c7bf1daf2410ebc5041656616411cda12724682cfa2a1951c8bd4",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-12.webp": "5ea81774dc516bb5dad152c19ea0b7a4e3658ba284742117529cb4cd8db25b08",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-13.webp": "f445a56ca9abe2d4ef910aa35b6a294b9cfce15fee95f66714ca334132cef4d9",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-14.webp": "98fdc8325fbfc5b901f9508df74ad8f905601b3ebb3db2f756859859537d79ec",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-15.webp": "189a78d1d07e2faff0e3f03be261a3732d0d90e633e9c31f729da61b29a7ba84",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-16.webp": "a79ce3e1dc57d4cdf724a252c1a9ca0aca78b7c10ec60d8008c03fb3fa358e67",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-17.webp": "597bba657e057ca27e2f2ca31613d6c40506737ea0d6f2ff557bd94ffe61907e",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-18.webp": "78179588d842b01b9c3ad46870b3b9206c926d2b11ed7ed36b99d1a179f27b53",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-19.webp": "d8b8f0a9fb33504e4233b2e9b828c1998dff87f529dfb0dca9e40d8e22883b80",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-20.webp": "53bd68bd4ed51e57ba39f9116a3809cb1d46d7659e7a5d27fa53adfa4dff1629",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-21.webp": "1bb69a838f35eb04835bb7e70d091c5650e67f3025b2063ad61ab63d3bcb6419",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-22.webp": "dfe39ed9922c7ce8e9e893d87aedf48ab0954571772f21b2961bfa2f20b01315",
+        "screenshots/recharged/v3-0-0/recharged-emerald-gameplay-23.webp": "ee0468bf4d2ca6f77f5ee13500b848c34bcf0d78b910dc605e7acd215b8617e0"
+      }
+    },
+    {
       "slug": "rougerogue",
       "version": "v1.0.2",
       "post_id": "staging",
