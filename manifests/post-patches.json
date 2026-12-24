@@ -1263,6 +1263,42 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/27cb77664145d9275659ea71475b748e56c82188/patches/adamant-lustrous-griseous/v1-1-1/Pokemon_Griseous_Platinum_v1.1.1.bps"
         }
       ]
+    },
+    "recharged": {
+      "editions": [
+        {
+          "edition_id": "normal",
+          "version": "v3.0.0",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "928ee488fdb623a9a520ab8378a9f8e5b57b04592e2ae9a371867bf811a4a8eb",
+          "source_url": "https://jaizu.moe/games/recharged-emerald/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Normal",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/cfd5cc9d891a346f64ead28ad06433ab092b21c3/patches/recharged/v3-0-0/recharged_emerald_version_3.0.0.bps"
+        },
+        {
+          "edition_id": "rebalanced",
+          "version": "v3.0.0",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "7902886ff7e83a3acc33bbce4b885120e0ee13a3cac18478dcd0d2f7c6cea4ea",
+          "source_url": "https://jaizu.moe/games/recharged-emerald/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Rebalanced",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/cfd5cc9d891a346f64ead28ad06433ab092b21c3/patches/recharged/v3-0-0/re_rebalanced_version_3.0.0.bps"
+        }
+      ]
     }
   }
 }
