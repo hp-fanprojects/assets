@@ -597,7 +597,7 @@
       "patches": [],
       "tool_files": [],
       "pending": [
-        "padrao: Invalid file size"
+        "padrao: HTTP Error 503: Backend.max_conn reached"
       ],
       "request_sha256": "bf963381414e5ac19754f789dfea4e364b80ff1d593f9da3c235ba70794a15a2",
       "asset_sha256": {}
@@ -1604,6 +1604,163 @@
         "screenshots/glazed/v9-1/15.webp": "bda12f8b46248419260d633ecdb5315decdebd42d1a87a29c202d478cd5edbc6",
         "screenshots/glazed/v9-1/16.webp": "9ba28958b7c91bdb517124ea0321b19c3256e8e16ba0d99923844fdf8070770e"
       }
+    },
+    {
+      "slug": "hoenn-nds",
+      "version": "v23.0",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-1.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Mossdeep City",
+          "source_url": "https://muse.ai/files/1502987699566961/1038149592094350/z9fpdjsirstikthvbckjyd4j/ruby-sapphire-emerald-nds-gameplay-1.webp"
+        },
+        {
+          "path": "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-2.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Fortree City",
+          "source_url": "https://muse.ai/files/1502987699566961/2411580206333976/j4ocm8j4a59vv7e0e8mckcq7/ruby-sapphire-emerald-nds-gameplay-2.webp"
+        },
+        {
+          "path": "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-3.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Lilycove City",
+          "source_url": "https://muse.ai/files/1502987699566961/2415061632589037/5c8066qltnejx43ea744ev5m/ruby-sapphire-emerald-nds-gameplay-3.webp"
+        },
+        {
+          "path": "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-4.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Victory Road",
+          "source_url": "https://muse.ai/files/1502987699566961/1217141584181305/0v6neckz8iybsqet11dhneb0/ruby-sapphire-emerald-nds-gameplay-4.webp"
+        },
+        {
+          "path": "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-5.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Kyogre em Sootopolis",
+          "source_url": "https://muse.ai/files/1502987699566961/1047635384398359/usq5lfhe95yogfqmbl1bab3o/ruby-sapphire-emerald-nds-gameplay-5.webp"
+        },
+        {
+          "path": "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-6.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Groudon em Sootopolis",
+          "source_url": "https://muse.ai/files/1502987699566961/1415208793851805/g9xrx3q4rd4rx13po5bt2vux/ruby-sapphire-emerald-nds-gameplay-6.webp"
+        },
+        {
+          "path": "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-7.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Ruby, Sapphire e Emerald NDS - mergulho submarino",
+          "source_url": "https://muse.ai/files/1502987699566961/1162197766846574/e2tjqcezph3isftwq2k6bcll/ruby-sapphire-emerald-nds-gameplay-7.webp"
+        },
+        {
+          "path": "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-8.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Pokémon World Tournament",
+          "source_url": "https://muse.ai/files/1502987699566961/1029706429835631/1dz0qwnmhlotkwe7u2ok95rq/ruby-sapphire-emerald-nds-gameplay-8.webp"
+        },
+        {
+          "path": "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-9.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Ruby, Sapphire e Emerald NDS - batalha contra Archie",
+          "source_url": "https://muse.ai/files/1502987699566961/1502400488685087/7fnxu6z2f95ph2bhqg9vaqrj/ruby-sapphire-emerald-nds-gameplay-9.webp"
+        },
+        {
+          "path": "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-10.webp",
+          "width": 512,
+          "height": 384,
+          "alt": "Pokémon Ruby, Sapphire e Emerald NDS - batalha contra Maxie",
+          "source_url": "https://muse.ai/files/1502987699566961/1492619638968003/xkgizirbyh36qi2qv3yh8k0j/ruby-sapphire-emerald-nds-gameplay-10.webp"
+        },
+        {
+          "path": "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-11.webp",
+          "width": 512,
+          "height": 768,
+          "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Pokédex de Hoenn",
+          "source_url": "https://muse.ai/files/1502987699566961/1839485274852396/kcvok78ckaqckc4tcv3ie8i4/ruby-sapphire-emerald-nds-gameplay-11.webp"
+        },
+        {
+          "path": "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-12.webp",
+          "width": 512,
+          "height": 768,
+          "alt": "Pokémon Ruby, Sapphire e Emerald NDS - cartão de treinador",
+          "source_url": "https://muse.ai/files/1502987699566961/1891586138704906/jwcnu3u2qr298fs1gd2a5a12/ruby-sapphire-emerald-nds-gameplay-12.webp"
+        }
+      ],
+      "patches": [
+        {
+          "path": "patches/hoenn-nds/v23-0/Pokemon_Sapphire_NDS_v23.0.bps",
+          "edition_id": "sapphire",
+          "version": "v23.0",
+          "platform": "NDS",
+          "format": "bps",
+          "base_sha256": "2e6b2415354aa41471bc7617068dce059a59931bf5c4348a264f8043f297683a",
+          "patch_sha256": "6791c199d907b535109442a46f23e772ebc46d3d28a4672e4de1ecceadf708ca",
+          "source_url": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds/releases/tag/v23.0",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Black Version 2 (USA, Europe) (NDSi Enhanced)",
+          "language": "en",
+          "edition": "Sapphire NDS"
+        },
+        {
+          "path": "patches/hoenn-nds/v23-0/Pokemon_Ruby_NDS_v23.0.bps",
+          "edition_id": "ruby",
+          "version": "v23.0",
+          "platform": "NDS",
+          "format": "bps",
+          "base_sha256": "2e6b2415354aa41471bc7617068dce059a59931bf5c4348a264f8043f297683a",
+          "patch_sha256": "fe0245e921fea0c5d75c101098b4059afe8b7433d83357c6487de2f36ebe2497",
+          "source_url": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds/releases/tag/v23.0",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Black Version 2 (USA, Europe) (NDSi Enhanced)",
+          "language": "en",
+          "edition": "Ruby NDS"
+        }
+      ],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "76d200fc78b80c8c0f747de24c5bce5602e2dbb56c9eca464540673be420014c",
+      "asset_sha256": {
+        "patches/hoenn-nds/v23-0/Pokemon_Sapphire_NDS_v23.0.bps": "6791c199d907b535109442a46f23e772ebc46d3d28a4672e4de1ecceadf708ca",
+        "patches/hoenn-nds/v23-0/Pokemon_Ruby_NDS_v23.0.bps": "fe0245e921fea0c5d75c101098b4059afe8b7433d83357c6487de2f36ebe2497",
+        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-1.webp": "31b15b19d57ca393c85ead05352b51e1f6e2f6fdeec060042f83ee29eb3ff818",
+        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-2.webp": "6eada3a13f8c41b6cc5584de896616d9f38bf815e9ab57eca0769af2f29e0af8",
+        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-3.webp": "9ab5ea1f62366b5dd3a760c83ff86d0dfc70c629c00702803d885a2fc0d3ebfe",
+        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-4.webp": "da9c2fe2c8e28419b6f39fceef0fe134abf9ede0d139e4829f10723b0c3fc7d4",
+        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-5.webp": "22657b7aecbc7702943aeb6c901d15c4dceda37a9080a76df8cfd3480b8fb45e",
+        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-6.webp": "0fb98ac0c914c6dfce8de2e945ad81a722690168d77a7cf30e3a9f61b25bb308",
+        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-7.webp": "9a4b5a696dafc51f80ae498dc4cdc3e4ed46db25d24bdf3b3545dd30fbde1646",
+        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-8.webp": "278334d97011233d0736a1232b3c09f099664ad8c4048fe491d7e2e3838da306",
+        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-9.webp": "86e6009b450d439c6d5853c3861e15500fbf5a430728a53098435379155ddad4",
+        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-10.webp": "49b10ca87aef3b4f02a8e90305020b82a56f19d4332992f63379fe777f1c1689",
+        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-11.webp": "c4e6867c96e95dfbf40a1a6ab52077d01b1fc1c2ded729f56ce2ca3808f1d1fb",
+        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-12.webp": "4ff5f312613e0abce6153585d9ea3da49455b85b6736540b4095aa68eb9b0fb8"
+      }
+    },
+    {
+      "slug": "hoenn-nds",
+      "version": "v6.0",
+      "post_id": "staging",
+      "screenshots": [],
+      "patches": [],
+      "tool_files": [],
+      "pending": [
+        "emerald: Invalid file size"
+      ],
+      "request_sha256": "f7fb8ce3fd8317f86e427284ee361b1acf57a0d7b8de19a141a745f7956c14aa",
+      "asset_sha256": {}
     },
     {
       "slug": "inclement-emerald",
@@ -3933,30 +4090,13 @@
       "version": "v3.0.0",
       "post_id": "staging",
       "screenshots": [],
-      "patches": [
-        {
-          "path": "patches/pokemon-tag-team-trials/v3-0-0/Tag Team Trials v3.0.0.xdelta",
-          "edition_id": "english",
-          "version": "v3.0.0",
-          "platform": "GBA",
-          "format": "xdelta",
-          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
-          "patch_sha256": "60218c8e5efc93f4db53469035dea4017e8ccc6aef49f03445c630135a5cbcb4",
-          "source_url": "https://cdn.discordapp.com/attachments/948764006108262440/1577320799600250890/Tag_Team_Trials_v3.0.0.xdelta",
-          "source_verified": true,
-          "redistribution_approved": true,
-          "current": true,
-          "base_name": "Pokémon Emerald (USA/Europe)",
-          "language": "Inglês",
-          "edition": "Edição em inglês"
-        }
-      ],
+      "patches": [],
       "tool_files": [],
-      "pending": [],
+      "pending": [
+        "english: Native XDelta codec release not yet verified"
+      ],
       "request_sha256": "68dede93d5a9dd11a0ff867868c57be3450c5310ebb4a47fe895ff53ae1fb541",
-      "asset_sha256": {
-        "patches/pokemon-tag-team-trials/v3-0-0/Tag Team Trials v3.0.0.xdelta": "60218c8e5efc93f4db53469035dea4017e8ccc6aef49f03445c630135a5cbcb4"
-      }
+      "asset_sha256": {}
     },
     {
       "slug": "pokemon-team-rocket-jessie-james",
