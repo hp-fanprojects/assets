@@ -183,6 +183,10 @@
     "bytes": 23368502,
     "sha256": "e795605a7cb40dcb65e690c94316f253acfb42dd8d89dab8c6ac3a9721defec2"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/a523d4587ef8151fc2af20a151061874f484905c/patches/pokemon-journey/v1-0-5/journey-v1.0.5.bps": {
+    "bytes": 21018206,
+    "sha256": "f6380f8790249ae85362b65ed6f88bd29acd8fec650f856710aa3b4445af0780"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/a59fb5cbcd33f0f8b25993bb4bed30711464d9ab/patches/pokemon-emerald-rogue/v2-2-1/emeraldrogue_ex_v2.2.1a.ups": {
     "bytes": 32594655,
     "sha256": "5cdbc32f17786be4478dd7f23aea065a2075be6070f9ad35584e2e5871ecd72c"
