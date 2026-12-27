@@ -1057,11 +1057,29 @@
           "source_url": "https://muse.ai/files/1502987699566961/2362266264617900/mk31oqrki0krvruco9ypd088/firered-definitivo-gameplay-14.webp"
         }
       ],
-      "patches": [],
+      "patches": [
+        {
+          "path": "patches/fr-definitivo/v2-0-4/FRDefinitivo-v2.0.4.bps",
+          "edition_id": "pt-br",
+          "version": "v2.0.4",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "77233db44f13e8371be10b6f7434358c18fcdfa37f304155ee9e0829f10987ad",
+          "source_url": "https://midias.heypikachu.com/pokemon-firered-definitivo",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed Version (USA, Europe) Rev. 0",
+          "language": "pt-BR",
+          "edition": "Português do Brasil"
+        }
+      ],
       "tool_files": [],
       "pending": [],
-      "request_sha256": "112fde88e3b36c03c2ad7c11c5b3f9ee4f869036f7eb7be3f7ffd8453b2ac8bb",
+      "request_sha256": "75c27c5aea8276e2548ced4501bbb4290694f9a3364cc8749df1c2b59d6b3c2c",
       "asset_sha256": {
+        "patches/fr-definitivo/v2-0-4/FRDefinitivo-v2.0.4.bps": "77233db44f13e8371be10b6f7434358c18fcdfa37f304155ee9e0829f10987ad",
         "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-1.webp": "e7d011af5b39e23a728be1e9bf06915f45601c7d641f4b8dd6d040ffad39c954",
         "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-2.webp": "40ec89f285bc6960a70b390ed8a6502ed74c676b1bfe0d68b0f77b68e5ef8c28",
         "screenshots/fr-definitivo/v2-0-4/firered-definitivo-gameplay-3.webp": "ab5e24b16e7975653c9ea20200efc43015f57f5f6a5fe9623da727b47df8a52d",
@@ -3915,13 +3933,30 @@
       "version": "v3.0.0",
       "post_id": "staging",
       "screenshots": [],
-      "patches": [],
-      "tool_files": [],
-      "pending": [
-        "english: Native XDelta codec release not yet verified"
+      "patches": [
+        {
+          "path": "patches/pokemon-tag-team-trials/v3-0-0/Tag Team Trials v3.0.0.xdelta",
+          "edition_id": "english",
+          "version": "v3.0.0",
+          "platform": "GBA",
+          "format": "xdelta",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "60218c8e5efc93f4db53469035dea4017e8ccc6aef49f03445c630135a5cbcb4",
+          "source_url": "https://cdn.discordapp.com/attachments/948764006108262440/1577320799600250890/Tag_Team_Trials_v3.0.0.xdelta",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA/Europe)",
+          "language": "Inglês",
+          "edition": "Edição em inglês"
+        }
       ],
+      "tool_files": [],
+      "pending": [],
       "request_sha256": "68dede93d5a9dd11a0ff867868c57be3450c5310ebb4a47fe895ff53ae1fb541",
-      "asset_sha256": {}
+      "asset_sha256": {
+        "patches/pokemon-tag-team-trials/v3-0-0/Tag Team Trials v3.0.0.xdelta": "60218c8e5efc93f4db53469035dea4017e8ccc6aef49f03445c630135a5cbcb4"
+      }
     },
     {
       "slug": "pokemon-team-rocket-jessie-james",
