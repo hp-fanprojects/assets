@@ -1,0 +1,98 @@
+{
+ "slug": "elite-redux",
+ "version": "v2.65-beta2",
+ "platform": "GBA",
+ "patches": [
+  {
+   "edition_id": "padrao",
+   "format": "bps",
+   "filename": "elite-redux-v2.65-beta2.bps",
+   "url": "https://elite-redux.com/Pokemon%20Elite%20Redux%20v2.65-beta2.bps",
+   "expected_sha256": "2ec138f273e4ac8d81eac996d9daa364d6511cb82963bdf4742f9f780a72ba41",
+   "expected_bytes": 20025690,
+   "base_crc32": "1f1c08fb",
+   "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+   "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+   "language": "en",
+   "edition_name": "Inglês",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://elite-redux.com/",
+   "current": true
+  }
+ ],
+ "screenshots": [
+  {
+   "url": "https://muse.ai/files/1502987699566961/1160193300231320/eolfphrl5118vx29w57ova2r/elite-redux-gameplay-1.webp",
+   "filename": "elite-redux-gameplay-1.webp",
+   "alt": "Pokémon Elite Redux - exploração em Hoenn",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-elite-redux"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/2102652613739726/hm4gb73zdzk7l186raq8v1xg/elite-redux-gameplay-2.webp",
+   "filename": "elite-redux-gameplay-2.webp",
+   "alt": "Pokémon Elite Redux - resumo do Flygon",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-elite-redux"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1434803328496852/kihq1qwre07pmn10o0u3gilm/elite-redux-gameplay-3.webp",
+   "filename": "elite-redux-gameplay-3.webp",
+   "alt": "Pokémon Elite Redux - batalha contra pescador",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-elite-redux"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1563086472554412/81v727pitimfpjmxeix5jzvx/elite-redux-gameplay-4.webp",
+   "filename": "elite-redux-gameplay-4.webp",
+   "alt": "Pokémon Elite Redux - menu e level cap",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-elite-redux"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1879698669834595/gnfn4j6ycrnig3w0u2bppcua/elite-redux-gameplay-5.webp",
+   "filename": "elite-redux-gameplay-5.webp",
+   "alt": "Pokémon Elite Redux - status e EVs",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-elite-redux"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1509013854539490/40goh458wpt8l9eosribgho5/elite-redux-gameplay-6.webp",
+   "filename": "elite-redux-gameplay-6.webp",
+   "alt": "Pokémon Elite Redux - resumo de batalha",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-elite-redux"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1956889615689591/gdsrlbz4zvj1wgriulpodrcj/elite-redux-gameplay-7.webp",
+   "filename": "elite-redux-gameplay-7.webp",
+   "alt": "Pokémon Elite Redux - formas do Rotom",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-elite-redux"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1007698378772857/4rfsyd4e123m9qwy6jkrsoxa/elite-redux-gameplay-8.webp",
+   "filename": "elite-redux-gameplay-8.webp",
+   "alt": "Pokémon Elite Redux - DexNav",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-elite-redux"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/2449706702099852/url4nqulu7zflfy76bpidz64/elite-redux-gameplay-9.webp",
+   "filename": "elite-redux-gameplay-9.webp",
+   "alt": "Pokémon Elite Redux - equipe e golpes",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-elite-redux"
+  }
+ ]
+}
