@@ -1431,6 +1431,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/4df86c9e9449ec8cda6d75199690ad67f01be39c/patches/run-and-bun/v1-07/run-and-bun-v1.07.bps"
         }
       ]
+    },
+    "hoenns-last-wish": {
+      "editions": [
+        {
+          "edition_id": "padrao",
+          "version": "v0.9.1.5",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "f8a0d8e2a1a03097f6a4449d1209ea69b656428534ff07d65ed6319291cc75f6",
+          "source_url": "https://hoennslastwish.pages.dev/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/1e50e053e7a657252eea89ef53bcea99f9bc5c1f/patches/hoenns-last-wish/v0-9-1-5/hoenns-last-wish-v0.9.1.5.bps"
+        }
+      ]
     }
   }
 }
