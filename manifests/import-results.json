@@ -2105,6 +2105,117 @@
       }
     },
     {
+      "slug": "low-budget-crystal",
+      "version": "v1.0",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-1.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Low Budget Crystal - gameplay 1",
+          "source_url": "https://muse.ai/files/1502987699566961/1170229212438962/17g26dl9vn1gzqrddzf4m367/low-budget-crystal-gameplay-1.webp"
+        },
+        {
+          "path": "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-2.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Low Budget Crystal - gameplay 2",
+          "source_url": "https://muse.ai/files/1502987699566961/1182264197732613/6qro2r0hdu0h2f7qv2404e4m/low-budget-crystal-gameplay-2.webp"
+        },
+        {
+          "path": "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-3.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Low Budget Crystal - gameplay 3",
+          "source_url": "https://muse.ai/files/1502987699566961/1647539523302547/80z3v3aobmevynuwjodp214q/low-budget-crystal-gameplay-3.webp"
+        },
+        {
+          "path": "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-4.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Low Budget Crystal - gameplay 4",
+          "source_url": "https://muse.ai/files/1502987699566961/1190665550176117/w9s91kitrbqf26f5wwvlp960/low-budget-crystal-gameplay-4.webp"
+        },
+        {
+          "path": "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-5.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Low Budget Crystal - gameplay 5",
+          "source_url": "https://muse.ai/files/1502987699566961/1909220297099456/dsu106y7cmgmmll38sarxy6w/low-budget-crystal-gameplay-5.webp"
+        },
+        {
+          "path": "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-6.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Low Budget Crystal - gameplay 6",
+          "source_url": "https://muse.ai/files/1502987699566961/1516576437230677/eqlfx7m2lf8hjf84m5t88v1u/low-budget-crystal-gameplay-6.webp"
+        },
+        {
+          "path": "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-7.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Low Budget Crystal - gameplay 7",
+          "source_url": "https://muse.ai/files/1502987699566961/1724827919304768/u3ko971tqufgxof708gqa3pw/low-budget-crystal-gameplay-7.webp"
+        },
+        {
+          "path": "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-8.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Low Budget Crystal - gameplay 8",
+          "source_url": "https://muse.ai/files/1502987699566961/1201874322377703/d315kk0l1yoh5udtztl7qb2f/low-budget-crystal-gameplay-8.webp"
+        },
+        {
+          "path": "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-9.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Low Budget Crystal - gameplay 9",
+          "source_url": "https://muse.ai/files/1502987699566961/1810830803354879/ei21040cehevjigytzk1rdx1/low-budget-crystal-gameplay-9.webp"
+        },
+        {
+          "path": "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-10.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Low Budget Crystal - gameplay 10",
+          "source_url": "https://muse.ai/files/1502987699566961/1213330064564377/q39lhj183bk8sz9bgbohxffi/low-budget-crystal-gameplay-10.webp"
+        }
+      ],
+      "patches": [
+        {
+          "path": "patches/low-budget-crystal/v1-0/low-budget-crystal-v1.0.ips",
+          "edition_id": "padrao",
+          "version": "v1.0",
+          "platform": "GBC",
+          "format": "ips",
+          "base_sha256": "fdcc3c8c43813cf8731fc037d2a6d191bac75439c34b24ba1c27526e6acdc8a2",
+          "patch_sha256": "b73c2a17985f84dcb389148eb50d1787cce6d0a199fda9cdb44bb414388460f9",
+          "source_url": "https://midias.heypikachu.com/pokemon-low-budget-crystal",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Crystal (USA, Europe) Rev. 1",
+          "language": "en",
+          "edition": "Inglês"
+        }
+      ],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "102bec426590be4ac136160a4b5d899476317e6c74fdfb588657a395bc5468af",
+      "asset_sha256": {
+        "patches/low-budget-crystal/v1-0/low-budget-crystal-v1.0.ips": "b73c2a17985f84dcb389148eb50d1787cce6d0a199fda9cdb44bb414388460f9",
+        "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-1.webp": "7fd415c62bc65cec27a50e33a169b43874ead6341225cf3cd09abe0c55659488",
+        "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-2.webp": "4fd69db3bdf62d549ee5db8dba3ad0fff303d9c174a2d09211192a01d1400839",
+        "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-3.webp": "bf5e217920cc9d81c5180291e6f7fd0a59a19123bc44c6a800a242dffc99c39d",
+        "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-4.webp": "bdd8d56cb14b844723389b2cbc07e43c23ab245d2377bb0dd746957095403633",
+        "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-5.webp": "05d6cbf138f887a9feaa874e65edac8984ec054f0dcc40756f12a6810bbf599c",
+        "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-6.webp": "e61a1f133f5fa5789023a2a3e0f82268936566bda44bf66c8bcfaba9fa794e9c",
+        "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-7.webp": "0a1e8c4791ce0cb5a1a0cf0a547c55ccac402a657d4d6801d927c77cc7250770",
+        "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-8.webp": "c637f2503669aee0bfa9e4c31d4ede2c2ba3aad51574800e3dc34d202e7a2be8",
+        "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-9.webp": "f49f65dd939a9470248888d4f6cdb106c62d21addce1fa12f3202941bda4bb2d",
+        "screenshots/low-budget-crystal/v1-0/low-budget-crystal-gameplay-10.webp": "cdaacde2f51ab6aaeec959c70c6730b27607134028f63df7defc7db87496b00a"
+      }
+    },
+    {
       "slug": "monomyth",
       "version": "v1.2",
       "post_id": "staging",
