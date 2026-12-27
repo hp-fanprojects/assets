@@ -6495,6 +6495,36 @@
     },
     {
       "slug": "swsh-ultimate-plus",
+      "version": "v1.2.1.2",
+      "post_id": "staging",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/swsh-ultimate-plus/v1-2-1-2/swsh-ultimate-plus-en-rev1-v1.2.1.2.bps",
+          "edition_id": "english-rev1",
+          "version": "v1.2.1.2",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "729041b940afe031302d630fdbe57c0c145f3f7b6d9b8eca5e98678d0ca4d059",
+          "patch_sha256": "c89f09fb6c4f8c2e300bc9aa8ea4c35f78dfbf84aa5333d39ae75f575c8127cc",
+          "source_url": "https://midias.heypikachu.com/pokemon-sword-and-shield-ultimate-plus",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed Version (USA, Europe) Rev. 1",
+          "language": "en",
+          "edition": "Inglês v1.2.1.2 Rev. 1"
+        }
+      ],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "2ac99b66db7ef27418e9bd4b12425a4e345e8a62044cfd241b986e4c420bf764",
+      "asset_sha256": {
+        "patches/swsh-ultimate-plus/v1-2-1-2/swsh-ultimate-plus-en-rev1-v1.2.1.2.bps": "c89f09fb6c4f8c2e300bc9aa8ea4c35f78dfbf84aa5333d39ae75f575c8127cc"
+      }
+    },
+    {
+      "slug": "swsh-ultimate-plus",
       "version": "omega",
       "post_id": "staging",
       "screenshots": [
