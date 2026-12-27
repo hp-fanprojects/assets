@@ -247,6 +247,10 @@
     "bytes": 20025690,
     "sha256": "2ec138f273e4ac8d81eac996d9daa364d6511cb82963bdf4742f9f780a72ba41"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/ec4de2db25855acc4d913a1153bddec5cb052c0b/patches/swsh-ultimate-plus/v2-0/swsh-omega-extras-ptbr.bps": {
+    "bytes": 9199525,
+    "sha256": "50276e7720e2a6579749bb9b7b72a89240476b03db9336a8f8c49cc5fe21b6d3"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/f0d40eb42728ad5ce7eded5b66b28db1604cfe54/patches/super-light-platinum-ultimate/v2-5/SLPUltimate-Ingles.bps": {
     "bytes": 5688486,
     "sha256": "1cdad1cdce0dd7bf61c4d6d0403e952789592ccb1168b4bf7903b153bc9dc290"
