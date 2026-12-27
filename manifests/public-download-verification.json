@@ -243,6 +243,10 @@
     "bytes": 2000712,
     "sha256": "b73c2a17985f84dcb389148eb50d1787cce6d0a199fda9cdb44bb414388460f9"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/e36a3dcd515e94ebf7ee0ad2874f0034f6e2e01f/patches/swsh-ultimate-plus/v1-2-1-2/swsh-ultimate-plus-en-rev1-v1.2.1.2.bps": {
+    "bytes": 18957549,
+    "sha256": "c89f09fb6c4f8c2e300bc9aa8ea4c35f78dfbf84aa5333d39ae75f575c8127cc"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/e42b60d31b1c28891d2fed4e3b6db23ee80adcb3/patches/elite-redux/v2-65-beta2/elite-redux-v2.65-beta2.bps": {
     "bytes": 20025690,
     "sha256": "2ec138f273e4ac8d81eac996d9daa364d6511cb82963bdf4742f9f780a72ba41"
