@@ -1471,6 +1471,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/e1ce9d8fdc2983ce2a35608e829a9b9bdac73e0d/patches/low-budget-crystal/v1-0/low-budget-crystal-v1.0.ips"
         }
       ]
+    },
+    "pokemon-journey": {
+      "editions": [
+        {
+          "edition_id": "english",
+          "version": "v1.0.5",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "f6380f8790249ae85362b65ed6f88bd29acd8fec650f856710aa3b4445af0780",
+          "source_url": "https://midias.heypikachu.com/pokemon-journey",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed Version (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/a523d4587ef8151fc2af20a151061874f484905c/patches/pokemon-journey/v1-0-5/journey-v1.0.5.bps"
+        }
+      ]
     }
   }
 }
