@@ -1,0 +1,106 @@
+{
+ "slug": "low-budget-crystal",
+ "version": "v1.0",
+ "platform": "GBC",
+ "patches": [
+  {
+   "edition_id": "padrao",
+   "format": "ips",
+   "filename": "low-budget-crystal-v1.0.ips",
+   "url": "https://muse.ai/files/1502987699566961/1178712971580732/el8r002v81xc5rgq9q9w1rif/low-budget-crystal-v1.0.ips",
+   "expected_sha256": "b73c2a17985f84dcb389148eb50d1787cce6d0a199fda9cdb44bb414388460f9",
+   "expected_bytes": 2000712,
+   "base_crc32": "3358e30a",
+   "base_sha256": "fdcc3c8c43813cf8731fc037d2a6d191bac75439c34b24ba1c27526e6acdc8a2",
+   "base_name": "Pokémon Crystal (USA, Europe) Rev. 1",
+   "language": "en",
+   "edition_name": "Inglês",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-low-budget-crystal",
+   "current": true
+  }
+ ],
+ "screenshots": [
+  {
+   "url": "https://muse.ai/files/1502987699566961/1170229212438962/17g26dl9vn1gzqrddzf4m367/low-budget-crystal-gameplay-1.webp",
+   "filename": "low-budget-crystal-gameplay-1.webp",
+   "alt": "Pokémon Low Budget Crystal - gameplay 1",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-low-budget-crystal"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1182264197732613/6qro2r0hdu0h2f7qv2404e4m/low-budget-crystal-gameplay-2.webp",
+   "filename": "low-budget-crystal-gameplay-2.webp",
+   "alt": "Pokémon Low Budget Crystal - gameplay 2",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-low-budget-crystal"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1647539523302547/80z3v3aobmevynuwjodp214q/low-budget-crystal-gameplay-3.webp",
+   "filename": "low-budget-crystal-gameplay-3.webp",
+   "alt": "Pokémon Low Budget Crystal - gameplay 3",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-low-budget-crystal"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1190665550176117/w9s91kitrbqf26f5wwvlp960/low-budget-crystal-gameplay-4.webp",
+   "filename": "low-budget-crystal-gameplay-4.webp",
+   "alt": "Pokémon Low Budget Crystal - gameplay 4",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-low-budget-crystal"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1909220297099456/dsu106y7cmgmmll38sarxy6w/low-budget-crystal-gameplay-5.webp",
+   "filename": "low-budget-crystal-gameplay-5.webp",
+   "alt": "Pokémon Low Budget Crystal - gameplay 5",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-low-budget-crystal"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1516576437230677/eqlfx7m2lf8hjf84m5t88v1u/low-budget-crystal-gameplay-6.webp",
+   "filename": "low-budget-crystal-gameplay-6.webp",
+   "alt": "Pokémon Low Budget Crystal - gameplay 6",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-low-budget-crystal"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1724827919304768/u3ko971tqufgxof708gqa3pw/low-budget-crystal-gameplay-7.webp",
+   "filename": "low-budget-crystal-gameplay-7.webp",
+   "alt": "Pokémon Low Budget Crystal - gameplay 7",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-low-budget-crystal"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1201874322377703/d315kk0l1yoh5udtztl7qb2f/low-budget-crystal-gameplay-8.webp",
+   "filename": "low-budget-crystal-gameplay-8.webp",
+   "alt": "Pokémon Low Budget Crystal - gameplay 8",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-low-budget-crystal"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1810830803354879/ei21040cehevjigytzk1rdx1/low-budget-crystal-gameplay-9.webp",
+   "filename": "low-budget-crystal-gameplay-9.webp",
+   "alt": "Pokémon Low Budget Crystal - gameplay 9",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-low-budget-crystal"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1213330064564377/q39lhj183bk8sz9bgbohxffi/low-budget-crystal-gameplay-10.webp",
+   "filename": "low-budget-crystal-gameplay-10.webp",
+   "alt": "Pokémon Low Budget Crystal - gameplay 10",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-low-budget-crystal"
+  }
+ ]
+}
