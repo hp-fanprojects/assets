@@ -6525,6 +6525,53 @@
     },
     {
       "slug": "swsh-ultimate-plus",
+      "version": "v1.2.1.2",
+      "post_id": "staging",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/swsh-ultimate-plus/v1-2-1-2/swsh-en-casual-v1.2.1.2.bps",
+          "edition_id": "english-casual",
+          "version": "v1.2.1.2",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "2992e6371dfa6df89bc13e976797886f8b40badc746e1ffce0dd3e5a6d7698a9",
+          "source_url": "https://midias.heypikachu.com/pokemon-sword-and-shield-ultimate-plus",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed Version (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês Casual"
+        },
+        {
+          "path": "patches/swsh-ultimate-plus/v1-2-1-2/swsh-en-performance-v1.2.1.2.bps",
+          "edition_id": "english-performance",
+          "version": "v1.2.1.2",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "31217399d1f3c2665097c0e92c56dc8909687ad55a119ddd74f673cd330503ae",
+          "source_url": "https://midias.heypikachu.com/pokemon-sword-and-shield-ultimate-plus",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed Version (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês Performance"
+        }
+      ],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "131efd0708e11a34413f9506e26d9fa950ec4f6ddcfe11deec72228b353e5cf7",
+      "asset_sha256": {
+        "patches/swsh-ultimate-plus/v1-2-1-2/swsh-en-casual-v1.2.1.2.bps": "2992e6371dfa6df89bc13e976797886f8b40badc746e1ffce0dd3e5a6d7698a9",
+        "patches/swsh-ultimate-plus/v1-2-1-2/swsh-en-performance-v1.2.1.2.bps": "31217399d1f3c2665097c0e92c56dc8909687ad55a119ddd74f673cd330503ae"
+      }
+    },
+    {
+      "slug": "swsh-ultimate-plus",
       "version": "omega",
       "post_id": "staging",
       "screenshots": [
