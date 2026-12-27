@@ -1,0 +1,122 @@
+{
+ "slug": "run-and-bun",
+ "version": "v1.07",
+ "platform": "GBA",
+ "patches": [
+  {
+   "edition_id": "padrao",
+   "format": "bps",
+   "filename": "run-and-bun-v1.07.bps",
+   "url": "https://muse.ai/files/1502987699566961/1541765291151809/55bjll9119tp9nyemia1h6xd/run-and-bun-v1.07.bps",
+   "expected_sha256": "2485a55dc63d9eebec0d004d047ca5f9edadf1156d6a83618709c4c81c729ee2",
+   "expected_bytes": 13167616,
+   "base_crc32": "1f1c08fb",
+   "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+   "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+   "language": "en",
+   "edition_name": "Inglês",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-run-e-bun",
+   "current": true
+  }
+ ],
+ "screenshots": [
+  {
+   "url": "https://muse.ai/files/1502987699566961/1558447619603786/zbift8mlvj44nrn65xpyi8ob/run-and-bun-gameplay-1.webp",
+   "filename": "run-and-bun-gameplay-1.webp",
+   "alt": "Pokémon Run & Bun - gameplay 1",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-run-e-bun"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/42026610330270854/riafcww84pbio0t5q7h7vw6q/run-and-bun-gameplay-2.webp",
+   "filename": "run-and-bun-gameplay-2.webp",
+   "alt": "Pokémon Run & Bun - gameplay 2",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-run-e-bun"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1654899175768955/26mp7p8dcotockfpl76cdflp/run-and-bun-gameplay-3.webp",
+   "filename": "run-and-bun-gameplay-3.webp",
+   "alt": "Pokémon Run & Bun - gameplay 3",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-run-e-bun"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/2224613021742621/bgge59b1o91etk6vdww5w19u/run-and-bun-gameplay-4.webp",
+   "filename": "run-and-bun-gameplay-4.webp",
+   "alt": "Pokémon Run & Bun - gameplay 4",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-run-e-bun"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1166499626093304/7j7vx4iif3m85sn8c81uerv5/run-and-bun-gameplay-5.webp",
+   "filename": "run-and-bun-gameplay-5.webp",
+   "alt": "Pokémon Run & Bun - gameplay 5",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-run-e-bun"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1209916008635745/mixc2efj2mdtyh9exwd9rqrh/run-and-bun-gameplay-6.webp",
+   "filename": "run-and-bun-gameplay-6.webp",
+   "alt": "Pokémon Run & Bun - gameplay 6",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-run-e-bun"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1551744906858021/l5hdzyrvojdyfkwt506w4aod/run-and-bun-gameplay-7.webp",
+   "filename": "run-and-bun-gameplay-7.webp",
+   "alt": "Pokémon Run & Bun - gameplay 7",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-run-e-bun"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1185600923879417/a4qxmvcens0864ka2q0nfkcu/run-and-bun-gameplay-8.webp",
+   "filename": "run-and-bun-gameplay-8.webp",
+   "alt": "Pokémon Run & Bun - gameplay 8",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-run-e-bun"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1211151171870026/xjcixhn49sy5ymt7nx60mwp9/run-and-bun-gameplay-9.webp",
+   "filename": "run-and-bun-gameplay-9.webp",
+   "alt": "Pokémon Run & Bun - gameplay 9",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-run-e-bun"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1912168326580903/i5nr8rurw4sg9vyqhyv764ql/run-and-bun-gameplay-10.webp",
+   "filename": "run-and-bun-gameplay-10.webp",
+   "alt": "Pokémon Run & Bun - gameplay 10",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-run-e-bun"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1233188016247641/1u7as443sc222t0c5h8xxmtf/run-and-bun-gameplay-11.webp",
+   "filename": "run-and-bun-gameplay-11.webp",
+   "alt": "Pokémon Run & Bun - gameplay 11",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-run-e-bun"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/2051849958822407/3q1fduz9bt48n10iulex3wuy/run-and-bun-gameplay-12.webp",
+   "filename": "run-and-bun-gameplay-12.webp",
+   "alt": "Pokémon Run & Bun - gameplay 12",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-run-e-bun"
+  }
+ ]
+}

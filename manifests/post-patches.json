@@ -1411,6 +1411,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/e42b60d31b1c28891d2fed4e3b6db23ee80adcb3/patches/elite-redux/v2-65-beta2/elite-redux-v2.65-beta2.bps"
         }
       ]
+    },
+    "run-and-bun": {
+      "editions": [
+        {
+          "edition_id": "padrao",
+          "version": "v1.07",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "2485a55dc63d9eebec0d004d047ca5f9edadf1156d6a83618709c4c81c729ee2",
+          "source_url": "https://midias.heypikachu.com/pokemon-run-e-bun",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/4df86c9e9449ec8cda6d75199690ad67f01be39c/patches/run-and-bun/v1-07/run-and-bun-v1.07.bps"
+        }
+      ]
     }
   }
 }
