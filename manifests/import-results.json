@@ -781,6 +781,109 @@
       }
     },
     {
+      "slug": "elite-redux",
+      "version": "v2.65-beta2",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-1.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Elite Redux - exploração em Hoenn",
+          "source_url": "https://muse.ai/files/1502987699566961/1160193300231320/eolfphrl5118vx29w57ova2r/elite-redux-gameplay-1.webp"
+        },
+        {
+          "path": "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-2.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Elite Redux - resumo do Flygon",
+          "source_url": "https://muse.ai/files/1502987699566961/2102652613739726/hm4gb73zdzk7l186raq8v1xg/elite-redux-gameplay-2.webp"
+        },
+        {
+          "path": "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-3.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Elite Redux - batalha contra pescador",
+          "source_url": "https://muse.ai/files/1502987699566961/1434803328496852/kihq1qwre07pmn10o0u3gilm/elite-redux-gameplay-3.webp"
+        },
+        {
+          "path": "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-4.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Elite Redux - menu e level cap",
+          "source_url": "https://muse.ai/files/1502987699566961/1563086472554412/81v727pitimfpjmxeix5jzvx/elite-redux-gameplay-4.webp"
+        },
+        {
+          "path": "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-5.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Elite Redux - status e EVs",
+          "source_url": "https://muse.ai/files/1502987699566961/1879698669834595/gnfn4j6ycrnig3w0u2bppcua/elite-redux-gameplay-5.webp"
+        },
+        {
+          "path": "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-6.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Elite Redux - resumo de batalha",
+          "source_url": "https://muse.ai/files/1502987699566961/1509013854539490/40goh458wpt8l9eosribgho5/elite-redux-gameplay-6.webp"
+        },
+        {
+          "path": "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-7.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Elite Redux - formas do Rotom",
+          "source_url": "https://muse.ai/files/1502987699566961/1956889615689591/gdsrlbz4zvj1wgriulpodrcj/elite-redux-gameplay-7.webp"
+        },
+        {
+          "path": "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-8.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Elite Redux - DexNav",
+          "source_url": "https://muse.ai/files/1502987699566961/1007698378772857/4rfsyd4e123m9qwy6jkrsoxa/elite-redux-gameplay-8.webp"
+        },
+        {
+          "path": "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-9.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Elite Redux - equipe e golpes",
+          "source_url": "https://muse.ai/files/1502987699566961/2449706702099852/url4nqulu7zflfy76bpidz64/elite-redux-gameplay-9.webp"
+        }
+      ],
+      "patches": [
+        {
+          "path": "patches/elite-redux/v2-65-beta2/elite-redux-v2.65-beta2.bps",
+          "edition_id": "padrao",
+          "version": "v2.65-beta2",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "2ec138f273e4ac8d81eac996d9daa364d6511cb82963bdf4742f9f780a72ba41",
+          "source_url": "https://elite-redux.com/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês"
+        }
+      ],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "284bd44b32d11478992efb385d911a2a10115904431172d24870a529a3fa2d90",
+      "asset_sha256": {
+        "patches/elite-redux/v2-65-beta2/elite-redux-v2.65-beta2.bps": "2ec138f273e4ac8d81eac996d9daa364d6511cb82963bdf4742f9f780a72ba41",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-1.webp": "774b28ddfb5c1e116ffaf7f66a0a3c37abd857c971a7c7fa277da318a42c54d6",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-2.webp": "2d75dd58ca87017515d7c1bfcfac7d8a37ef62a8574e057d1cb28c75d28be969",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-3.webp": "e19b5c8a939f7bc96179642dff7c22c723047f727852b49e275404f6b6f28a10",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-4.webp": "3a70b71596bc4e73487eaec506eb6edb4eac17f4b845521b74f30876b9bc262b",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-5.webp": "bbd09d92705ccda1c70a3f93c28863a3ef9a7653dd398a2a2017eb63d4187576",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-6.webp": "a98dc62efe3a857dbfad2fcc4711b0213b4ba599e32090a3c2ea12acab084d12",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-7.webp": "c56feced432cdb12146f76491f44c731f228b8a0077d9753d4a430d060fba1f7",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-8.webp": "f06c08576119e6846453dabdf1245d1179055b3f520ba90994e4c1f8128d7625",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-9.webp": "f6165dfd7b9e4852cc67180dee3bd5ce0b1a8afb36f36950d5903aa098df1180"
+      }
+    },
+    {
       "slug": "emerald-seaglass",
       "version": "v3.0",
       "post_id": "staging",
@@ -1683,14 +1786,14 @@
         {
           "path": "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-11.webp",
           "width": 512,
-          "height": 768,
+          "height": 384,
           "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Pokédex de Hoenn",
           "source_url": "https://muse.ai/files/1502987699566961/1839485274852396/kcvok78ckaqckc4tcv3ie8i4/ruby-sapphire-emerald-nds-gameplay-11.webp"
         },
         {
           "path": "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-12.webp",
           "width": 512,
-          "height": 768,
+          "height": 384,
           "alt": "Pokémon Ruby, Sapphire e Emerald NDS - cartão de treinador",
           "source_url": "https://muse.ai/files/1502987699566961/1891586138704906/jwcnu3u2qr298fs1gd2a5a12/ruby-sapphire-emerald-nds-gameplay-12.webp"
         }
@@ -1745,8 +1848,8 @@
         "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-8.webp": "278334d97011233d0736a1232b3c09f099664ad8c4048fe491d7e2e3838da306",
         "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-9.webp": "86e6009b450d439c6d5853c3861e15500fbf5a430728a53098435379155ddad4",
         "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-10.webp": "49b10ca87aef3b4f02a8e90305020b82a56f19d4332992f63379fe777f1c1689",
-        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-11.webp": "c4e6867c96e95dfbf40a1a6ab52077d01b1fc1c2ded729f56ce2ca3808f1d1fb",
-        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-12.webp": "4ff5f312613e0abce6153585d9ea3da49455b85b6736540b4095aa68eb9b0fb8"
+        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-11.webp": "0fb41861268506d4c0c10cdb1438f11c4504afcebf63c27311695004da17cb36",
+        "screenshots/hoenn-nds/v23-0/ruby-sapphire-emerald-nds-gameplay-12.webp": "15e50362d55b64c21c1f94b9eeac3b19b8930d4174f889126de9291791166900"
       }
     },
     {
