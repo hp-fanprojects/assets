@@ -1,4 +1,12 @@
 {
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/04a87c938bd1d2e4d6d64f0579eb76989f592aa0/patches/polished/v3-3-0/polishedcrystal-3.3.0.ips": {
+    "bytes": 2019367,
+    "sha256": "def8d4d75e9f4a4877b9f28fc0a89fe0603ffd30d00ce412a9a68f300023b299"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/04a87c938bd1d2e4d6d64f0579eb76989f592aa0/patches/polished/v3-3-0/polishedcrystal-faithful-3.3.0.ips": {
+    "bytes": 2019317,
+    "sha256": "ba2e58c3f25f933197464f52e63c0b91e1eea47b48515c335eb1581498213d43"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/0c9189fd53ffc39866362531a2e2a7b6288ba28d/patches/pokemon-sigma-emerald/v1-914/Sigma%20Emerald%20v1.914.ups": {
     "bytes": 22314534,
     "sha256": "ff1da88e6240320e7f36774277dec19b17ba1b592248e90e664e3f3412fefc20"
