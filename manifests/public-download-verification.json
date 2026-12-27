@@ -223,6 +223,10 @@
     "bytes": 1500741,
     "sha256": "6d16de6fe088cfa2226fc91e8ebf8a0fca594700bc5b8dff85423ce34e3926fb"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/e1ce9d8fdc2983ce2a35608e829a9b9bdac73e0d/patches/low-budget-crystal/v1-0/low-budget-crystal-v1.0.ips": {
+    "bytes": 2000712,
+    "sha256": "b73c2a17985f84dcb389148eb50d1787cce6d0a199fda9cdb44bb414388460f9"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/e42b60d31b1c28891d2fed4e3b6db23ee80adcb3/patches/elite-redux/v2-65-beta2/elite-redux-v2.65-beta2.bps": {
     "bytes": 20025690,
     "sha256": "2ec138f273e4ac8d81eac996d9daa364d6511cb82963bdf4742f9f780a72ba41"
