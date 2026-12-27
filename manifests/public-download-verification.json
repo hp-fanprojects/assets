@@ -187,6 +187,14 @@
     "bytes": 24200001,
     "sha256": "336ae3581e55a35ef7122b08f1a628c45579206aac57fb8ad4a4e527deddea78"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/bbaffe19807650505eb2c99dd8c9cbdae49c8c08/patches/hoenn-nds/v23-0/Pokemon_Ruby_NDS_v23.0.bps": {
+    "bytes": 63489717,
+    "sha256": "fe0245e921fea0c5d75c101098b4059afe8b7433d83357c6487de2f36ebe2497"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/bbaffe19807650505eb2c99dd8c9cbdae49c8c08/patches/hoenn-nds/v23-0/Pokemon_Sapphire_NDS_v23.0.bps": {
+    "bytes": 63533410,
+    "sha256": "6791c199d907b535109442a46f23e772ebc46d3d28a4672e4de1ecceadf708ca"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/bca5cb0857eb43c7edd4dcb77e1f9dbc317baca5/patches/advance-z/v0-1-0/pokemon-advance-z-v0.1.0-english.bps": {
     "bytes": 18415273,
     "sha256": "01671149354b820d60b2b913d2920ba93a19cab05dead5b7aac0c8411f38d6ac"
