@@ -6654,6 +6654,43 @@
       "slug": "swsh-ultimate-plus",
       "version": "omega",
       "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/swsh-ultimate-plus/omega/sword-and-shield-ultimate-plus-gameplay-19.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Sword and Shield Ultimate Plus - gameplay 19",
+          "source_url": "https://muse.ai/files/1502987699566961/1503866758379970/vink8pe60ibebu5fu61yqw9l/sword-and-shield-ultimate-plus-gameplay-19.webp"
+        },
+        {
+          "path": "screenshots/swsh-ultimate-plus/omega/sword-and-shield-ultimate-plus-gameplay-20.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Sword and Shield Ultimate Plus - gameplay 20",
+          "source_url": "https://muse.ai/files/1502987699566961/2732165940537689/hevtn958xkf1ykpmpk3c767i/sword-and-shield-ultimate-plus-gameplay-20.webp"
+        },
+        {
+          "path": "screenshots/swsh-ultimate-plus/omega/sword-and-shield-ultimate-plus-gameplay-21.webp",
+          "width": 240,
+          "height": 160,
+          "alt": "Pokémon Sword and Shield Ultimate Plus - gameplay 21",
+          "source_url": "https://muse.ai/files/1502987699566961/1668218287552587/ggdf4aszwvq2lnfljtipob5l/sword-and-shield-ultimate-plus-gameplay-21.webp"
+        }
+      ],
+      "patches": [],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "c32d82a057b388dd9b6fa4715518e6331c7aaca6a86dbe1c0bb134e9e1a20d30",
+      "asset_sha256": {
+        "screenshots/swsh-ultimate-plus/omega/sword-and-shield-ultimate-plus-gameplay-19.webp": "392f1a5044e64b7f80a8467d7d6c56bfd3c67edbbc0582e7982660d915f9bc2e",
+        "screenshots/swsh-ultimate-plus/omega/sword-and-shield-ultimate-plus-gameplay-20.webp": "de10857fc3e8456ee6f893d73a5dd5edac34709a922b87fe7cb0939d337f2170",
+        "screenshots/swsh-ultimate-plus/omega/sword-and-shield-ultimate-plus-gameplay-21.webp": "d1b5a4027042e7b262d2143560bd61f45ea24198bd1199ab4639272be93c61a8"
+      }
+    },
+    {
+      "slug": "swsh-ultimate-plus",
+      "version": "omega",
+      "post_id": "staging",
       "screenshots": [],
       "patches": [
         {
@@ -6725,6 +6762,36 @@
       "request_sha256": "26d465ce498eb19be92aeb91bae2c4d25e43b0deb38b3a4264bdc1302fc27c19",
       "asset_sha256": {
         "patches/swsh-ultimate-plus/v1-2-1-2/swsh-ultimate-plus-en-v1.2.1.2.bps": "0a83006f65233641b05c1b1f13c8c32aa3b5cb6432157a1fd3e674be2aacdb63"
+      }
+    },
+    {
+      "slug": "swsh-ultimate-plus",
+      "version": "v2.0",
+      "post_id": "staging",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/swsh-ultimate-plus/v2-0/swsh-omega-extras-ptbr.bps",
+          "edition_id": "omega-ptbr",
+          "version": "v2.0",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "50276e7720e2a6579749bb9b7b72a89240476b03db9336a8f8c49cc5fe21b6d3",
+          "source_url": "https://midias.heypikachu.com/pokemon-sword-and-shield-ultimate-plus",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed Version (USA, Europe) Rev. 0",
+          "language": "pt-br",
+          "edition": "Omega PT-BR com extras"
+        }
+      ],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "dc4bc42a9d94f6136da399d61362c7575f58b2940871544f860fcf75d42d2d8e",
+      "asset_sha256": {
+        "patches/swsh-ultimate-plus/v2-0/swsh-omega-extras-ptbr.bps": "50276e7720e2a6579749bb9b7b72a89240476b03db9336a8f8c49cc5fe21b6d3"
       }
     },
     {
