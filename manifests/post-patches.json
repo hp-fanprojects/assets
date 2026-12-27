@@ -1335,6 +1335,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/04a87c938bd1d2e4d6d64f0579eb76989f592aa0/patches/polished/v3-3-0/polishedcrystal-faithful-3.3.0.ips"
         }
       ]
+    },
+    "fr-definitivo": {
+      "editions": [
+        {
+          "edition_id": "pt-br",
+          "version": "v2.0.4",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "77233db44f13e8371be10b6f7434358c18fcdfa37f304155ee9e0829f10987ad",
+          "source_url": "https://midias.heypikachu.com/pokemon-firered-definitivo",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed Version (USA, Europe) Rev. 0",
+          "language": "pt-BR",
+          "edition": "Português do Brasil",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/8e3e4f7a39451766790a81b0e8828a07198a41ea/patches/fr-definitivo/v2-0-4/FRDefinitivo-v2.0.4.bps"
+        }
+      ]
     }
   }
 }
