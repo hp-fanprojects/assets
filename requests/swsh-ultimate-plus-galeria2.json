@@ -1,0 +1,32 @@
+{
+ "slug": "swsh-ultimate-plus",
+ "version": "omega",
+ "platform": "GBA",
+ "patches": [],
+ "screenshots": [
+  {
+   "url": "https://muse.ai/files/1502987699566961/1503866758379970/vink8pe60ibebu5fu61yqw9l/sword-and-shield-ultimate-plus-gameplay-19.webp",
+   "filename": "sword-and-shield-ultimate-plus-gameplay-19.webp",
+   "alt": "Pokémon Sword and Shield Ultimate Plus - gameplay 19",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-sword-and-shield-ultimate-plus"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/2732165940537689/hevtn958xkf1ykpmpk3c767i/sword-and-shield-ultimate-plus-gameplay-20.webp",
+   "filename": "sword-and-shield-ultimate-plus-gameplay-20.webp",
+   "alt": "Pokémon Sword and Shield Ultimate Plus - gameplay 20",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-sword-and-shield-ultimate-plus"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1668218287552587/ggdf4aszwvq2lnfljtipob5l/sword-and-shield-ultimate-plus-gameplay-21.webp",
+   "filename": "sword-and-shield-ultimate-plus-gameplay-21.webp",
+   "alt": "Pokémon Sword and Shield Ultimate Plus - gameplay 21",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-sword-and-shield-ultimate-plus"
+  }
+ ]
+}
