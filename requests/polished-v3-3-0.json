@@ -1,0 +1,171 @@
+{
+  "slug": "polished",
+  "version": "v3.3.0",
+  "platform": "GBC",
+  "patches": [
+    {
+      "edition_id": "regular",
+      "filename": "polishedcrystal-3.3.0.ips",
+      "expected_sha256": "def8d4d75e9f4a4877b9f28fc0a89fe0603ffd30d00ce412a9a68f300023b299",
+      "expected_bytes": 2019367,
+      "edition_name": "Regular",
+      "url": "https://muse.ai/files/1502987699566961/1411500864264437/2uqekus506ovfeda1lh9terd/polishedcrystal-3.3.0.ips",
+      "format": "ips",
+      "base_crc32": "ee6f5188",
+      "base_sha256": "d6702e353dcbe2d2c69183046c878ef13a0dae4006e8cdff521cca83dd1582fe",
+      "base_name": "Pokémon Crystal (USA, Europe) Rev. 0",
+      "language": "en",
+      "source_verified": true,
+      "public_creator_release": true,
+      "current": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal/releases/tag/v3.3.0"
+    },
+    {
+      "edition_id": "faithful",
+      "filename": "polishedcrystal-faithful-3.3.0.ips",
+      "expected_sha256": "ba2e58c3f25f933197464f52e63c0b91e1eea47b48515c335eb1581498213d43",
+      "expected_bytes": 2019317,
+      "edition_name": "Faithful",
+      "url": "https://muse.ai/files/1502987699566961/2475428239923840/dz9qyh0gbplhsbqcmiozprdc/polishedcrystal-faithful-3.3.0.ips",
+      "format": "ips",
+      "base_crc32": "ee6f5188",
+      "base_sha256": "d6702e353dcbe2d2c69183046c878ef13a0dae4006e8cdff521cca83dd1582fe",
+      "base_name": "Pokémon Crystal (USA, Europe) Rev. 0",
+      "language": "en",
+      "source_verified": true,
+      "public_creator_release": true,
+      "current": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal/releases/tag/v3.3.0"
+    }
+  ],
+  "screenshots": [
+    {
+      "url": "https://muse.ai/files/1502987699566961/3301405330250819/vmy5ubzdd94kn4sxnrp6l4zx/polished-crystal-gameplay-1.webp",
+      "filename": "polished-crystal-gameplay-1.webp",
+      "alt": "Pokémon Polished Crystal - tela de título",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1596100922321528/1kpl7fyf0buqonm9mlgzymor/polished-crystal-gameplay-2.webp",
+      "filename": "polished-crystal-gameplay-2.webp",
+      "alt": "Pokémon Polished Crystal - escolha da foto do cartão de treinador",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2297608650796387/ap0x2qk625ai9emue4lp6gbh/polished-crystal-gameplay-3.webp",
+      "filename": "polished-crystal-gameplay-3.webp",
+      "alt": "Pokémon Polished Crystal - mapa de CherryGrove",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2627812924407354/gjtg91eleu3t74ex4wf99527/polished-crystal-gameplay-4.webp",
+      "filename": "polished-crystal-gameplay-4.webp",
+      "alt": "Pokémon Polished Crystal - Lyra em New Bark Town",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1859715788602219/2hz6h3s4dtyovdvu8hh9taw6/polished-crystal-gameplay-5.webp",
+      "filename": "polished-crystal-gameplay-5.webp",
+      "alt": "Pokémon Polished Crystal - CherryGrove City renovada",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1717362529758605/qe0ilijjj7fwu15k90vq9a8w/polished-crystal-gameplay-6.webp",
+      "filename": "polished-crystal-gameplay-6.webp",
+      "alt": "Pokémon Polished Crystal - mochila modernizada",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1156802233790454/l7w4639prqkdqhjjt4xqrkwu/polished-crystal-gameplay-7.webp",
+      "filename": "polished-crystal-gameplay-7.webp",
+      "alt": "Pokémon Polished Crystal - ajudante do Professor Oak",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1728166749094945/s3eg8t9xlbw3zorngg50omho/polished-crystal-gameplay-8.webp",
+      "filename": "polished-crystal-gameplay-8.webp",
+      "alt": "Pokémon Polished Crystal - Moss Rock",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1189978100684121/cvv7r3yoef1uhr91nnnn724k/polished-crystal-gameplay-9.webp",
+      "filename": "polished-crystal-gameplay-9.webp",
+      "alt": "Pokémon Polished Crystal - Wonder Trade Hub",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1552896177912066/mjy4v9cfo9nb8zh57hqvrg0y/polished-crystal-gameplay-10.webp",
+      "filename": "polished-crystal-gameplay-10.webp",
+      "alt": "Pokémon Polished Crystal - batalha contra Cowgirl Annie",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1674928443495555/3puagzdapiv0mwovlrjjbfay/polished-crystal-gameplay-11.webp",
+      "filename": "polished-crystal-gameplay-11.webp",
+      "alt": "Pokémon Polished Crystal - encontro com Remoraid selvagem",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/4739221693033840/ku5hmc37ykjndqf3vsc1dopk/polished-crystal-gameplay-12.webp",
+      "filename": "polished-crystal-gameplay-12.webp",
+      "alt": "Pokémon Polished Crystal - tela de resumo",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1193896453147873/xlhjcj3zfgo3995kwrlxzulu/polished-crystal-gameplay-13.webp",
+      "filename": "polished-crystal-gameplay-13.webp",
+      "alt": "Pokémon Polished Crystal - formas regionais",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/2715676808867885/7x6ur6g048119e4ggn6d9oy8/polished-crystal-gameplay-14.webp",
+      "filename": "polished-crystal-gameplay-14.webp",
+      "alt": "Pokémon Polished Crystal - Sylveon usando Moonblast",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/3815408331950085/vzov4j43jud775d8ej6sjued/polished-crystal-gameplay-15.webp",
+      "filename": "polished-crystal-gameplay-15.webp",
+      "alt": "Pokémon Polished Crystal - clima no mapa",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    },
+    {
+      "url": "https://muse.ai/files/1502987699566961/1142127518643979/dkh6oiojjrlfl9zd42ixttzx/polished-crystal-gameplay-16.webp",
+      "filename": "polished-crystal-gameplay-16.webp",
+      "alt": "Pokémon Polished Crystal - Safari Zone",
+      "source_verified": true,
+      "public_project_screenshot": true,
+      "release_page": "https://github.com/Rangi42/polishedcrystal"
+    }
+  ]
+}
