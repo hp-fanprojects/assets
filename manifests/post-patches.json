@@ -1391,6 +1391,26 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/bbaffe19807650505eb2c99dd8c9cbdae49c8c08/patches/hoenn-nds/v23-0/Pokemon_Ruby_NDS_v23.0.bps"
         }
       ]
+    },
+    "elite-redux": {
+      "editions": [
+        {
+          "edition_id": "padrao",
+          "version": "v2.65-beta2",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "2ec138f273e4ac8d81eac996d9daa364d6511cb82963bdf4742f9f780a72ba41",
+          "source_url": "https://elite-redux.com/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/e42b60d31b1c28891d2fed4e3b6db23ee80adcb3/patches/elite-redux/v2-65-beta2/elite-redux-v2.65-beta2.bps"
+        }
+      ]
     }
   }
 }
