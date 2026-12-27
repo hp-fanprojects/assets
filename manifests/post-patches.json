@@ -1355,6 +1355,42 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/8e3e4f7a39451766790a81b0e8828a07198a41ea/patches/fr-definitivo/v2-0-4/FRDefinitivo-v2.0.4.bps"
         }
       ]
+    },
+    "hoenn-nds": {
+      "editions": [
+        {
+          "edition_id": "sapphire",
+          "version": "v23.0",
+          "platform": "NDS",
+          "format": "bps",
+          "base_sha256": "2e6b2415354aa41471bc7617068dce059a59931bf5c4348a264f8043f297683a",
+          "patch_sha256": "6791c199d907b535109442a46f23e772ebc46d3d28a4672e4de1ecceadf708ca",
+          "source_url": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds/releases/tag/v23.0",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Black Version 2 (USA, Europe) (NDSi Enhanced)",
+          "language": "en",
+          "edition": "Sapphire NDS",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/bbaffe19807650505eb2c99dd8c9cbdae49c8c08/patches/hoenn-nds/v23-0/Pokemon_Sapphire_NDS_v23.0.bps"
+        },
+        {
+          "edition_id": "ruby",
+          "version": "v23.0",
+          "platform": "NDS",
+          "format": "bps",
+          "base_sha256": "2e6b2415354aa41471bc7617068dce059a59931bf5c4348a264f8043f297683a",
+          "patch_sha256": "fe0245e921fea0c5d75c101098b4059afe8b7433d83357c6487de2f36ebe2497",
+          "source_url": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds/releases/tag/v23.0",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Black Version 2 (USA, Europe) (NDSi Enhanced)",
+          "language": "en",
+          "edition": "Ruby NDS",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/bbaffe19807650505eb2c99dd8c9cbdae49c8c08/patches/hoenn-nds/v23-0/Pokemon_Ruby_NDS_v23.0.bps"
+        }
+      ]
     }
   }
 }
