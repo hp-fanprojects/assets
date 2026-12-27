@@ -1299,6 +1299,42 @@
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/cfd5cc9d891a346f64ead28ad06433ab092b21c3/patches/recharged/v3-0-0/re_rebalanced_version_3.0.0.bps"
         }
       ]
+    },
+    "polished": {
+      "editions": [
+        {
+          "edition_id": "regular",
+          "version": "v3.3.0",
+          "platform": "GBC",
+          "format": "ips",
+          "base_sha256": "d6702e353dcbe2d2c69183046c878ef13a0dae4006e8cdff521cca83dd1582fe",
+          "patch_sha256": "def8d4d75e9f4a4877b9f28fc0a89fe0603ffd30d00ce412a9a68f300023b299",
+          "source_url": "https://github.com/Rangi42/polishedcrystal/releases/tag/v3.3.0",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Crystal (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Regular",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/04a87c938bd1d2e4d6d64f0579eb76989f592aa0/patches/polished/v3-3-0/polishedcrystal-3.3.0.ips"
+        },
+        {
+          "edition_id": "faithful",
+          "version": "v3.3.0",
+          "platform": "GBC",
+          "format": "ips",
+          "base_sha256": "d6702e353dcbe2d2c69183046c878ef13a0dae4006e8cdff521cca83dd1582fe",
+          "patch_sha256": "ba2e58c3f25f933197464f52e63c0b91e1eea47b48515c335eb1581498213d43",
+          "source_url": "https://github.com/Rangi42/polishedcrystal/releases/tag/v3.3.0",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Crystal (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Faithful",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/04a87c938bd1d2e4d6d64f0579eb76989f592aa0/patches/polished/v3-3-0/polishedcrystal-faithful-3.3.0.ips"
+        }
+      ]
     }
   }
 }
