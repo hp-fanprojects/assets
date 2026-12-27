@@ -1,0 +1,44 @@
+{
+ "slug": "swsh-ultimate-plus",
+ "version": "omega",
+ "platform": "GBA",
+ "patches": [
+  {
+   "base_crc32": "dd88761c",
+   "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+   "base_name": "Pokémon FireRed Version (USA, Europe) Rev. 0",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-sword-and-shield-ultimate-plus",
+   "current": true,
+   "edition_id": "omega-ptbr",
+   "format": "bps",
+   "filename": "swsh-omega-extras-ptbr.bps",
+   "url": "https://muse.ai/files/1502987699566961/1487443722950762/fy0dgg20cum9lf5c72psfpom/swsh-omega-extras-ptbr.bps",
+   "expected_sha256": "50276e7720e2a6579749bb9b7b72a89240476b03db9336a8f8c49cc5fe21b6d3",
+   "expected_bytes": 9199525,
+   "language": "pt-br",
+   "edition_name": "Omega PT-BR com extras",
+   "version_override": "v2.0"
+  },
+  {
+   "base_crc32": "dd88761c",
+   "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+   "base_name": "Pokémon FireRed Version (USA, Europe) Rev. 0",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-sword-and-shield-ultimate-plus",
+   "current": true,
+   "edition_id": "english",
+   "format": "bps",
+   "filename": "swsh-ultimate-plus-en-v1.2.1.2.bps",
+   "url": "https://muse.ai/files/1502987699566961/4177998579161314/gxqyyo7s2gahmnh03fxaoukc/swsh-ultimate-plus-en-v1.2.1.2.bps",
+   "expected_sha256": "0a83006f65233641b05c1b1f13c8c32aa3b5cb6432157a1fd3e674be2aacdb63",
+   "expected_bytes": 13014190,
+   "language": "en",
+   "edition_name": "Inglês v1.2.1.2",
+   "version_override": "v1.2.1.2"
+  }
+ ],
+ "screenshots": []
+}
