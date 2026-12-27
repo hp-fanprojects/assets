@@ -1573,6 +1573,38 @@
           "language": "en",
           "edition": "Inglês v1.2.1.2 Rev. 1",
           "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/e36a3dcd515e94ebf7ee0ad2874f0034f6e2e01f/patches/swsh-ultimate-plus/v1-2-1-2/swsh-ultimate-plus-en-rev1-v1.2.1.2.bps"
+        },
+        {
+          "edition_id": "english-casual",
+          "version": "v1.2.1.2",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "2992e6371dfa6df89bc13e976797886f8b40badc746e1ffce0dd3e5a6d7698a9",
+          "source_url": "https://midias.heypikachu.com/pokemon-sword-and-shield-ultimate-plus",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed Version (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês Casual",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/63772d17b2bcc49c279f94c26b149131eee0b508/patches/swsh-ultimate-plus/v1-2-1-2/swsh-en-casual-v1.2.1.2.bps"
+        },
+        {
+          "edition_id": "english-performance",
+          "version": "v1.2.1.2",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+          "patch_sha256": "31217399d1f3c2665097c0e92c56dc8909687ad55a119ddd74f673cd330503ae",
+          "source_url": "https://midias.heypikachu.com/pokemon-sword-and-shield-ultimate-plus",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon FireRed Version (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês Performance",
+          "patch_url": "https://raw.githubusercontent.com/hp-fanprojects/assets/63772d17b2bcc49c279f94c26b149131eee0b508/patches/swsh-ultimate-plus/v1-2-1-2/swsh-en-performance-v1.2.1.2.bps"
         }
       ]
     }
