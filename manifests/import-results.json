@@ -1060,6 +1060,35 @@
       "slug": "flags",
       "version": "v1",
       "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/flags/v1/br.webp",
+          "width": 80,
+          "height": 56,
+          "alt": "Brasil",
+          "source_url": "https://muse.ai/files/1502987699566961/30295829250105035/0x7cmec4pfkh4qfztbf0ckh0/br.webp"
+        },
+        {
+          "path": "screenshots/flags/v1/us.webp",
+          "width": 80,
+          "height": 42,
+          "alt": "Estados Unidos",
+          "source_url": "https://muse.ai/files/1502987699566961/1902117824295613/k82rwpg7yu7t0nth5rolmvr1/us.webp"
+        }
+      ],
+      "patches": [],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "46fa8c56cdc1113c14846ec67050e44b8a5eb24fc80373b7e13785020b70ea33",
+      "asset_sha256": {
+        "screenshots/flags/v1/br.webp": "67fc77350f8d31a8c1fdfe0164ffabae9754580437fa625590bc98fef233b574",
+        "screenshots/flags/v1/us.webp": "5a96e2441555d997811e96a23bb90ff670d863f3adea70e3eccb9f867a672d47"
+      }
+    },
+    {
+      "slug": "flags",
+      "version": "v1",
+      "post_id": "staging",
       "screenshots": [],
       "patches": [],
       "tool_files": [],
