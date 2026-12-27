@@ -4386,6 +4386,182 @@
       }
     },
     {
+      "slug": "polished",
+      "version": "v3.3.0",
+      "post_id": "staging",
+      "screenshots": [
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-1.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - tela de título",
+          "source_url": "https://muse.ai/files/1502987699566961/3301405330250819/vmy5ubzdd94kn4sxnrp6l4zx/polished-crystal-gameplay-1.webp"
+        },
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-2.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - escolha da foto do cartão de treinador",
+          "source_url": "https://muse.ai/files/1502987699566961/1596100922321528/1kpl7fyf0buqonm9mlgzymor/polished-crystal-gameplay-2.webp"
+        },
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-3.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - mapa de CherryGrove",
+          "source_url": "https://muse.ai/files/1502987699566961/2297608650796387/ap0x2qk625ai9emue4lp6gbh/polished-crystal-gameplay-3.webp"
+        },
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-4.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - Lyra em New Bark Town",
+          "source_url": "https://muse.ai/files/1502987699566961/2627812924407354/gjtg91eleu3t74ex4wf99527/polished-crystal-gameplay-4.webp"
+        },
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-5.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - CherryGrove City renovada",
+          "source_url": "https://muse.ai/files/1502987699566961/1859715788602219/2hz6h3s4dtyovdvu8hh9taw6/polished-crystal-gameplay-5.webp"
+        },
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-6.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - mochila modernizada",
+          "source_url": "https://muse.ai/files/1502987699566961/1717362529758605/qe0ilijjj7fwu15k90vq9a8w/polished-crystal-gameplay-6.webp"
+        },
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-7.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - ajudante do Professor Oak",
+          "source_url": "https://muse.ai/files/1502987699566961/1156802233790454/l7w4639prqkdqhjjt4xqrkwu/polished-crystal-gameplay-7.webp"
+        },
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-8.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - Moss Rock",
+          "source_url": "https://muse.ai/files/1502987699566961/1728166749094945/s3eg8t9xlbw3zorngg50omho/polished-crystal-gameplay-8.webp"
+        },
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-9.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - Wonder Trade Hub",
+          "source_url": "https://muse.ai/files/1502987699566961/1189978100684121/cvv7r3yoef1uhr91nnnn724k/polished-crystal-gameplay-9.webp"
+        },
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-10.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - batalha contra Cowgirl Annie",
+          "source_url": "https://muse.ai/files/1502987699566961/1552896177912066/mjy4v9cfo9nb8zh57hqvrg0y/polished-crystal-gameplay-10.webp"
+        },
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-11.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - encontro com Remoraid selvagem",
+          "source_url": "https://muse.ai/files/1502987699566961/1674928443495555/3puagzdapiv0mwovlrjjbfay/polished-crystal-gameplay-11.webp"
+        },
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-12.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - tela de resumo",
+          "source_url": "https://muse.ai/files/1502987699566961/4739221693033840/ku5hmc37ykjndqf3vsc1dopk/polished-crystal-gameplay-12.webp"
+        },
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-13.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - formas regionais",
+          "source_url": "https://muse.ai/files/1502987699566961/1193896453147873/xlhjcj3zfgo3995kwrlxzulu/polished-crystal-gameplay-13.webp"
+        },
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-14.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - Sylveon usando Moonblast",
+          "source_url": "https://muse.ai/files/1502987699566961/2715676808867885/7x6ur6g048119e4ggn6d9oy8/polished-crystal-gameplay-14.webp"
+        },
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-15.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - clima no mapa",
+          "source_url": "https://muse.ai/files/1502987699566961/3815408331950085/vzov4j43jud775d8ej6sjued/polished-crystal-gameplay-15.webp"
+        },
+        {
+          "path": "screenshots/polished/v3-3-0/polished-crystal-gameplay-16.webp",
+          "width": 480,
+          "height": 432,
+          "alt": "Pokémon Polished Crystal - Safari Zone",
+          "source_url": "https://muse.ai/files/1502987699566961/1142127518643979/dkh6oiojjrlfl9zd42ixttzx/polished-crystal-gameplay-16.webp"
+        }
+      ],
+      "patches": [
+        {
+          "path": "patches/polished/v3-3-0/polishedcrystal-3.3.0.ips",
+          "edition_id": "regular",
+          "version": "v3.3.0",
+          "platform": "GBC",
+          "format": "ips",
+          "base_sha256": "d6702e353dcbe2d2c69183046c878ef13a0dae4006e8cdff521cca83dd1582fe",
+          "patch_sha256": "def8d4d75e9f4a4877b9f28fc0a89fe0603ffd30d00ce412a9a68f300023b299",
+          "source_url": "https://github.com/Rangi42/polishedcrystal/releases/tag/v3.3.0",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Crystal (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Regular"
+        },
+        {
+          "path": "patches/polished/v3-3-0/polishedcrystal-faithful-3.3.0.ips",
+          "edition_id": "faithful",
+          "version": "v3.3.0",
+          "platform": "GBC",
+          "format": "ips",
+          "base_sha256": "d6702e353dcbe2d2c69183046c878ef13a0dae4006e8cdff521cca83dd1582fe",
+          "patch_sha256": "ba2e58c3f25f933197464f52e63c0b91e1eea47b48515c335eb1581498213d43",
+          "source_url": "https://github.com/Rangi42/polishedcrystal/releases/tag/v3.3.0",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Crystal (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Faithful"
+        }
+      ],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "d113128b00c36de2d2fe494f81aeb9340994a69f90d3a56f8107c4d3d7a5f7f8",
+      "asset_sha256": {
+        "patches/polished/v3-3-0/polishedcrystal-3.3.0.ips": "def8d4d75e9f4a4877b9f28fc0a89fe0603ffd30d00ce412a9a68f300023b299",
+        "patches/polished/v3-3-0/polishedcrystal-faithful-3.3.0.ips": "ba2e58c3f25f933197464f52e63c0b91e1eea47b48515c335eb1581498213d43",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-1.webp": "7cc07e38acf6d10371d44ca2c099329ba56332b266302b2655342bbaccb5954a",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-2.webp": "550993320d09df11971af3ec55294e9516ce7ef7f69118adae7747423e0d6a66",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-3.webp": "0b066f34608e30439d1aa80a52c2f294e461ea7b8c592486ff2eb10f9d64e356",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-4.webp": "93e98fac02a2a5919b674e6867c352713e28b72e50be6d40a5174567a6655a66",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-5.webp": "45766b9a6b96a620da4a0a04bbaf64ab53b380fcaf5f2077b977ff91ac5b8c85",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-6.webp": "0edbc4dfe546ddfcc09bbb4621da89c462881d7d02ae7ba3da2089c7b5a5de8d",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-7.webp": "c07a3d852cece886ccc47ad10543e53589cb796165a784be9fda7e0b577bff88",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-8.webp": "c75a2d663777895f3f9aa959502170a1ae1c4f0b0cb20876e68475e45ff68bdd",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-9.webp": "8ecd4bea4df4dd9b43c74051e3befc1a75a8fba9cb7d08d44e303034343f448f",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-10.webp": "973984956d11ab85a4b79469c8d1b65cd6bacaf5adda11e8b2aa80f1b1bd2fbd",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-11.webp": "59efe64da2e270778871f1e6ee903f2ba74a7166957de5f63de2aca46356eda4",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-12.webp": "ec365442526306fb0d4af7a72a40306b4b5251b923429c2fd77a473bb811a8ca",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-13.webp": "db4e78ae09bd2d06bfd6aef4a10a8533e08d3d0256404ab45cc60649d9a94b3a",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-14.webp": "cf028129b52cc47032174831c05bffb3e5b03c02c3b0663967a6c98c6a0495fe",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-15.webp": "b85ebcd058ba2866b3c2e5466fba092bdff87e69dbbf30ce2cc4bf286609d58e",
+        "screenshots/polished/v3-3-0/polished-crystal-gameplay-16.webp": "acb27b37a3f02e89998236d7bde4e07b5cfb2aba807225f5bffcb815ff1f24a9"
+      }
+    },
+    {
       "slug": "prism",
       "version": "v0.95-254-final",
       "post_id": "staging",
