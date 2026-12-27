@@ -2,7 +2,25 @@
  "slug": "fr-definitivo",
  "version": "v2.0.4",
  "platform": "GBA",
- "patches": [],
+ "patches": [
+  {
+   "edition_id": "pt-br",
+   "format": "bps",
+   "filename": "FRDefinitivo-v2.0.4.bps",
+   "url": "https://muse.ai/files/1502987699566961/1910514833291123/p5yvkglv67s6de2wgc6o6afp/FRDefinitivo-v2.0.4.bps",
+   "expected_sha256": "77233db44f13e8371be10b6f7434358c18fcdfa37f304155ee9e0829f10987ad",
+   "expected_bytes": 965932,
+   "base_crc32": "dd88761c",
+   "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+   "base_name": "Pokémon FireRed Version (USA, Europe) Rev. 0",
+   "language": "pt-BR",
+   "edition_name": "Português do Brasil",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-firered-definitivo",
+   "current": true
+  }
+ ],
  "screenshots": [
   {
    "url": "https://muse.ai/files/1502987699566961/1524897506263864/0vgg371yb9ps317jg3c41zxm/firered-definitivo-gameplay-1.webp",
