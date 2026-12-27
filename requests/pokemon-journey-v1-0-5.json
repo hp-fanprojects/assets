@@ -1,0 +1,25 @@
+{
+ "slug": "pokemon-journey",
+ "version": "v1.0.5",
+ "platform": "GBA",
+ "patches": [
+  {
+   "edition_id": "english",
+   "format": "bps",
+   "filename": "journey-v1.0.5.bps",
+   "url": "https://muse.ai/files/1502987699566961/2717966861970548/dzxwzdbct0a10gxk98yx6d9l/journey-v1.0.5.bps",
+   "expected_sha256": "f6380f8790249ae85362b65ed6f88bd29acd8fec650f856710aa3b4445af0780",
+   "expected_bytes": 21018206,
+   "base_crc32": "dd88761c",
+   "base_sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+   "base_name": "Pokémon FireRed Version (USA, Europe) Rev. 0",
+   "language": "en",
+   "edition_name": "Inglês",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-journey",
+   "current": true
+  }
+ ],
+ "screenshots": []
+}
