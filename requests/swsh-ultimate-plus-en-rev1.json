@@ -1,0 +1,25 @@
+{
+ "slug": "swsh-ultimate-plus",
+ "version": "v1.2.1.2",
+ "platform": "GBA",
+ "patches": [
+  {
+   "edition_id": "english-rev1",
+   "format": "bps",
+   "filename": "swsh-ultimate-plus-en-rev1-v1.2.1.2.bps",
+   "url": "https://muse.ai/files/1502987699566961/1152608157644198/ifeu1z72vyv9k54ugcwbp4xa/swsh-ultimate-plus-en-rev1-v1.2.1.2.bps",
+   "expected_sha256": "c89f09fb6c4f8c2e300bc9aa8ea4c35f78dfbf84aa5333d39ae75f575c8127cc",
+   "expected_bytes": 18957549,
+   "base_crc32": "84ee4776",
+   "base_sha256": "729041b940afe031302d630fdbe57c0c145f3f7b6d9b8eca5e98678d0ca4d059",
+   "base_name": "Pokémon FireRed Version (USA, Europe) Rev. 1",
+   "language": "en",
+   "edition_name": "Inglês v1.2.1.2 Rev. 1",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://midias.heypikachu.com/pokemon-sword-and-shield-ultimate-plus",
+   "current": true
+  }
+ ],
+ "screenshots": []
+}
