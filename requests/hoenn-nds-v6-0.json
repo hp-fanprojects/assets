@@ -1,0 +1,25 @@
+{
+ "slug": "hoenn-nds",
+ "version": "v6.0",
+ "platform": "NDS",
+ "patches": [
+  {
+   "edition_id": "emerald",
+   "edition_name": "Emerald NDS",
+   "filename": "Pokemon_Emerald_NDS_v6.0.bps",
+   "url": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds/releases/download/v23.0/Pokemon_Emerald_NDS_v6.0.bps",
+   "expected_sha256": "49303ce1587c0aaaeac0021c246e64e2bc0c69ccb8e653152112ce2c46ccbd02",
+   "expected_bytes": 76523742,
+   "base_crc32": "d4427fd1",
+   "base_sha256": "2e6b2415354aa41471bc7617068dce059a59931bf5c4348a264f8043f297683a",
+   "base_name": "Pokémon Black Version 2 (USA, Europe) (NDSi Enhanced)",
+   "language": "en",
+   "format": "bps",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds/releases/tag/v23.0",
+   "current": true
+  }
+ ],
+ "screenshots": []
+}

@@ -1,0 +1,139 @@
+{
+ "slug": "hoenn-nds",
+ "version": "v23.0",
+ "platform": "NDS",
+ "patches": [
+  {
+   "edition_id": "sapphire",
+   "edition_name": "Sapphire NDS",
+   "filename": "Pokemon_Sapphire_NDS_v23.0.bps",
+   "url": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds/releases/download/v23.0/Pokemon_Sapphire_NDS_v23.0.bps",
+   "expected_sha256": "6791c199d907b535109442a46f23e772ebc46d3d28a4672e4de1ecceadf708ca",
+   "expected_bytes": 63533410,
+   "base_crc32": "d4427fd1",
+   "base_sha256": "2e6b2415354aa41471bc7617068dce059a59931bf5c4348a264f8043f297683a",
+   "base_name": "Pokémon Black Version 2 (USA, Europe) (NDSi Enhanced)",
+   "language": "en",
+   "format": "bps",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds/releases/tag/v23.0",
+   "current": true
+  },
+  {
+   "edition_id": "ruby",
+   "edition_name": "Ruby NDS",
+   "filename": "Pokemon_Ruby_NDS_v23.0.bps",
+   "url": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds/releases/download/v23.0/Pokemon_Ruby_NDS_v23.0.bps",
+   "expected_sha256": "fe0245e921fea0c5d75c101098b4059afe8b7433d83357c6487de2f36ebe2497",
+   "expected_bytes": 63489717,
+   "base_crc32": "d4427fd1",
+   "base_sha256": "2e6b2415354aa41471bc7617068dce059a59931bf5c4348a264f8043f297683a",
+   "base_name": "Pokémon Black Version 2 (USA, Europe) (NDSi Enhanced)",
+   "language": "en",
+   "format": "bps",
+   "source_verified": true,
+   "public_creator_release": true,
+   "release_page": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds/releases/tag/v23.0",
+   "current": true
+  }
+ ],
+ "screenshots": [
+  {
+   "url": "https://muse.ai/files/1502987699566961/1038149592094350/z9fpdjsirstikthvbckjyd4j/ruby-sapphire-emerald-nds-gameplay-1.webp",
+   "filename": "ruby-sapphire-emerald-nds-gameplay-1.webp",
+   "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Mossdeep City",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/2411580206333976/j4ocm8j4a59vv7e0e8mckcq7/ruby-sapphire-emerald-nds-gameplay-2.webp",
+   "filename": "ruby-sapphire-emerald-nds-gameplay-2.webp",
+   "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Fortree City",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/2415061632589037/5c8066qltnejx43ea744ev5m/ruby-sapphire-emerald-nds-gameplay-3.webp",
+   "filename": "ruby-sapphire-emerald-nds-gameplay-3.webp",
+   "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Lilycove City",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1217141584181305/0v6neckz8iybsqet11dhneb0/ruby-sapphire-emerald-nds-gameplay-4.webp",
+   "filename": "ruby-sapphire-emerald-nds-gameplay-4.webp",
+   "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Victory Road",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1047635384398359/usq5lfhe95yogfqmbl1bab3o/ruby-sapphire-emerald-nds-gameplay-5.webp",
+   "filename": "ruby-sapphire-emerald-nds-gameplay-5.webp",
+   "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Kyogre em Sootopolis",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1415208793851805/g9xrx3q4rd4rx13po5bt2vux/ruby-sapphire-emerald-nds-gameplay-6.webp",
+   "filename": "ruby-sapphire-emerald-nds-gameplay-6.webp",
+   "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Groudon em Sootopolis",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1162197766846574/e2tjqcezph3isftwq2k6bcll/ruby-sapphire-emerald-nds-gameplay-7.webp",
+   "filename": "ruby-sapphire-emerald-nds-gameplay-7.webp",
+   "alt": "Pokémon Ruby, Sapphire e Emerald NDS - mergulho submarino",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1029706429835631/1dz0qwnmhlotkwe7u2ok95rq/ruby-sapphire-emerald-nds-gameplay-8.webp",
+   "filename": "ruby-sapphire-emerald-nds-gameplay-8.webp",
+   "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Pokémon World Tournament",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1502400488685087/7fnxu6z2f95ph2bhqg9vaqrj/ruby-sapphire-emerald-nds-gameplay-9.webp",
+   "filename": "ruby-sapphire-emerald-nds-gameplay-9.webp",
+   "alt": "Pokémon Ruby, Sapphire e Emerald NDS - batalha contra Archie",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1492619638968003/xkgizirbyh36qi2qv3yh8k0j/ruby-sapphire-emerald-nds-gameplay-10.webp",
+   "filename": "ruby-sapphire-emerald-nds-gameplay-10.webp",
+   "alt": "Pokémon Ruby, Sapphire e Emerald NDS - batalha contra Maxie",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1839485274852396/kcvok78ckaqckc4tcv3ie8i4/ruby-sapphire-emerald-nds-gameplay-11.webp",
+   "filename": "ruby-sapphire-emerald-nds-gameplay-11.webp",
+   "alt": "Pokémon Ruby, Sapphire e Emerald NDS - Pokédex de Hoenn",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds"
+  },
+  {
+   "url": "https://muse.ai/files/1502987699566961/1891586138704906/jwcnu3u2qr298fs1gd2a5a12/ruby-sapphire-emerald-nds-gameplay-12.webp",
+   "filename": "ruby-sapphire-emerald-nds-gameplay-12.webp",
+   "alt": "Pokémon Ruby, Sapphire e Emerald NDS - cartão de treinador",
+   "source_verified": true,
+   "public_project_screenshot": true,
+   "release_page": "https://github.com/logdog2325/pokemon-ruby-sapphire-nds"
+  }
+ ]
+}
