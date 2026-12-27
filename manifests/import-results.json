@@ -872,15 +872,15 @@
       "request_sha256": "284bd44b32d11478992efb385d911a2a10115904431172d24870a529a3fa2d90",
       "asset_sha256": {
         "patches/elite-redux/v2-65-beta2/elite-redux-v2.65-beta2.bps": "2ec138f273e4ac8d81eac996d9daa364d6511cb82963bdf4742f9f780a72ba41",
-        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-1.webp": "774b28ddfb5c1e116ffaf7f66a0a3c37abd857c971a7c7fa277da318a42c54d6",
-        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-2.webp": "2d75dd58ca87017515d7c1bfcfac7d8a37ef62a8574e057d1cb28c75d28be969",
-        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-3.webp": "e19b5c8a939f7bc96179642dff7c22c723047f727852b49e275404f6b6f28a10",
-        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-4.webp": "3a70b71596bc4e73487eaec506eb6edb4eac17f4b845521b74f30876b9bc262b",
-        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-5.webp": "bbd09d92705ccda1c70a3f93c28863a3ef9a7653dd398a2a2017eb63d4187576",
-        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-6.webp": "a98dc62efe3a857dbfad2fcc4711b0213b4ba599e32090a3c2ea12acab084d12",
-        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-7.webp": "c56feced432cdb12146f76491f44c731f228b8a0077d9753d4a430d060fba1f7",
-        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-8.webp": "f06c08576119e6846453dabdf1245d1179055b3f520ba90994e4c1f8128d7625",
-        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-9.webp": "f6165dfd7b9e4852cc67180dee3bd5ce0b1a8afb36f36950d5903aa098df1180"
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-1.webp": "8d7e35075f0c72b2a249011d28db4d70c8f2675b4a1d5e949a00ee0835419bd7",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-2.webp": "6a32edb4435c7d152aeb807461135a4605eb89133a2866503eebaa8e0fddf9fe",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-3.webp": "733baa317b7fe3982548bb8eec46c56e1b7538079505e7da968ed1ccd15e7f02",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-4.webp": "bf4c69136f98788ed5360c8df43163c3aec7ddabd02fef6c94c3b1044f5246e5",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-5.webp": "2fe7ef679ba8d15d40117e7969727e3230e0e21bd61b94a0a62f232a0e150669",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-6.webp": "46683aa498684ac204398ad8eef7b1543b71ed12941ef0e5f976d4b775a0507f",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-7.webp": "055588a2a30952772a6cfb702e34a201978fa0a30b6c4fe1c88d199e7c90cdc8",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-8.webp": "21d2e4a4d44f496d04479690a8916e1bb1d70eb0708f612084c1da72052ed22d",
+        "screenshots/elite-redux/v2-65-beta2/elite-redux-gameplay-9.webp": "99cad1ac3c58d412179fd5adfd36e9c8bac1f879e3c5f969d9417093d0805aee"
       }
     },
     {
@@ -1864,6 +1864,36 @@
       ],
       "request_sha256": "f7fb8ce3fd8317f86e427284ee361b1acf57a0d7b8de19a141a745f7956c14aa",
       "asset_sha256": {}
+    },
+    {
+      "slug": "hoenns-last-wish",
+      "version": "v0.9.1.5",
+      "post_id": "staging",
+      "screenshots": [],
+      "patches": [
+        {
+          "path": "patches/hoenns-last-wish/v0-9-1-5/hoenns-last-wish-v0.9.1.5.bps",
+          "edition_id": "padrao",
+          "version": "v0.9.1.5",
+          "platform": "GBA",
+          "format": "bps",
+          "base_sha256": "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af",
+          "patch_sha256": "f8a0d8e2a1a03097f6a4449d1209ea69b656428534ff07d65ed6319291cc75f6",
+          "source_url": "https://hoennslastwish.pages.dev/",
+          "source_verified": true,
+          "redistribution_approved": true,
+          "current": true,
+          "base_name": "Pokémon Emerald (USA, Europe) Rev. 0",
+          "language": "en",
+          "edition": "Inglês"
+        }
+      ],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "6cb1d5db7e1f67f4a0c03c86df1056fb78f06abcdcc68d90580dac96871f29eb",
+      "asset_sha256": {
+        "patches/hoenns-last-wish/v0-9-1-5/hoenns-last-wish-v0.9.1.5.bps": "f8a0d8e2a1a03097f6a4449d1209ea69b656428534ff07d65ed6319291cc75f6"
+      }
     },
     {
       "slug": "inclement-emerald",
