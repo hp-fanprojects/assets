@@ -71,6 +71,14 @@
     "bytes": 26174096,
     "sha256": "bfc9eb873e910824ee9e823a97a4ca40f73f51ed59781bde2ba88b27c7b40638"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/63772d17b2bcc49c279f94c26b149131eee0b508/patches/swsh-ultimate-plus/v1-2-1-2/swsh-en-casual-v1.2.1.2.bps": {
+    "bytes": 13814700,
+    "sha256": "2992e6371dfa6df89bc13e976797886f8b40badc746e1ffce0dd3e5a6d7698a9"
+  },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/63772d17b2bcc49c279f94c26b149131eee0b508/patches/swsh-ultimate-plus/v1-2-1-2/swsh-en-performance-v1.2.1.2.bps": {
+    "bytes": 13807474,
+    "sha256": "31217399d1f3c2665097c0e92c56dc8909687ad55a119ddd74f673cd330503ae"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/639b589738b92282f5811c5656292c08028fa33e/patches/unbound/v2-1-1-1/Unbound-2-1-1-1.ups": {
     "bytes": 26489729,
     "sha256": "9b321914cf4acc22f6ef842cfab837a42d5ca031b76b88cb6a9d05818c8c04fa"
