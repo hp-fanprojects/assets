@@ -1062,6 +1062,59 @@
       "post_id": "staging",
       "screenshots": [
         {
+          "path": "screenshots/flags/v1/de.webp",
+          "width": 80,
+          "height": 53,
+          "alt": "de",
+          "source_url": "https://muse.ai/files/1502987699566961/1529505399154368/mu55qs9gvcx3j408is7u9n4z/de.webp"
+        },
+        {
+          "path": "screenshots/flags/v1/es.webp",
+          "width": 80,
+          "height": 53,
+          "alt": "es",
+          "source_url": "https://muse.ai/files/1502987699566961/1199612169336481/ag0mfa3i87zve3vo56pttvtm/es.webp"
+        },
+        {
+          "path": "screenshots/flags/v1/fr.webp",
+          "width": 80,
+          "height": 53,
+          "alt": "fr",
+          "source_url": "https://muse.ai/files/1502987699566961/1071122596018984/yjlm2rjaiqdbtuuxn9atcyfd/fr.webp"
+        },
+        {
+          "path": "screenshots/flags/v1/it.webp",
+          "width": 80,
+          "height": 53,
+          "alt": "it",
+          "source_url": "https://muse.ai/files/1502987699566961/1153942440973625/tgvys4dblpv32ezzdth5ltms/it.webp"
+        },
+        {
+          "path": "screenshots/flags/v1/vn.webp",
+          "width": 80,
+          "height": 53,
+          "alt": "vn",
+          "source_url": "https://muse.ai/files/1502987699566961/1024440963607403/tvp8l8u4ywyq0fjafgfy23hx/vn.webp"
+        }
+      ],
+      "patches": [],
+      "tool_files": [],
+      "pending": [],
+      "request_sha256": "fd68e2336bf11bde5b980bc5cffdd1fde82e49b45f95cad6e55e214ee0ee7368",
+      "asset_sha256": {
+        "screenshots/flags/v1/de.webp": "68c96f084157a5e679d3a30288b45e3e9e7c078d0a8c0cf5e774780fff263617",
+        "screenshots/flags/v1/es.webp": "28d1dd2695ca94815551e5eaade5f8fe177b26a5ff910fd58bd3603c460f0a47",
+        "screenshots/flags/v1/fr.webp": "d4e77a3f14b74e737244769656aeaa6d8fa1885368f8256bddd1f57c172893c3",
+        "screenshots/flags/v1/it.webp": "dd22d47635eabc015268a4aac1a37a16bf0130dee663a0b39437d21e30603307",
+        "screenshots/flags/v1/vn.webp": "1befba74c772f9c0fa21d160b347b31303409290c811310f58d0b78ebf4dc6fc"
+      }
+    },
+    {
+      "slug": "flags",
+      "version": "v1",
+      "post_id": "staging",
+      "screenshots": [
+        {
           "path": "screenshots/flags/v1/br.webp",
           "width": 80,
           "height": 56,
