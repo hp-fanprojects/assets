@@ -215,6 +215,10 @@
     "bytes": 1500741,
     "sha256": "6d16de6fe088cfa2226fc91e8ebf8a0fca594700bc5b8dff85423ce34e3926fb"
   },
+  "https://raw.githubusercontent.com/hp-fanprojects/assets/e42b60d31b1c28891d2fed4e3b6db23ee80adcb3/patches/elite-redux/v2-65-beta2/elite-redux-v2.65-beta2.bps": {
+    "bytes": 20025690,
+    "sha256": "2ec138f273e4ac8d81eac996d9daa364d6511cb82963bdf4742f9f780a72ba41"
+  },
   "https://raw.githubusercontent.com/hp-fanprojects/assets/f0d40eb42728ad5ce7eded5b66b28db1604cfe54/patches/super-light-platinum-ultimate/v2-5/SLPUltimate-Ingles.bps": {
     "bytes": 5688486,
     "sha256": "1cdad1cdce0dd7bf61c4d6d0403e952789592ccb1168b4bf7903b153bc9dc290"
